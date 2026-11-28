@@ -1,5 +1,83 @@
 [
   {
+    "review_id": "ec04ea7b-4191-455c-91fe-c599f9016d16",
+    "source": "google_play",
+    "rating": 1,
+    "date": "2026-11-27T16:54:22+00:00",
+    "text": "it won't work in Kazakhstan",
+    "parent_category_tags": [
+      "localization"
+    ],
+    "subcategory_tags": [
+      "missing_language_support"
+    ]
+  },
+  {
+    "review_id": "14840414602",
+    "source": "app_store",
+    "rating": 1,
+    "date": "2026-11-27T03:22:51-07:00",
+    "text": "Not happy until it gets fixed",
+    "parent_category_tags": [
+      "nan"
+    ],
+    "subcategory_tags": [
+      "nan"
+    ]
+  },
+  {
+    "review_id": "14838187393",
+    "source": "app_store",
+    "rating": 5,
+    "date": "2026-11-26T12:31:51-07:00",
+    "text": "I’ve owned a WHOOP since it’s original conception and all I can really say is anyone who cares even slightly about their health and their performance should wear one",
+    "parent_category_tags": [
+      "nan"
+    ],
+    "subcategory_tags": [
+      "nan"
+    ]
+  },
+  {
+    "review_id": "14837809213",
+    "source": "app_store",
+    "rating": 5,
+    "date": "2026-11-26T10:27:58-07:00",
+    "text": "If you are into fitness, this device is amazing!  One thing I’d recommend for you, the AI system… you have to give it instructions on how to”how” you liked to be coached.  For me, I wanted specific things and I simply informed it that my protocol was for it to manage to my goals. It did it perfectly.",
+    "parent_category_tags": [
+      "ai_coach"
+    ],
+    "subcategory_tags": [
+      "ai_positive_reception"
+    ]
+  },
+  {
+    "review_id": "14837468605",
+    "source": "app_store",
+    "rating": 1,
+    "date": "2026-11-26T08:46:21-07:00",
+    "text": "It says go to app.whoop then I go to app and it says go to website \n\nNot cool",
+    "parent_category_tags": [
+      "sync_connectivity"
+    ],
+    "subcategory_tags": [
+      "onboarding_pairing"
+    ]
+  },
+  {
+    "review_id": "14836807182",
+    "source": "app_store",
+    "rating": 5,
+    "date": "2026-11-26T05:37:50-07:00",
+    "text": "Make it cheaper. God I love whoop",
+    "parent_category_tags": [
+      "pricing_billing"
+    ],
+    "subcategory_tags": [
+      "price_value_perception"
+    ]
+  },
+  {
     "review_id": "8c5fa4be-0222-4d11-8e6a-c9b2ea4d990c",
     "source": "google_play",
     "rating": 1,

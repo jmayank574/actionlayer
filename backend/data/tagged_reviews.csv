@@ -4502,3 +4502,11 @@ f3164b47-7817-4058-904c-63e91e1b9879,google_play,1,2026-11-25T06:44:31+00:00,"Ve
 a77ffadf-2d59-42d5-a96e-e2205574b758,google_play,5,2026-11-26T08:33:42+00:00,Probably the best and most comprehensive health device and tracker on the market.,,,,0,OK
 90370378-7b0c-4e7c-b2f0-119ba4b79c64,google_play,3,2026-11-26T01:39:42+00:00,great app but missing robust widgets. not as good as the widgets on the idevices. this is disappointing given the expensive annual subscription required to take advantage of the all the insights on my workouts at a glance. I hope the devs level this up for android phones.,platform_parity;pricing_billing,android_feature_gaps;price_value_perception,high;medium,2,OK
 ef354246-3199-42d7-8cc3-f0530b2e5e47,google_play,3,2026-11-25T22:24:47+00:00,"Data is better than on other fitness trackers, but the user interface is messy.",ui_ux,redesign_regression,low,1,OK
+ec04ea7b-4191-455c-91fe-c599f9016d16,google_play,1,2026-11-27T16:54:22+00:00,it won't work in Kazakhstan,localization,missing_language_support,medium,1,OK
+14840414602,app_store,1,2026-11-27T03:22:51-07:00,Not happy until it gets fixed,,,,0,OK
+14838187393,app_store,5,2026-11-26T12:31:51-07:00,I’ve owned a WHOOP since it’s original conception and all I can really say is anyone who cares even slightly about their health and their performance should wear one,,,,0,OK
+14837809213,app_store,5,2026-11-26T10:27:58-07:00,"If you are into fitness, this device is amazing!  One thing I’d recommend for you, the AI system… you have to give it instructions on how to”how” you liked to be coached.  For me, I wanted specific things and I simply informed it that my protocol was for it to manage to my goals. It did it perfectly.",ai_coach,ai_positive_reception,high,1,OK
+14837468605,app_store,1,2026-11-26T08:46:21-07:00,"It says go to app.whoop then I go to app and it says go to website 
+
+Not cool",sync_connectivity,onboarding_pairing,medium,1,OK
+14836807182,app_store,5,2026-11-26T05:37:50-07:00,Make it cheaper. God I love whoop,pricing_billing,price_value_perception,high,1,OK

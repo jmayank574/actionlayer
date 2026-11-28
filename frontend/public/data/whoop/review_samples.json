@@ -1,6 +1,16 @@
 {
   "pricing_billing": [
     {
+      "review_id": "14836807182",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-11-26T05:37:50-07:00",
+      "text": "Make it cheaper. God I love whoop",
+      "subcategory_tags": [
+        "price_value_perception"
+      ]
+    },
+    {
       "review_id": "38b21424-9b67-474e-803b-39c8c5433e70",
       "source": "google_play",
       "rating": 2,
@@ -337,19 +347,19 @@
         "price_value_perception",
         "strap_clasp_durability"
       ]
-    },
-    {
-      "review_id": "14715975388",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-10-26T19:05:15-07:00",
-      "text": "Forcing you to input cc on file even you have 12months of credit",
-      "subcategory_tags": [
-        "billing_disputes"
-      ]
     }
   ],
   "price_value_perception": [
+    {
+      "review_id": "14836807182",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-11-26T05:37:50-07:00",
+      "text": "Make it cheaper. God I love whoop",
+      "subcategory_tags": [
+        "price_value_perception"
+      ]
+    },
     {
       "review_id": "38b21424-9b67-474e-803b-39c8c5433e70",
       "source": "google_play",
@@ -685,22 +695,6 @@
       "text": "expensive for nothing market leading",
       "subcategory_tags": [
         "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "14664547671",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-10-13T23:46:58-07:00",
-      "text": "This is probably the most expensive annual digital subscription I’ve tried, and the value is just not there. The hardware is cheaply made, the app and data are not very reliable, and the customer support is literally just email replies written by an LLM. The app constantly hounds you in a grindset tone, no matter how you update your profile and goals. The only positive experience I’ve had with it is that the battery does last a couple of weeks. Attempting to turn off annual auto renew is almost impossible, and the cancellation UX they use is probably unlawful in several states with recent regulations.",
-      "subcategory_tags": [
-        "price_value_perception",
-        "build_quality_perception",
-        "metric_accuracy",
-        "ai_only_support_channel",
-        "personalization_use_case_fit",
-        "battery_life",
-        "billing_disputes"
       ]
     }
   ],
@@ -4896,6 +4890,16 @@
   ],
   "sync_connectivity": [
     {
+      "review_id": "14837468605",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-11-26T08:46:21-07:00",
+      "text": "It says go to app.whoop then I go to app and it says go to website \n\nNot cool",
+      "subcategory_tags": [
+        "onboarding_pairing"
+      ]
+    },
+    {
       "review_id": "14810338404",
       "source": "app_store",
       "rating": 1,
@@ -5230,20 +5234,19 @@
         "data_sync_delays",
         "support_responsiveness"
       ]
-    },
-    {
-      "review_id": "14421809447",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-08-13T01:16:38-07:00",
-      "text": "Health data still unavailable after iOS update",
-      "subcategory_tags": [
-        "data_sync_delays",
-        "update_failures"
-      ]
     }
   ],
   "onboarding_pairing": [
+    {
+      "review_id": "14837468605",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-11-26T08:46:21-07:00",
+      "text": "It says go to app.whoop then I go to app and it says go to website \n\nNot cool",
+      "subcategory_tags": [
+        "onboarding_pairing"
+      ]
+    },
     {
       "review_id": "127969b5-e07f-4aae-bcb5-e20fd9b4eef6",
       "source": "google_play",
@@ -5561,16 +5564,6 @@
       "subcategory_tags": [
         "onboarding_pairing",
         "crashes_freezes"
-      ]
-    },
-    {
-      "review_id": "6e672ab1-4290-4d14-a01d-d71c23e1d8ce",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2024-12-04T13:17:17",
-      "text": "Wanted to give it a try. Couldn't even link connect the WHOOP device with the app itself. It keeps saying there was a problem with pairing. Tried this multiple times (5 times reinstalling the app), but it didn't make a difference at all. Disappointed and will be sending the hardware back tomorrow.",
-      "subcategory_tags": [
-        "onboarding_pairing"
       ]
     }
   ],
@@ -8079,6 +8072,16 @@
   ],
   "ai_coach": [
     {
+      "review_id": "14837809213",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-11-26T10:27:58-07:00",
+      "text": "If you are into fitness, this device is amazing!  One thing I’d recommend for you, the AI system… you have to give it instructions on how to”how” you liked to be coached.  For me, I wanted specific things and I simply informed it that my protocol was for it to manage to my goals. It did it perfectly.",
+      "subcategory_tags": [
+        "ai_positive_reception"
+      ]
+    },
+    {
       "review_id": "5b34a78c-92ae-4ce8-a826-9154e31b7432",
       "source": "google_play",
       "rating": 2,
@@ -8400,17 +8403,6 @@
         "notification_community_issues",
         "price_value_perception",
         "billing_disputes"
-      ]
-    },
-    {
-      "review_id": "195be08d-984e-4686-8311-6ffe519fe847",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2026-09-07T16:21:48+00:00",
-      "text": "loved this thing then the ai talking stopped working and the app is crashing. ive already Uninstaller and installed it multiple times",
-      "subcategory_tags": [
-        "ai_reliability_bugs",
-        "crashes_freezes"
       ]
     }
   ],
@@ -9097,6 +9089,16 @@
   ],
   "ai_positive_reception": [
     {
+      "review_id": "14837809213",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-11-26T10:27:58-07:00",
+      "text": "If you are into fitness, this device is amazing!  One thing I’d recommend for you, the AI system… you have to give it instructions on how to”how” you liked to be coached.  For me, I wanted specific things and I simply informed it that my protocol was for it to manage to my goals. It did it perfectly.",
+      "subcategory_tags": [
+        "ai_positive_reception"
+      ]
+    },
+    {
       "review_id": "58d2947d-8e9b-49c3-a160-5fa63bae50ea",
       "source": "google_play",
       "rating": 3,
@@ -9409,16 +9411,6 @@
       "rating": 5,
       "date": "2026-07-14T08:15:31-07:00",
       "text": "Accurate and reliable. With the all new AI you basically have a training coach on your wrist.",
-      "subcategory_tags": [
-        "ai_positive_reception"
-      ]
-    },
-    {
-      "review_id": "ff4d0992-561f-44e3-a3f8-25acf2d3eaac",
-      "source": "google_play",
-      "rating": 5,
-      "date": "2026-07-08T06:41:20",
-      "text": "Beautiful UI with incredible AI to make lifestyle tracking a breeze. Love my WHOOP!",
       "subcategory_tags": [
         "ai_positive_reception"
       ]
@@ -14945,6 +14937,16 @@
   ],
   "localization": [
     {
+      "review_id": "ec04ea7b-4191-455c-91fe-c599f9016d16",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-11-27T16:54:22+00:00",
+      "text": "it won't work in Kazakhstan",
+      "subcategory_tags": [
+        "missing_language_support"
+      ]
+    },
+    {
       "review_id": "3500178e-27e7-4ac9-a4a5-e2c9d08ea947",
       "source": "google_play",
       "rating": 3,
@@ -15240,19 +15242,19 @@
       "subcategory_tags": [
         "missing_language_support"
       ]
-    },
-    {
-      "review_id": "14015479367",
-      "source": "app_store",
-      "rating": 4,
-      "date": "2026-05-01T00:27:38-07:00",
-      "text": "Please add Arabic language on app",
-      "subcategory_tags": [
-        "missing_language_support"
-      ]
     }
   ],
   "missing_language_support": [
+    {
+      "review_id": "ec04ea7b-4191-455c-91fe-c599f9016d16",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-11-27T16:54:22+00:00",
+      "text": "it won't work in Kazakhstan",
+      "subcategory_tags": [
+        "missing_language_support"
+      ]
+    },
     {
       "review_id": "3500178e-27e7-4ac9-a4a5-e2c9d08ea947",
       "source": "google_play",
@@ -15547,17 +15549,6 @@
       "subcategory_tags": [
         "english_jargon_complexity",
         "missing_language_support"
-      ]
-    },
-    {
-      "review_id": "13957630088",
-      "source": "app_store",
-      "rating": 4,
-      "date": "2026-04-14T09:50:07-07:00",
-      "text": "Сделайте поддержку русского языка, очень тяжело со словарём сидеть и переводить. ИИ ДОСТАТОЧНО  легко может ПЕРЕВЕСТИ",
-      "subcategory_tags": [
-        "missing_language_support",
-        "english_jargon_complexity"
       ]
     }
   ],
