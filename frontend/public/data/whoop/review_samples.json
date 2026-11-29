@@ -1745,6 +1745,17 @@
   ],
   "sleep_tracking": [
     {
+      "review_id": "6a93e99f-c4b0-4f48-9452-67aa053d118e",
+      "source": "google_play",
+      "rating": 2,
+      "date": "2026-11-28T17:57:40+00:00",
+      "text": "The app continues to be very hard to use on my pixel 9xl phone. Simple features like setting a wake alarm are unusable because the 'continue' button appears off the screen. I love the device and the data it provides, but really???",
+      "subcategory_tags": [
+        "device_rendering_bugs",
+        "sleep_alarm_ui"
+      ]
+    },
+    {
       "review_id": "38b21424-9b67-474e-803b-39c8c5433e70",
       "source": "google_play",
       "rating": 2,
@@ -2071,17 +2082,6 @@
       "subcategory_tags": [
         "metric_accuracy",
         "sleep_satisfaction"
-      ]
-    },
-    {
-      "review_id": "14665349640",
-      "source": "app_store",
-      "rating": 5,
-      "date": "2026-10-14T05:14:44-07:00",
-      "text": "Give me detailed sleep data, with accurate sleep times. My Garmin was saying I was only getting 5 hours of sleep when actually I was getting more, plus I didn’t want to wear a watch to bed anymore. The other biometrics are pretty accurate and I use them on my Triathlon training. Awesome product and app",
-      "subcategory_tags": [
-        "sleep_satisfaction",
-        "sleep_accuracy"
       ]
     }
   ],
@@ -2762,6 +2762,17 @@
   ],
   "sleep_alarm_ui": [
     {
+      "review_id": "6a93e99f-c4b0-4f48-9452-67aa053d118e",
+      "source": "google_play",
+      "rating": 2,
+      "date": "2026-11-28T17:57:40+00:00",
+      "text": "The app continues to be very hard to use on my pixel 9xl phone. Simple features like setting a wake alarm are unusable because the 'continue' button appears off the screen. I love the device and the data it provides, but really???",
+      "subcategory_tags": [
+        "device_rendering_bugs",
+        "sleep_alarm_ui"
+      ]
+    },
+    {
       "review_id": "14739600253",
       "source": "app_store",
       "rating": 1,
@@ -3094,18 +3105,6 @@
         "sleep_alarm_ui",
         "missing_metrics",
         "personalization_use_case_fit"
-      ]
-    },
-    {
-      "review_id": "aabc3079-ad99-4bae-9c2c-80d92a31c632",
-      "source": "google_play",
-      "rating": 3,
-      "date": "2024-07-14T11:51:16",
-      "text": "The data this shows you is good enough, although pretty basic. You can enter your food macros but it doesn't do anything with it and that's a bit of a theme, you can add loads of data but most of it is never used. There is a big fault with the app though, nothing works of you don't have a signal. You can't even cancel your alarm of you don't have internet connection let alone record workouts.",
-      "subcategory_tags": [
-        "missing_metrics",
-        "data_sync_delays",
-        "sleep_alarm_ui"
       ]
     }
   ],
@@ -8072,6 +8071,16 @@
   ],
   "ai_coach": [
     {
+      "review_id": "14843023284",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-11-27T16:24:41-07:00",
+      "text": "Why did Whoop spend developer time on adding “Moments” when they really need to work on the Whoop AI? A real waste of time and resources.",
+      "subcategory_tags": [
+        "ai_reliability_bugs"
+      ]
+    },
+    {
       "review_id": "14837809213",
       "source": "app_store",
       "rating": 5,
@@ -8391,22 +8400,19 @@
         "ai_reliability_bugs",
         "feature_ui_friction"
       ]
-    },
-    {
-      "review_id": "b8a345fa-adab-4442-b03e-0f88fe0f844f",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-09-13T12:17:36+00:00",
-      "text": "ridiculously bad app. the ai will constantly hallucinate, it cannot actually build upon itself and it often reads the metrics you have in incorrectly giving false advice. it also constantly sends notifications with almost no ability to tweak them without fully shutting them off. pretty much a waste, should definitely go with garmin. wish i could get my $250 refunded, cause this program is pretty bad.",
-      "subcategory_tags": [
-        "ai_reliability_bugs",
-        "notification_community_issues",
-        "price_value_perception",
-        "billing_disputes"
-      ]
     }
   ],
   "ai_reliability_bugs": [
+    {
+      "review_id": "14843023284",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-11-27T16:24:41-07:00",
+      "text": "Why did Whoop spend developer time on adding “Moments” when they really need to work on the Whoop AI? A real waste of time and resources.",
+      "subcategory_tags": [
+        "ai_reliability_bugs"
+      ]
+    },
     {
       "review_id": "5b34a78c-92ae-4ce8-a826-9154e31b7432",
       "source": "google_play",
@@ -8735,17 +8741,6 @@
         "ai_reliability_bugs",
         "sleep_accuracy",
         "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "728359d9-50dc-4fe9-9008-ad7c62a8fb05",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2026-08-12T17:16:58+00:00",
-      "text": "The device and data are great but the app is overly reliant on AI that is constantly getting things wrong or not finish tasks. AI is a great tool but when you HAVE to use it for everything and 1/2 the time I talk to it is to fix something it forgot or messed up last time it gets very tiring.",
-      "subcategory_tags": [
-        "ai_reliability_bugs",
-        "ai_autonomy"
       ]
     }
   ],
@@ -12235,6 +12230,17 @@
   ],
   "ui_ux": [
     {
+      "review_id": "6a93e99f-c4b0-4f48-9452-67aa053d118e",
+      "source": "google_play",
+      "rating": 2,
+      "date": "2026-11-28T17:57:40+00:00",
+      "text": "The app continues to be very hard to use on my pixel 9xl phone. Simple features like setting a wake alarm are unusable because the 'continue' button appears off the screen. I love the device and the data it provides, but really???",
+      "subcategory_tags": [
+        "device_rendering_bugs",
+        "sleep_alarm_ui"
+      ]
+    },
+    {
       "review_id": "ef354246-3199-42d7-8cc3-f0530b2e5e47",
       "source": "google_play",
       "rating": 3,
@@ -12553,17 +12559,6 @@
       "subcategory_tags": [
         "ai_reliability_bugs",
         "feature_ui_friction"
-      ]
-    },
-    {
-      "review_id": "14549425883",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-09-14T08:57:55-07:00",
-      "text": "We were supposed to get free upgrades - that’s why we paid monthly. But nope, you need to pay for a whole year for that suddenly.\n\nTo add to that, the app sends tons of notifications you can’t disable. I want them on so I can get low battery notifications but then they bombard you with notifications telling you when you go for a walk, workout, etc… yes I know I just walked thank you.\n\nHope the VC crunch eats you alive",
-      "subcategory_tags": [
-        "plan_trial_structure",
-        "notification_community_issues"
       ]
     }
   ],
@@ -12912,6 +12907,17 @@
   ],
   "device_rendering_bugs": [
     {
+      "review_id": "6a93e99f-c4b0-4f48-9452-67aa053d118e",
+      "source": "google_play",
+      "rating": 2,
+      "date": "2026-11-28T17:57:40+00:00",
+      "text": "The app continues to be very hard to use on my pixel 9xl phone. Simple features like setting a wake alarm are unusable because the 'continue' button appears off the screen. I love the device and the data it provides, but really???",
+      "subcategory_tags": [
+        "device_rendering_bugs",
+        "sleep_alarm_ui"
+      ]
+    },
+    {
       "review_id": "14806476621",
       "source": "app_store",
       "rating": 2,
@@ -13214,19 +13220,6 @@
       "subcategory_tags": [
         "device_rendering_bugs",
         "sleep_alarm_ui"
-      ]
-    },
-    {
-      "review_id": "7c588399-a909-45f3-b0b1-b66b345f3daf",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2025-10-25T02:05:24",
-      "text": "On pixel phones u can not tap any of the buttons on the top 50 pixels on the app. Which make any adjustment of data impossible. So I have bad data in which I can not modify. Should have done monthly subscription so I can cancel now I'm stuck. The help team has no response. Terrible not worth the price",
-      "subcategory_tags": [
-        "device_rendering_bugs",
-        "billing_disputes",
-        "support_responsiveness",
-        "price_value_perception"
       ]
     }
   ],
@@ -15647,6 +15640,16 @@
   ],
   "feature_requests": [
     {
+      "review_id": "14841054992",
+      "source": "app_store",
+      "rating": 4,
+      "date": "2026-11-27T06:34:11-07:00",
+      "text": "The one thing I would like more than anything on the app is to put multiple activities in one log. For example, I practice Brazilian Jiu-Jitsu, and my gym implements Judo and Wrestling aspects of the training. Besides that, I really like the app.",
+      "subcategory_tags": [
+        "missing_activity_types"
+      ]
+    },
+    {
       "review_id": "14829349421",
       "source": "app_store",
       "rating": 1,
@@ -15970,20 +15973,19 @@
         "feature_ui_friction",
         "missing_activity_types"
       ]
-    },
-    {
-      "review_id": "14639981640",
-      "source": "app_store",
-      "rating": 2,
-      "date": "2026-10-07T16:39:05-07:00",
-      "text": "Can I go from the pool to the sauna seamlessly without going back to my phone to manually change my workout? No. \n\nCan I run on the treadmill and actually track how many miles I ran? No. \n\nDoes it tell me “good workout” when laughing? Yes.",
-      "subcategory_tags": [
-        "missing_activity_types",
-        "missing_metrics"
-      ]
     }
   ],
   "missing_activity_types": [
+    {
+      "review_id": "14841054992",
+      "source": "app_store",
+      "rating": 4,
+      "date": "2026-11-27T06:34:11-07:00",
+      "text": "The one thing I would like more than anything on the app is to put multiple activities in one log. For example, I practice Brazilian Jiu-Jitsu, and my gym implements Judo and Wrestling aspects of the training. Besides that, I really like the app.",
+      "subcategory_tags": [
+        "missing_activity_types"
+      ]
+    },
     {
       "review_id": "14733590321",
       "source": "app_store",
@@ -16303,18 +16305,6 @@
       "text": "Would be great to get an incline walk / treadmill tracking separately from the usual run and walk activities.",
       "subcategory_tags": [
         "missing_activity_types"
-      ]
-    },
-    {
-      "review_id": "13838817897",
-      "source": "app_store",
-      "rating": 2,
-      "date": "2026-03-11T19:09:06-07:00",
-      "text": "1. When it detects an “Activity” it does not preselect wearing whoop on your wrist, you have to manually select it every time.\n\n2. You can’t select basic things like Pushups, only “weightlifting”. What if I want to be specific? \n\nWe pay so much, the app should be getting updates all the time, they never ship anything.",
-      "subcategory_tags": [
-        "feature_ui_friction",
-        "missing_activity_types",
-        "price_value_perception"
       ]
     }
   ],

@@ -1,5 +1,46 @@
 [
   {
+    "review_id": "6a93e99f-c4b0-4f48-9452-67aa053d118e",
+    "source": "google_play",
+    "rating": 2,
+    "date": "2026-11-28T17:57:40+00:00",
+    "text": "The app continues to be very hard to use on my pixel 9xl phone. Simple features like setting a wake alarm are unusable because the 'continue' button appears off the screen. I love the device and the data it provides, but really???",
+    "parent_category_tags": [
+      "ui_ux",
+      "sleep_tracking"
+    ],
+    "subcategory_tags": [
+      "device_rendering_bugs",
+      "sleep_alarm_ui"
+    ]
+  },
+  {
+    "review_id": "310b8571-f071-478b-91a5-6a4b5abea943",
+    "source": "google_play",
+    "rating": 5,
+    "date": "2026-11-28T17:51:25+00:00",
+    "text": "Phenomenal piece of equipment. I focus on more rest now and do a better job of listening to my body. My bedtime is more consistent which has been a massive level up in terms of engagement throughout each day. 10/10 would recommend.",
+    "parent_category_tags": [
+      "nan"
+    ],
+    "subcategory_tags": [
+      "nan"
+    ]
+  },
+  {
+    "review_id": "14843023284",
+    "source": "app_store",
+    "rating": 1,
+    "date": "2026-11-27T16:24:41-07:00",
+    "text": "Why did Whoop spend developer time on adding “Moments” when they really need to work on the Whoop AI? A real waste of time and resources.",
+    "parent_category_tags": [
+      "ai_coach"
+    ],
+    "subcategory_tags": [
+      "ai_reliability_bugs"
+    ]
+  },
+  {
     "review_id": "ec04ea7b-4191-455c-91fe-c599f9016d16",
     "source": "google_play",
     "rating": 1,
@@ -10,6 +51,19 @@
     ],
     "subcategory_tags": [
       "missing_language_support"
+    ]
+  },
+  {
+    "review_id": "14841054992",
+    "source": "app_store",
+    "rating": 4,
+    "date": "2026-11-27T06:34:11-07:00",
+    "text": "The one thing I would like more than anything on the app is to put multiple activities in one log. For example, I practice Brazilian Jiu-Jitsu, and my gym implements Judo and Wrestling aspects of the training. Besides that, I really like the app.",
+    "parent_category_tags": [
+      "feature_requests"
+    ],
+    "subcategory_tags": [
+      "missing_activity_types"
     ]
   },
   {

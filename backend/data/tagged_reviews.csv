@@ -4510,3 +4510,7 @@ ec04ea7b-4191-455c-91fe-c599f9016d16,google_play,1,2026-11-27T16:54:22+00:00,it 
 
 Not cool",sync_connectivity,onboarding_pairing,medium,1,OK
 14836807182,app_store,5,2026-11-26T05:37:50-07:00,Make it cheaper. God I love whoop,pricing_billing,price_value_perception,high,1,OK
+6a93e99f-c4b0-4f48-9452-67aa053d118e,google_play,2,2026-11-28T17:57:40+00:00,"The app continues to be very hard to use on my pixel 9xl phone. Simple features like setting a wake alarm are unusable because the 'continue' button appears off the screen. I love the device and the data it provides, but really???",ui_ux;sleep_tracking,device_rendering_bugs;sleep_alarm_ui,high;high,2,OK
+310b8571-f071-478b-91a5-6a4b5abea943,google_play,5,2026-11-28T17:51:25+00:00,Phenomenal piece of equipment. I focus on more rest now and do a better job of listening to my body. My bedtime is more consistent which has been a massive level up in terms of engagement throughout each day. 10/10 would recommend.,,,,0,OK
+14843023284,app_store,1,2026-11-27T16:24:41-07:00,Why did Whoop spend developer time on adding “Moments” when they really need to work on the Whoop AI? A real waste of time and resources.,ai_coach,ai_reliability_bugs,medium,1,OK
+14841054992,app_store,4,2026-11-27T06:34:11-07:00,"The one thing I would like more than anything on the app is to put multiple activities in one log. For example, I practice Brazilian Jiu-Jitsu, and my gym implements Judo and Wrestling aspects of the training. Besides that, I really like the app.",feature_requests,missing_activity_types,high,1,OK
