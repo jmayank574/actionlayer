@@ -1,6 +1,17 @@
 {
   "pricing_billing": [
     {
+      "review_id": "14846422777",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-11-28T11:16:48-07:00",
+      "text": "Expensive. And not even updated for duo.",
+      "subcategory_tags": [
+        "price_value_perception",
+        "android_feature_gaps"
+      ]
+    },
+    {
       "review_id": "14836807182",
       "source": "app_store",
       "rating": 5,
@@ -336,20 +347,20 @@
         "price_value_perception",
         "build_quality_perception"
       ]
-    },
-    {
-      "review_id": "14724090626",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-10-28T19:53:59-07:00",
-      "text": "Not worth $359, Apple Watch Ultra does better job, device whoop provided for $359 was horrible band keeps coming off often a little hard the band it will break it so be gentle. Over all not at all a good product. Oura Ring or Apple Watch does far better job then whoop",
-      "subcategory_tags": [
-        "price_value_perception",
-        "strap_clasp_durability"
-      ]
     }
   ],
   "price_value_perception": [
+    {
+      "review_id": "14846422777",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-11-28T11:16:48-07:00",
+      "text": "Expensive. And not even updated for duo.",
+      "subcategory_tags": [
+        "price_value_perception",
+        "android_feature_gaps"
+      ]
+    },
     {
       "review_id": "14836807182",
       "source": "app_store",
@@ -684,16 +695,6 @@
       "subcategory_tags": [
         "ongoing_disconnects",
         "support_resolution_quality",
-        "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "ac377414-6664-41fe-954e-70e6cc596c99",
-      "source": "google_play",
-      "rating": 3,
-      "date": "2026-10-14T11:04:35+00:00",
-      "text": "expensive for nothing market leading",
-      "subcategory_tags": [
         "price_value_perception"
       ]
     }
@@ -1745,6 +1746,18 @@
   ],
   "sleep_tracking": [
     {
+      "review_id": "14849239826",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-11-29T04:33:05-07:00",
+      "text": "The sleep function doesn’t work very well if at all. Steps, calorie burn, and healthspan, are consistently inaccurate. It makes up for it by being slow to calculate and misdetecting activities.",
+      "subcategory_tags": [
+        "sleep_accuracy",
+        "metric_accuracy",
+        "activity_detection"
+      ]
+    },
+    {
       "review_id": "6a93e99f-c4b0-4f48-9452-67aa053d118e",
       "source": "google_play",
       "rating": 2,
@@ -2072,20 +2085,21 @@
       "subcategory_tags": [
         "sleep_satisfaction"
       ]
-    },
-    {
-      "review_id": "14665394472",
-      "source": "app_store",
-      "rating": 4,
-      "date": "2026-10-14T05:28:49-07:00",
-      "text": "Love Whoop. Great insights. I have the medical grade. Sometimes the updates don’t always makes sense though clearly they are trying to improve it always. I like seeing the patterns of sleep and working out and how much strain I have on a given day. Sometimes confused though that you can get for example a 13 for a workout with weights and by days end a full strain number barely higher ( after a day of working or errands or a few miles walk).  So occasionally the numbers don’t fully jibe with how I feel my day has gone but overall it’s solid.",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "sleep_satisfaction"
-      ]
     }
   ],
   "sleep_accuracy": [
+    {
+      "review_id": "14849239826",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-11-29T04:33:05-07:00",
+      "text": "The sleep function doesn’t work very well if at all. Steps, calorie burn, and healthspan, are consistently inaccurate. It makes up for it by being slow to calculate and misdetecting activities.",
+      "subcategory_tags": [
+        "sleep_accuracy",
+        "metric_accuracy",
+        "activity_detection"
+      ]
+    },
     {
       "review_id": "38b21424-9b67-474e-803b-39c8c5433e70",
       "source": "google_play",
@@ -2425,18 +2439,6 @@
       "subcategory_tags": [
         "sleep_accuracy",
         "missing_activity_types"
-      ]
-    },
-    {
-      "review_id": "14501549600",
-      "source": "app_store",
-      "rating": 2,
-      "date": "2026-09-02T05:13:37-07:00",
-      "text": "I’ve been a Whoop “member” since 2017. It’s been a struggle to watch this company fall into the same traps of most tech companies. The strap’s performance is terrible. I’ve had to adjust my sleep almost every day for 3+ years and this occurred with the 3.0, 4.0, amd now the 5.0. To make matters worse, you have to go through horrendous AI to try and get answers that inevitably doesn’t work. When/if you get a human involved, they will tell you some basic advice that doesn’t consider your particular situation and won’t be helpful.",
-      "subcategory_tags": [
-        "sleep_accuracy",
-        "ai_only_support_channel",
-        "support_resolution_quality"
       ]
     }
   ],
@@ -6256,6 +6258,40 @@
   ],
   "data_accuracy": [
     {
+      "review_id": "14849239826",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-11-29T04:33:05-07:00",
+      "text": "The sleep function doesn’t work very well if at all. Steps, calorie burn, and healthspan, are consistently inaccurate. It makes up for it by being slow to calculate and misdetecting activities.",
+      "subcategory_tags": [
+        "sleep_accuracy",
+        "metric_accuracy",
+        "activity_detection"
+      ]
+    },
+    {
+      "review_id": "14848316362",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-11-28T22:42:57-07:00",
+      "text": "Не отображает высоту в тренировках. Горные наборы высоты в трейлранинге и трекинге не видит. Потдержка ужасная. 3 чел написало просит постоянно то скриншоты, то доказательства с других приложений, то фото браслета и тд. Плюс перестал показываться хэлф мониторинг предыдущих дней. Грущу что стало плохо и потдержка не помогает. И не понимаю теперь на какую альтернативу заменить . .((",
+      "subcategory_tags": [
+        "missing_metrics",
+        "support_resolution_quality",
+        "metric_accuracy"
+      ]
+    },
+    {
+      "review_id": "d2db23d3-f40f-4fa6-83cd-e8e69cdcbf47",
+      "source": "google_play",
+      "rating": 4,
+      "date": "2026-11-29T04:31:12+00:00",
+      "text": "steps are inaccurate atleast differencr of 30% app needs to be updated on same",
+      "subcategory_tags": [
+        "metric_accuracy"
+      ]
+    },
+    {
       "review_id": "14828376724",
       "source": "app_store",
       "rating": 1,
@@ -6571,42 +6607,43 @@
       "subcategory_tags": [
         "metric_accuracy"
       ]
-    },
-    {
-      "review_id": "14674278892",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-10-16T10:28:52-07:00",
-      "text": "Step counts are off more than before they “improved” step accuracy. The pace of aging analysis is flawed, in that you are not compared to fitness standards, you are compared to yourself. Not helpful.  And don’t get me started on it inability to differentiate between light sleep, and being awake. He seems to think if you are in a prone position, you are asleep.",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "sleep_accuracy",
-        "personalization_use_case_fit"
-      ]
-    },
-    {
-      "review_id": "14673442014",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-10-16T06:27:01-07:00",
-      "text": "Too expensive, I will be getting an Apple Watch   Why pay more than 200 dls for this service.  AI is not accurate.  Very expensive service and not happy with it.",
-      "subcategory_tags": [
-        "price_value_perception",
-        "metric_accuracy"
-      ]
-    },
-    {
-      "review_id": "14671501351",
-      "source": "app_store",
-      "rating": 3,
-      "date": "2026-10-15T17:25:41-07:00",
-      "text": "The HR accuracy seems to vary greatly, depending on what sort of activity I’m engaged in.  Cycling is fine.  Running is inconsistent.  Rowing, weight training, and anything else with moving arms is off by 10-40 bpm.",
-      "subcategory_tags": [
-        "metric_accuracy"
-      ]
     }
   ],
   "metric_accuracy": [
+    {
+      "review_id": "14849239826",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-11-29T04:33:05-07:00",
+      "text": "The sleep function doesn’t work very well if at all. Steps, calorie burn, and healthspan, are consistently inaccurate. It makes up for it by being slow to calculate and misdetecting activities.",
+      "subcategory_tags": [
+        "sleep_accuracy",
+        "metric_accuracy",
+        "activity_detection"
+      ]
+    },
+    {
+      "review_id": "14848316362",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-11-28T22:42:57-07:00",
+      "text": "Не отображает высоту в тренировках. Горные наборы высоты в трейлранинге и трекинге не видит. Потдержка ужасная. 3 чел написало просит постоянно то скриншоты, то доказательства с других приложений, то фото браслета и тд. Плюс перестал показываться хэлф мониторинг предыдущих дней. Грущу что стало плохо и потдержка не помогает. И не понимаю теперь на какую альтернативу заменить . .((",
+      "subcategory_tags": [
+        "missing_metrics",
+        "support_resolution_quality",
+        "metric_accuracy"
+      ]
+    },
+    {
+      "review_id": "d2db23d3-f40f-4fa6-83cd-e8e69cdcbf47",
+      "source": "google_play",
+      "rating": 4,
+      "date": "2026-11-29T04:31:12+00:00",
+      "text": "steps are inaccurate atleast differencr of 30% app needs to be updated on same",
+      "subcategory_tags": [
+        "metric_accuracy"
+      ]
+    },
     {
       "review_id": "cabaac20-967b-4ae1-a4ab-48b28bd19b9e",
       "source": "google_play",
@@ -6917,48 +6954,21 @@
       "subcategory_tags": [
         "metric_accuracy"
       ]
-    },
-    {
-      "review_id": "14665394472",
-      "source": "app_store",
-      "rating": 4,
-      "date": "2026-10-14T05:28:49-07:00",
-      "text": "Love Whoop. Great insights. I have the medical grade. Sometimes the updates don’t always makes sense though clearly they are trying to improve it always. I like seeing the patterns of sleep and working out and how much strain I have on a given day. Sometimes confused though that you can get for example a 13 for a workout with weights and by days end a full strain number barely higher ( after a day of working or errands or a few miles walk).  So occasionally the numbers don’t fully jibe with how I feel my day has gone but overall it’s solid.",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "sleep_satisfaction"
-      ]
-    },
-    {
-      "review_id": "14664547671",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-10-13T23:46:58-07:00",
-      "text": "This is probably the most expensive annual digital subscription I’ve tried, and the value is just not there. The hardware is cheaply made, the app and data are not very reliable, and the customer support is literally just email replies written by an LLM. The app constantly hounds you in a grindset tone, no matter how you update your profile and goals. The only positive experience I’ve had with it is that the battery does last a couple of weeks. Attempting to turn off annual auto renew is almost impossible, and the cancellation UX they use is probably unlawful in several states with recent regulations.",
-      "subcategory_tags": [
-        "price_value_perception",
-        "build_quality_perception",
-        "metric_accuracy",
-        "ai_only_support_channel",
-        "personalization_use_case_fit",
-        "battery_life",
-        "billing_disputes"
-      ]
-    },
-    {
-      "review_id": "b8444113-bfce-47de-9d62-f03407aadb30",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2026-10-13T08:26:46+00:00",
-      "text": "The July update has not been communicated well and I'm struggle to get anything tracked accurately, with no assistance from support team.",
-      "subcategory_tags": [
-        "update_failures",
-        "metric_accuracy",
-        "support_responsiveness"
-      ]
     }
   ],
   "activity_detection": [
+    {
+      "review_id": "14849239826",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-11-29T04:33:05-07:00",
+      "text": "The sleep function doesn’t work very well if at all. Steps, calorie burn, and healthspan, are consistently inaccurate. It makes up for it by being slow to calculate and misdetecting activities.",
+      "subcategory_tags": [
+        "sleep_accuracy",
+        "metric_accuracy",
+        "activity_detection"
+      ]
+    },
     {
       "review_id": "14828376724",
       "source": "app_store",
@@ -7309,18 +7319,6 @@
         "ongoing_disconnects",
         "activity_detection",
         "feature_ui_friction"
-      ]
-    },
-    {
-      "review_id": "14335307574",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-07-22T11:00:08-07:00",
-      "text": "It’s cool to see the tracking for like simple workouts and jogs, but if you do intense physical contact sports like mma it does a horrible job of tracking your stats. I have had multiple sessions where it just gives me a blank time period when I’m working out and it’s very frustrating. Sometimes it works but it’s very in consistent. Also the price is so much for something so simple. Buying an Apple Watch is the same thing but no subscription.",
-      "subcategory_tags": [
-        "activity_detection",
-        "personalization_use_case_fit",
-        "price_value_perception"
       ]
     }
   ],
@@ -9413,6 +9411,18 @@
   ],
   "customer_support": [
     {
+      "review_id": "14848316362",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-11-28T22:42:57-07:00",
+      "text": "Не отображает высоту в тренировках. Горные наборы высоты в трейлранинге и трекинге не видит. Потдержка ужасная. 3 чел написало просит постоянно то скриншоты, то доказательства с других приложений, то фото браслета и тд. Плюс перестал показываться хэлф мониторинг предыдущих дней. Грущу что стало плохо и потдержка не помогает. И не понимаю теперь на какую альтернативу заменить . .((",
+      "subcategory_tags": [
+        "missing_metrics",
+        "support_resolution_quality",
+        "metric_accuracy"
+      ]
+    },
+    {
       "review_id": "8c5fa4be-0222-4d11-8e6a-c9b2ea4d990c",
       "source": "google_play",
       "rating": 1,
@@ -9760,17 +9770,6 @@
         "ongoing_disconnects",
         "crashes_freezes",
         "support_responsiveness"
-      ]
-    },
-    {
-      "review_id": "d20107ed-a0dc-420d-894c-284346d61968",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-09-11T23:53:17+00:00",
-      "text": "app doesnt show calories burned by activity. ai support says tap on the activity but my app doesnt show it even after an update!",
-      "subcategory_tags": [
-        "missing_metrics",
-        "ai_only_support_channel"
       ]
     }
   ],
@@ -10137,6 +10136,18 @@
   ],
   "support_resolution_quality": [
     {
+      "review_id": "14848316362",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-11-28T22:42:57-07:00",
+      "text": "Не отображает высоту в тренировках. Горные наборы высоты в трейлранинге и трекинге не видит. Потдержка ужасная. 3 чел написало просит постоянно то скриншоты, то доказательства с других приложений, то фото браслета и тд. Плюс перестал показываться хэлф мониторинг предыдущих дней. Грущу что стало плохо и потдержка не помогает. И не понимаю теперь на какую альтернативу заменить . .((",
+      "subcategory_tags": [
+        "missing_metrics",
+        "support_resolution_quality",
+        "metric_accuracy"
+      ]
+    },
+    {
       "review_id": "8c5fa4be-0222-4d11-8e6a-c9b2ea4d990c",
       "source": "google_play",
       "rating": 1,
@@ -10487,18 +10498,6 @@
         "data_sync_delays",
         "support_resolution_quality",
         "personalization_use_case_fit"
-      ]
-    },
-    {
-      "review_id": "6f0bda1f-76a7-4117-8db4-a124e1713abb",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-08-16T06:29:51+00:00",
-      "text": "I decided to upgrade after a free trial with a borrowed device. I pushed the in-app upgrade button to find that no device will be sent, and I now don't have one as I returned my friends. Within 5-minutes, I email customer service who says we can cancel the subscription and order a new one with watch. Then they change their minds! I send a follow up email explaining my situation. They respond with a template AI email. Shows what they think about their customers.",
-      "subcategory_tags": [
-        "billing_disputes",
-        "ai_only_support_channel",
-        "support_resolution_quality"
       ]
     }
   ],
@@ -13915,6 +13914,17 @@
   ],
   "platform_parity": [
     {
+      "review_id": "14846422777",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-11-28T11:16:48-07:00",
+      "text": "Expensive. And not even updated for duo.",
+      "subcategory_tags": [
+        "price_value_perception",
+        "android_feature_gaps"
+      ]
+    },
+    {
       "review_id": "90370378-7b0c-4e7c-b2f0-119ba4b79c64",
       "source": "google_play",
       "rating": 3,
@@ -14239,20 +14249,20 @@
         "android_specific_bugs",
         "android_feature_gaps"
       ]
-    },
-    {
-      "review_id": "75d3df67-76db-43c6-b15d-f99f72ef991e",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2025-10-12T09:17:56",
-      "text": "amazing app, chat needs work doesn't work on Android it's all mixed up",
-      "subcategory_tags": [
-        "android_specific_bugs",
-        "notification_community_issues"
-      ]
     }
   ],
   "android_feature_gaps": [
+    {
+      "review_id": "14846422777",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-11-28T11:16:48-07:00",
+      "text": "Expensive. And not even updated for duo.",
+      "subcategory_tags": [
+        "price_value_perception",
+        "android_feature_gaps"
+      ]
+    },
     {
       "review_id": "90370378-7b0c-4e7c-b2f0-119ba4b79c64",
       "source": "google_play",
@@ -14568,16 +14578,6 @@
         "android_feature_gaps",
         "android_specific_bugs",
         "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "f090630a-c6a2-4479-a311-576242a76378",
-      "source": "google_play",
-      "rating": 3,
-      "date": "2022-11-13T08:46:05",
-      "text": "Doesn't appear as Feature packed as the iPhone app Would be nice to have a widget to accompany the device and the app like The iPhone app I do find the data to be reliable and accurate view reflecting how I am feeling day to day.",
-      "subcategory_tags": [
-        "android_feature_gaps"
       ]
     }
   ],
@@ -15640,6 +15640,18 @@
   ],
   "feature_requests": [
     {
+      "review_id": "14848316362",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-11-28T22:42:57-07:00",
+      "text": "Не отображает высоту в тренировках. Горные наборы высоты в трейлранинге и трекинге не видит. Потдержка ужасная. 3 чел написало просит постоянно то скриншоты, то доказательства с других приложений, то фото браслета и тд. Плюс перестал показываться хэлф мониторинг предыдущих дней. Грущу что стало плохо и потдержка не помогает. И не понимаю теперь на какую альтернативу заменить . .((",
+      "subcategory_tags": [
+        "missing_metrics",
+        "support_resolution_quality",
+        "metric_accuracy"
+      ]
+    },
+    {
       "review_id": "14841054992",
       "source": "app_store",
       "rating": 4,
@@ -15961,17 +15973,6 @@
       "text": "Has probably been the most consistent thing in the last 7 years of my life haha. I love it and they keep getting better. Best device for people who train hard and want to make lifestyle changes according to how their body is responding. My body has changed a lot over the last 7 years and I can change accordingly backed by my specific data. Game changer- get it!",
       "subcategory_tags": [
         "personalization_use_case_fit"
-      ]
-    },
-    {
-      "review_id": "14645562870",
-      "source": "app_store",
-      "rating": 3,
-      "date": "2026-10-09T04:58:36-07:00",
-      "text": "All the information is great and all but simple things would make this app better.\nWhen starting an activity it clearly shows on your phones home screen, why not allow us to change activities within that feature vs having to manually open the app, end activity, and start a new activity. And allow us to have favorite activities. I have been stretching every morning and to this date it never comes up as a most recent. Makes no sense.",
-      "subcategory_tags": [
-        "feature_ui_friction",
-        "missing_activity_types"
       ]
     }
   ],
@@ -16310,6 +16311,18 @@
   ],
   "missing_metrics": [
     {
+      "review_id": "14848316362",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-11-28T22:42:57-07:00",
+      "text": "Не отображает высоту в тренировках. Горные наборы высоты в трейлранинге и трекинге не видит. Потдержка ужасная. 3 чел написало просит постоянно то скриншоты, то доказательства с других приложений, то фото браслета и тд. Плюс перестал показываться хэлф мониторинг предыдущих дней. Грущу что стало плохо и потдержка не помогает. И не понимаю теперь на какую альтернативу заменить . .((",
+      "subcategory_tags": [
+        "missing_metrics",
+        "support_resolution_quality",
+        "metric_accuracy"
+      ]
+    },
+    {
       "review_id": "14829349421",
       "source": "app_store",
       "rating": 1,
@@ -16627,17 +16640,6 @@
       "text": "The Whoop App has a lot of things but is still missing a lot of things.\n\nWhen logging an activity, it gives a bunch of options but certain things are missing. For instance there is an activity for “foam rolling”. In addition to foam rolling, we do a lot of trigger point rolling with a lacrosse ball. No option for that or to even add it.\n\nSame with logging supplements, medication, etc.\nThere is something for TRT but not for peptides.\n\nOverall the app is full of useful things but it’s minor details.",
       "subcategory_tags": [
         "missing_activity_types",
-        "missing_metrics"
-      ]
-    },
-    {
-      "review_id": "14370112701",
-      "source": "app_store",
-      "rating": 5,
-      "date": "2026-07-31T03:57:42-07:00",
-      "text": "I have use WHOOP for over seven years and I can’t imagine life without it. I’ve seen it developed into a tool that not only helps me with my workouts and recoveries but my every day life ! \n\nMy father became suddenly ill and I found myself 1300 miles away from home without my CrossFit classes for over two months and WHOOP instructed me daily how to stay fit while I was taking care of my dad with only a resistance band.\n\nI ask WHOOP questions from diet to exercise to rest and encouraged me to get my bio markers done !  It was simple to add previous blood test to my app. I’m glad I did. Not only did it tell me what they were but how to make them better. \n\nI don’t go anywhere without my WHOOP! I’ve worn it for over 2500 days and I plan to wear it to my grave. Let’s see how that works?! 😀",
-      "subcategory_tags": [
-        "ai_positive_reception",
         "missing_metrics"
       ]
     }

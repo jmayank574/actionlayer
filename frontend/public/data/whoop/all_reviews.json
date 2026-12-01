@@ -1,5 +1,80 @@
 [
   {
+    "review_id": "14849812085",
+    "source": "app_store",
+    "rating": 5,
+    "date": "2026-11-29T07:17:13-07:00",
+    "text": "I love that my whoop can track and then make connections that are happening in my body",
+    "parent_category_tags": [
+      "nan"
+    ],
+    "subcategory_tags": [
+      "nan"
+    ]
+  },
+  {
+    "review_id": "14849239826",
+    "source": "app_store",
+    "rating": 1,
+    "date": "2026-11-29T04:33:05-07:00",
+    "text": "The sleep function doesn’t work very well if at all. Steps, calorie burn, and healthspan, are consistently inaccurate. It makes up for it by being slow to calculate and misdetecting activities.",
+    "parent_category_tags": [
+      "sleep_tracking",
+      "data_accuracy",
+      "data_accuracy"
+    ],
+    "subcategory_tags": [
+      "sleep_accuracy",
+      "metric_accuracy",
+      "activity_detection"
+    ]
+  },
+  {
+    "review_id": "14848316362",
+    "source": "app_store",
+    "rating": 1,
+    "date": "2026-11-28T22:42:57-07:00",
+    "text": "Не отображает высоту в тренировках. Горные наборы высоты в трейлранинге и трекинге не видит. Потдержка ужасная. 3 чел написало просит постоянно то скриншоты, то доказательства с других приложений, то фото браслета и тд. Плюс перестал показываться хэлф мониторинг предыдущих дней. Грущу что стало плохо и потдержка не помогает. И не понимаю теперь на какую альтернативу заменить . .((",
+    "parent_category_tags": [
+      "feature_requests",
+      "customer_support",
+      "data_accuracy"
+    ],
+    "subcategory_tags": [
+      "missing_metrics",
+      "support_resolution_quality",
+      "metric_accuracy"
+    ]
+  },
+  {
+    "review_id": "d2db23d3-f40f-4fa6-83cd-e8e69cdcbf47",
+    "source": "google_play",
+    "rating": 4,
+    "date": "2026-11-29T04:31:12+00:00",
+    "text": "steps are inaccurate atleast differencr of 30% app needs to be updated on same",
+    "parent_category_tags": [
+      "data_accuracy"
+    ],
+    "subcategory_tags": [
+      "metric_accuracy"
+    ]
+  },
+  {
+    "review_id": "14846422777",
+    "source": "app_store",
+    "rating": 1,
+    "date": "2026-11-28T11:16:48-07:00",
+    "text": "Expensive. And not even updated for duo.",
+    "parent_category_tags": [
+      "pricing_billing",
+      "platform_parity"
+    ],
+    "subcategory_tags": [
+      "price_value_perception",
+      "android_feature_gaps"
+    ]
+  },
+  {
     "review_id": "6a93e99f-c4b0-4f48-9452-67aa053d118e",
     "source": "google_play",
     "rating": 2,
