@@ -1,6 +1,37 @@
 {
   "pricing_billing": [
     {
+      "review_id": "14853782031",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-11-30T06:14:42-07:00",
+      "text": "It doesn’t take long to adapt your app to support the duo. Come on and get it done.",
+      "subcategory_tags": [
+        "plan_trial_structure"
+      ]
+    },
+    {
+      "review_id": "14851942722",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-11-29T18:39:05-07:00",
+      "text": "They’ll send you a band for “free” but beware if you don’t activate it within a certain timeframe, they will charge you $110.",
+      "subcategory_tags": [
+        "billing_disputes",
+        "plan_trial_structure"
+      ]
+    },
+    {
+      "review_id": "14851482220",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-11-29T15:53:12-07:00",
+      "text": "You have to pay three hundred and something to use this app. That’s what I paid for the whoop itself. I just returned it as fast as I got it.",
+      "subcategory_tags": [
+        "price_value_perception"
+      ]
+    },
+    {
       "review_id": "14846422777",
       "source": "app_store",
       "rating": 1,
@@ -313,43 +344,19 @@
         "personalization_use_case_fit",
         "missing_activity_types"
       ]
-    },
-    {
-      "review_id": "14732202299",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-10-30T21:01:52-07:00",
-      "text": "Just be aware that many Whoop’s don’t actually work. They give you wrong data or no data which calls in to question all their data. Then when you try to replace the faulty product you get a long list of ridiculous actions to perform.  Don’t waste your money. And there is no real guarantee.",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "support_resolution_quality",
-        "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "10a0acf9-6b3c-4317-96c0-e5508e323955",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-10-29T20:51:16+00:00",
-      "text": "Membership was charged during trial. I returned the device on Oct 6 within the 30-day return window and I am still waiting for the membership refund. Support has not replied to my emails for weeks. Please fix the refund process.",
-      "subcategory_tags": [
-        "billing_disputes",
-        "support_responsiveness"
-      ]
-    },
-    {
-      "review_id": "14725534590",
-      "source": "app_store",
-      "rating": 2,
-      "date": "2026-10-29T05:48:19-07:00",
-      "text": "I love whoop and have used it for years. I will continue to use it, however, very disappointed in the company for going the money grabbing route and distributing a wired charger with the new generation devices and asking users to pay an extra $50 for the wireless charger which was their standard with previous generations. Part of the appeal of the product was that you never have to take it off and have truly continuous data for years on end. Intentional charger regression in order to make a quick buck selling extra chargers seems to go against the whole ethos of the original company and product.",
-      "subcategory_tags": [
-        "price_value_perception",
-        "build_quality_perception"
-      ]
     }
   ],
   "price_value_perception": [
+    {
+      "review_id": "14851482220",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-11-29T15:53:12-07:00",
+      "text": "You have to pay three hundred and something to use this app. That’s what I paid for the whoop itself. I just returned it as fast as I got it.",
+      "subcategory_tags": [
+        "price_value_perception"
+      ]
+    },
     {
       "review_id": "14846422777",
       "source": "app_store",
@@ -685,21 +692,20 @@
         "price_value_perception",
         "metric_accuracy"
       ]
-    },
-    {
-      "review_id": "0f171849-4799-4579-8fd6-23ea031298e3",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-10-15T15:15:50+00:00",
-      "text": "Very Disappointing For the past week, my WHOOP has been constantly disconnecting. I've contacted support several times, but their only solution is to restart and reconnect, which doesn't fix the issue. For such an expensive subscription, this is unacceptable. There are plenty of free alternatives, but I paid for WHOOP expecting at least a stable, reliable service. Extremely disappointing!",
-      "subcategory_tags": [
-        "ongoing_disconnects",
-        "support_resolution_quality",
-        "price_value_perception"
-      ]
     }
   ],
   "billing_disputes": [
+    {
+      "review_id": "14851942722",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-11-29T18:39:05-07:00",
+      "text": "They’ll send you a band for “free” but beware if you don’t activate it within a certain timeframe, they will charge you $110.",
+      "subcategory_tags": [
+        "billing_disputes",
+        "plan_trial_structure"
+      ]
+    },
     {
       "review_id": "f3164b47-7817-4058-904c-63e91e1b9879",
       "source": "google_play",
@@ -1041,21 +1047,30 @@
         "billing_disputes",
         "plan_trial_structure"
       ]
-    },
-    {
-      "review_id": "14467695272",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-08-24T13:06:06-07:00",
-      "text": "Very disappointing customer service experience with WHOOP. I purchased a subscription as a gift for my girlfriend, and she only used it for one year. When I tried to cancel the subscription, I contacted customer service on two different occasions, but they were not able to help me.\n\nBoth times, I was simply referred to send an email instead of having the issue resolved directly. I expected much better customer service, especially when trying to cancel a subscription.\n\nI would not recommend this company based on my experience with their customer service.",
-      "subcategory_tags": [
-        "billing_disputes",
-        "support_responsiveness",
-        "support_resolution_quality"
-      ]
     }
   ],
   "plan_trial_structure": [
+    {
+      "review_id": "14853782031",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-11-30T06:14:42-07:00",
+      "text": "It doesn’t take long to adapt your app to support the duo. Come on and get it done.",
+      "subcategory_tags": [
+        "plan_trial_structure"
+      ]
+    },
+    {
+      "review_id": "14851942722",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-11-29T18:39:05-07:00",
+      "text": "They’ll send you a band for “free” but beware if you don’t activate it within a certain timeframe, they will charge you $110.",
+      "subcategory_tags": [
+        "billing_disputes",
+        "plan_trial_structure"
+      ]
+    },
     {
       "review_id": "14828376724",
       "source": "app_store",
@@ -1375,28 +1390,6 @@
       "subcategory_tags": [
         "price_value_perception",
         "plan_trial_structure"
-      ]
-    },
-    {
-      "review_id": "b34c2826-8a84-4a3c-9920-d04d9b0b0d43",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2025-12-25T11:03:56",
-      "text": "I'm not giving out my credit card number a year in advance, in an insecure medium, without any chance to even test out the product. Absolutely ridiculous to prevent the setup if a new account like that",
-      "subcategory_tags": [
-        "plan_trial_structure",
-        "billing_disputes"
-      ]
-    },
-    {
-      "review_id": "13478711002",
-      "source": "app_store",
-      "rating": 2,
-      "date": "2025-12-05T10:17:01-07:00",
-      "text": "There’s an inability to upgrade individual devices in the family plan. Whoop wants you to cancel the family plan, upgrade the device on the individual account, and then get on a new family plan. Doing this, you lose a ton of membership time and pay for multiple plans in a year. Fitness wise, it’s great but expensive.",
-      "subcategory_tags": [
-        "plan_trial_structure",
-        "price_value_perception"
       ]
     }
   ],
@@ -8069,6 +8062,16 @@
   ],
   "ai_coach": [
     {
+      "review_id": "bbee78b2-c29c-41a1-a54e-2de7b34c4b0f",
+      "source": "google_play",
+      "rating": 5,
+      "date": "2026-11-30T19:14:45+00:00",
+      "text": "this is great. helps plan personalized workouts and monitors steps as well as anything you can possibly imagine needing in a virtual coach",
+      "subcategory_tags": [
+        "ai_positive_reception"
+      ]
+    },
+    {
       "review_id": "14843023284",
       "source": "app_store",
       "rating": 1,
@@ -8386,17 +8389,6 @@
         "ai_reliability_bugs",
         "android_specific_bugs",
         "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "14550499817",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-09-14T15:17:32-07:00",
-      "text": "When the AI created a workout plan and started, I couldn’t see what to do: it just redirects to the default workout tracker. I do wanna make the most of the suggested workout plan, so please please fix this asap",
-      "subcategory_tags": [
-        "ai_reliability_bugs",
-        "feature_ui_friction"
       ]
     }
   ],
@@ -9082,6 +9074,16 @@
   ],
   "ai_positive_reception": [
     {
+      "review_id": "bbee78b2-c29c-41a1-a54e-2de7b34c4b0f",
+      "source": "google_play",
+      "rating": 5,
+      "date": "2026-11-30T19:14:45+00:00",
+      "text": "this is great. helps plan personalized workouts and monitors steps as well as anything you can possibly imagine needing in a virtual coach",
+      "subcategory_tags": [
+        "ai_positive_reception"
+      ]
+    },
+    {
       "review_id": "14837809213",
       "source": "app_store",
       "rating": 5,
@@ -9397,19 +9399,19 @@
       "subcategory_tags": [
         "ai_positive_reception"
       ]
-    },
-    {
-      "review_id": "14302486687",
-      "source": "app_store",
-      "rating": 5,
-      "date": "2026-07-14T08:15:31-07:00",
-      "text": "Accurate and reliable. With the all new AI you basically have a training coach on your wrist.",
-      "subcategory_tags": [
-        "ai_positive_reception"
-      ]
     }
   ],
   "customer_support": [
+    {
+      "review_id": "14853090159",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-11-30T02:42:34-07:00",
+      "text": "Informative but terrible customer service",
+      "subcategory_tags": [
+        "support_responsiveness"
+      ]
+    },
     {
       "review_id": "14848316362",
       "source": "app_store",
@@ -9759,21 +9761,19 @@
         "price_value_perception",
         "support_responsiveness"
       ]
-    },
-    {
-      "review_id": "14568178046",
-      "source": "app_store",
-      "rating": 2,
-      "date": "2026-09-19T05:52:13-07:00",
-      "text": "I’ve been using WHOOP, but after switching to a new iPhone, I was unable to access my existing account through the iOS app. The app keeps showing a blank “ERROR” message.\n\nMy credentials are correct, and I can successfully log into the same account through the WHOOP website and see my membership and payment history. I also reset my password, reinstalled the app, and followed the recommended troubleshooting steps, but the issue remains.\n\nI contacted WHOOP Support and opened a support case, but I still cannot access my account through the app.\n\nIt’s extremely frustrating to have an active membership and working account but be unable to use the app after switching phones. I hope WHOOP addresses this issue quickly and improves the login experience.\n\nI would not expect this kind of issue from a paid service.",
-      "subcategory_tags": [
-        "ongoing_disconnects",
-        "crashes_freezes",
-        "support_responsiveness"
-      ]
     }
   ],
   "support_responsiveness": [
+    {
+      "review_id": "14853090159",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-11-30T02:42:34-07:00",
+      "text": "Informative but terrible customer service",
+      "subcategory_tags": [
+        "support_responsiveness"
+      ]
+    },
     {
       "review_id": "f3164b47-7817-4058-904c-63e91e1b9879",
       "source": "google_play",
@@ -10116,19 +10116,6 @@
       "subcategory_tags": [
         "crashes_freezes",
         "sleep_accuracy",
-        "support_responsiveness",
-        "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "039a86e5-41cf-4c94-bd2b-1d4bad82b5a6",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-06-02T03:36:25",
-      "text": "Had the device for 50+ days .. the latest update is full of bugs. says it has synced then shows me no stats and keeps merging days on my activity log can't seem to reset it and there's no place to notify the company of these issues so I have to resort to giving a bad review. $400 buyers remorse",
-      "subcategory_tags": [
-        "update_failures",
-        "data_sync_delays",
         "support_responsiveness",
         "price_value_perception"
       ]
