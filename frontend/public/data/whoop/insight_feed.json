@@ -1,8 +1,8 @@
 {
   "scope": "combined_overlap",
-  "window_label": "Aug 2026–Oct 2026",
-  "window_start": "2026-08-01",
-  "window_end": "2026-10-31",
+  "window_label": "Sep 2026–Nov 2026",
+  "window_start": "2026-09-01",
+  "window_end": "2026-11-30",
   "priority_score_formula": "priority_score = recent_count * abs(pp_delta) -- rewards both real volume and real movement together. A 10pp swing on 5 reviews (score 50) ranks below a 3pp swing on 40 reviews (score 120), matching the product intuition that a moderate move backed by a lot of real signal deserves more attention than a dramatic move on a handful of reviews. Tunable: swap in recent_count**0.5 * abs(pp_delta) to dampen volume's influence, or multiply by baseline_total if categories with a thin baseline should also be discounted.",
   "zone_a_min_volume": 15,
   "zone_a_min_volume_reasoning": "15 recent mentions -- well above the 5-mention floor used elsewhere just to judge whether a rate is measurable at all; this feed is answering 'what should someone act on this week,' which needs real confidence in the number, not just statistical measurability.",
@@ -14,43 +14,43 @@
       "watch_reason": "Only ~1.1% of the sample by volume (2 of 180), but this is where an inaccurate or delayed signal has the highest real-world stakes of anything in this taxonomy — a missed cardiac irregularity detection is a different category of consequence than a wrong step count. Frequency rank should not determine how visible this category is downstream.",
       "status": "watching",
       "title": "Health-Signal Reliability & Medical-Adjacent Trust: mentions down this period",
-      "narrative": "Health-Signal Reliability & Medical-Adjacent Trust fell from 2.1% to 1.5% of reviews over Aug 2026–Oct 2026 — 0.7x baseline. 7 reviews now reference this, primarily driven by ECG / Blood Pressure Feature Reliability (-1.1pp). 57% of these reviews are rated 4-5 stars.",
+      "narrative": "Health-Signal Reliability & Medical-Adjacent Trust fell from 2.1% to 1.2% of reviews over Sep 2026–Nov 2026 — 0.6x baseline. 5 reviews now reference this, primarily driven by ECG / Blood Pressure Feature Reliability (-1.0pp). 40% of these reviews are rated 4-5 stars.",
       "recommended_action": "Low volume, high stakes -- keep watching closely rather than deprioritizing on volume alone.",
-      "recent_rate_pct": 1.48,
-      "baseline_rate_pct": 2.118,
-      "pp_delta": -0.638,
-      "ratio": 0.7,
-      "recent_pct_positive": 57.1,
-      "recent_pct_negative": 28.6,
-      "sentiment_delta": 36.3,
-      "recent_count": 7,
-      "recent_total": 473,
-      "baseline_count": 24,
-      "baseline_total": 1133,
-      "subcategory_contribution_sum_pct": 1.48,
+      "recent_rate_pct": 1.244,
+      "baseline_rate_pct": 2.112,
+      "pp_delta": -0.868,
+      "ratio": 0.59,
+      "recent_pct_positive": 40.0,
+      "recent_pct_negative": 60.0,
+      "sentiment_delta": 15.0,
+      "recent_count": 5,
+      "recent_total": 402,
+      "baseline_count": 28,
+      "baseline_total": 1326,
+      "subcategory_contribution_sum_pct": 1.244,
       "multi_label_note": null,
       "top_drivers": [
         {
           "category_id": "ecg_bp_feature_reliability",
           "name": "ECG / Blood Pressure Feature Reliability",
-          "recent_rate_pct": 1.057,
-          "baseline_rate_pct": 2.118,
-          "pp_delta": -1.061,
-          "verdict": "stable",
+          "recent_rate_pct": 0.995,
+          "baseline_rate_pct": 2.036,
+          "pp_delta": -1.041,
+          "verdict": "insufficient_recent_occurrences",
           "quote": {
-            "review_id": "14599386541",
-            "source": "app_store",
-            "rating": 5,
-            "date": "2026-09-27T05:40:31-07:00",
-            "text": "I have had my Whoop band for now over a month and it is amazing, some tracking my sleep to my recovery and my blood pressure. This device is elevated above the rest in the market. I strongly recommend it."
+            "review_id": "da4579d4-0663-4d50-8ab3-818922b348e0",
+            "source": "google_play",
+            "rating": 1,
+            "date": "2026-11-11T06:29:40+00:00",
+            "text": "I dont think it deserves this much expencive and then every yearly subscriptions not worth it the blood pressure and some other things I think i does from assumptions I would recommend those huwai ,samsung or app watches much better than this"
           }
         },
         {
           "category_id": "cardiac_detection_trust",
           "name": "Cardiac / Irregularity Detection Trust",
-          "recent_rate_pct": 0.423,
-          "baseline_rate_pct": 0.0,
-          "pp_delta": 0.423,
+          "recent_rate_pct": 0.249,
+          "baseline_rate_pct": 0.075,
+          "pp_delta": 0.173,
           "verdict": "insufficient_recent_occurrences",
           "quote": {
             "review_id": "14626125169",
@@ -63,21 +63,21 @@
       ],
       "quotes": [
         {
+          "review_id": "da4579d4-0663-4d50-8ab3-818922b348e0",
+          "source": "google_play",
+          "rating": 1,
+          "date": "2026-11-11T06:29:40+00:00",
+          "text": "I dont think it deserves this much expencive and then every yearly subscriptions not worth it the blood pressure and some other things I think i does from assumptions I would recommend those huwai ,samsung or app watches much better than this"
+        },
+        {
           "review_id": "14599386541",
           "source": "app_store",
           "rating": 5,
           "date": "2026-09-27T05:40:31-07:00",
           "text": "I have had my Whoop band for now over a month and it is amazing, some tracking my sleep to my recovery and my blood pressure. This device is elevated above the rest in the market. I strongly recommend it."
-        },
-        {
-          "review_id": "14672914795",
-          "source": "app_store",
-          "rating": 2,
-          "date": "2026-10-16T03:38:08-07:00",
-          "text": "Whoop doesn’t provide real time data, in some cases is very delayed where you may need to remove it from hand and put it back to wake it up, especially when you exercise. Also,You will need to add manually the Blood Pressure data. If someone is in perimenopause or menopause they should have the option to select bypassing seeing hormonal displays as it makes the screen to crowded if you are not interested or it doesn’t apply to you."
         }
       ],
-      "priority_score": 4.47
+      "priority_score": 4.34
     },
     "ai_coach": {
       "category_id": "ai_coach",
@@ -85,89 +85,162 @@
       "watch_category": true,
       "watch_reason": "~5.6% of sample volume for the parent overall, but ai_autonomy specifically — the sharpest complaint shape (\"I can't turn this off\") — is extremely thin: a full-dataset keyword check (see taxonomy_changelog.md, v2 Fix 1) found exactly one review in all 3,295 describing a user disabling the AI Coach and having it silently re-enable itself. It's kept as its own subcategory anyway, per the brief's instruction not to bury low-volume/ high-stakes signal, but \"watch\" here means \"watch for more examples,\" not \"confirmed at scale.\"",
       "status": "watching",
-      "title": "AI Coach & Automated Guidance: mentions up 1.2x this period",
-      "narrative": "AI Coach & Automated Guidance rose from 9.2% to 11.0% of reviews over Aug 2026–Oct 2026 — 1.2x baseline. 52 reviews now reference this, primarily driven by AI Coach Reliability & Bugs (+2.7pp). 31% of these reviews are rated 4-5 stars.",
+      "title": "AI Coach & Automated Guidance: steady, still monitoring",
+      "narrative": "AI Coach & Automated Guidance rose from 9.8% to 10.2% of reviews over Sep 2026–Nov 2026 — 1.0x baseline. 41 reviews now reference this, primarily driven by AI Coach Reliability & Bugs (+1.3pp). 27% of these reviews are rated 4-5 stars.",
       "recommended_action": "Low volume, high stakes -- keep watching closely rather than deprioritizing on volume alone.",
-      "recent_rate_pct": 10.994,
-      "baseline_rate_pct": 9.179,
-      "pp_delta": 1.814,
-      "ratio": 1.2,
-      "recent_pct_positive": 30.8,
-      "recent_pct_negative": 51.9,
-      "sentiment_delta": -23.0,
-      "recent_count": 52,
-      "recent_total": 473,
-      "baseline_count": 104,
-      "baseline_total": 1133,
-      "subcategory_contribution_sum_pct": 11.417,
+      "recent_rate_pct": 10.199,
+      "baseline_rate_pct": 9.804,
+      "pp_delta": 0.395,
+      "ratio": 1.04,
+      "recent_pct_positive": 26.8,
+      "recent_pct_negative": 51.2,
+      "sentiment_delta": -23.2,
+      "recent_count": 41,
+      "recent_total": 402,
+      "baseline_count": 130,
+      "baseline_total": 1326,
+      "subcategory_contribution_sum_pct": 10.447,
       "multi_label_note": null,
       "top_drivers": [
         {
           "category_id": "ai_reliability_bugs",
           "name": "AI Coach Reliability & Bugs",
-          "recent_rate_pct": 6.554,
-          "baseline_rate_pct": 3.883,
-          "pp_delta": 2.67,
-          "verdict": "spike",
+          "recent_rate_pct": 5.721,
+          "baseline_rate_pct": 4.374,
+          "pp_delta": 1.347,
+          "verdict": "stable",
           "quote": {
-            "review_id": "14705718569",
+            "review_id": "14843023284",
             "source": "app_store",
             "rating": 1,
-            "date": "2026-10-24T07:43:42-07:00",
-            "text": "Seems like there’s some good functionality in here somewhere, but the app is impossible to navigate and the AI can’t create anything that it’s supposed to. It says it will create workouts for you and then it never does and you’ll have to enter them manually. just really, really impossible to navigate"
+            "date": "2026-11-27T16:24:41-07:00",
+            "text": "Why did Whoop spend developer time on adding “Moments” when they really need to work on the Whoop AI? A real waste of time and resources."
           }
         },
         {
           "category_id": "ai_positive_reception",
           "name": "AI Coach Positive Reception",
-          "recent_rate_pct": 2.326,
-          "baseline_rate_pct": 4.237,
-          "pp_delta": -1.911,
+          "recent_rate_pct": 2.736,
+          "baseline_rate_pct": 4.072,
+          "pp_delta": -1.336,
           "verdict": "stable",
           "quote": {
-            "review_id": "14711993111",
-            "source": "app_store",
+            "review_id": "bbee78b2-c29c-41a1-a54e-2de7b34c4b0f",
+            "source": "google_play",
             "rating": 5,
-            "date": "2026-10-25T19:19:18-07:00",
-            "text": "Excelente monitor de actividades, salud y ejercicios. Su IA te permite ir más allá de monitoreo tradicional, día a día vas alimentando con información detallada a tu historial, permitiendo a Whoop producir soluciones más precisas para tu salud integral."
+            "date": "2026-11-30T19:14:45+00:00",
+            "text": "this is great. helps plan personalized workouts and monitors steps as well as anything you can possibly imagine needing in a virtual coach"
           }
         },
         {
           "category_id": "ai_autonomy",
           "name": "Forced / Non-Consensual AI Interaction",
-          "recent_rate_pct": 2.537,
-          "baseline_rate_pct": 1.236,
-          "pp_delta": 1.301,
+          "recent_rate_pct": 1.99,
+          "baseline_rate_pct": 1.659,
+          "pp_delta": 0.331,
           "verdict": "stable",
           "quote": {
-            "review_id": "14576383074",
-            "source": "app_store",
-            "rating": 2,
-            "date": "2026-09-21T07:18:47-07:00",
-            "text": "disabling the dumb AI chatbot is not possible and Strava integration never worked for me"
+            "review_id": "71943075-2418-41f7-beaa-7d45e72959c0",
+            "source": "google_play",
+            "rating": 1,
+            "date": "2026-11-14T01:01:23+00:00",
+            "text": "Awful experience so far. as soon as I installed it it prompted me to set up some AI experience. The AI overlay took up the entire screen and would not go away. I had to uninstall and reinstall the app in order to get the AI overlay to go away."
           }
         }
       ],
       "quotes": [
         {
-          "review_id": "14705718569",
+          "review_id": "14843023284",
           "source": "app_store",
           "rating": 1,
-          "date": "2026-10-24T07:43:42-07:00",
-          "text": "Seems like there’s some good functionality in here somewhere, but the app is impossible to navigate and the AI can’t create anything that it’s supposed to. It says it will create workouts for you and then it never does and you’ll have to enter them manually. just really, really impossible to navigate"
+          "date": "2026-11-27T16:24:41-07:00",
+          "text": "Why did Whoop spend developer time on adding “Moments” when they really need to work on the Whoop AI? A real waste of time and resources."
         },
         {
-          "review_id": "14645917488",
-          "source": "app_store",
-          "rating": 4,
-          "date": "2026-10-09T06:45:41-07:00",
-          "text": "I love my whoop, I just wish the AI had a memory of previous conversations and was a little more useful… I also wish the app crashed less especially during workouts…"
+          "review_id": "af751d9c-0b1d-4ded-8b39-512d175dac17",
+          "source": "google_play",
+          "rating": 3,
+          "date": "2026-11-19T23:43:48+00:00",
+          "text": "AI seems to ignore the plentiful data. It makes ridiculous recommendations. I would prefer it not have ai if Whoop won't make it worthwhile."
         }
       ],
-      "priority_score": 94.33
+      "priority_score": 16.2
+    },
+    "app_stability": {
+      "category_id": "app_stability",
+      "category_name": "App Stability & Performance",
+      "watch_category": false,
+      "watch_reason": null,
+      "status": "improving",
+      "title": "App Stability & Performance complaints are easing",
+      "narrative": "App Stability & Performance fell from 8.7% to 5.5% of reviews over Sep 2026–Nov 2026 — 0.6x baseline. 22 reviews now reference this, primarily driven by Crashes, Freezes & Unresponsive App (-3.5pp). 9% of these reviews are rated 4-5 stars.",
+      "recommended_action": "No action needed -- keep monitoring to confirm the drop holds.",
+      "recent_rate_pct": 5.473,
+      "baseline_rate_pct": 8.673,
+      "pp_delta": -3.2,
+      "ratio": 0.63,
+      "recent_pct_positive": 9.1,
+      "recent_pct_negative": 68.2,
+      "sentiment_delta": -0.5,
+      "recent_count": 22,
+      "recent_total": 402,
+      "baseline_count": 115,
+      "baseline_total": 1326,
+      "subcategory_contribution_sum_pct": 5.472,
+      "multi_label_note": null,
+      "top_drivers": [
+        {
+          "category_id": "crashes_freezes",
+          "name": "Crashes, Freezes & Unresponsive App",
+          "recent_rate_pct": 3.731,
+          "baseline_rate_pct": 7.24,
+          "pp_delta": -3.508,
+          "verdict": "decline",
+          "quote": {
+            "review_id": "d6eda2c2-5144-4735-8b43-c5584fa5e007",
+            "source": "google_play",
+            "rating": 1,
+            "date": "2026-11-16T21:22:34+00:00",
+            "text": "gave them all my info including my card. and now it crashes everytime I get half way thru the questions when ordering test and makes me start all over"
+          }
+        },
+        {
+          "category_id": "update_failures",
+          "name": "Update Failures & Friction",
+          "recent_rate_pct": 1.741,
+          "baseline_rate_pct": 2.489,
+          "pp_delta": -0.747,
+          "verdict": "stable",
+          "quote": {
+            "review_id": "14762901161",
+            "source": "app_store",
+            "rating": 1,
+            "date": "2026-11-07T11:52:01-07:00",
+            "text": "The data used to be solid, but then they changed the algorithm in July and it flattened the data so much that my heart rate that on other devices shows 175 on my whoop no longer gets above 150 even on extreme work outs. It’s practically useless since July."
+          }
+        }
+      ],
+      "quotes": [
+        {
+          "review_id": "d6eda2c2-5144-4735-8b43-c5584fa5e007",
+          "source": "google_play",
+          "rating": 1,
+          "date": "2026-11-16T21:22:34+00:00",
+          "text": "gave them all my info including my card. and now it crashes everytime I get half way thru the questions when ordering test and makes me start all over"
+        },
+        {
+          "review_id": "71943075-2418-41f7-beaa-7d45e72959c0",
+          "source": "google_play",
+          "rating": 1,
+          "date": "2026-11-14T01:01:23+00:00",
+          "text": "Awful experience so far. as soon as I installed it it prompted me to set up some AI experience. The AI overlay took up the entire screen and would not go away. I had to uninstall and reinstall the app in order to get the AI overlay to go away."
+        }
+      ],
+      "priority_score": 70.4
     }
   },
   "zone_a_ids": [
+    "app_stability",
     "ai_coach"
   ],
   "watch_zone_ids": [

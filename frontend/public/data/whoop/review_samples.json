@@ -1,6 +1,18 @@
 {
   "pricing_billing": [
     {
+      "review_id": "14858501216",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-01T08:15:21-07:00",
+      "text": "I use FitBod for my weekly exercise routine and when the exercise is done, Whoop literally doesn’t understand 1/4 of the uploaded exercises. I’m having to fill in too much to get it conveyed and the total lift lbs is never in line with my exercise app. These are basic decline crunches, Romanian dead lifts, dumbbell skull crush to name a few and Whoop doesn’t even know what they are. \nI’m not renewing $250 a year for membership just to see if I slept good or not. That’s basically the only benefit I’m getting from this vs Apple Watch. Wayyyy to expensive. Unless something changes soon, I’m dropping whoop when my annual subscription comes up for renewal in April 2027. I love the device and app but seriously, you need to do better at a fair price point. Could’ve renewed my annual fee w Black Friday deal for $200 but at the moment I wouldn’t renew for $100.   Pretty sure I would’ve lost four months doing that the way the confirmation screen was reading. Do better Whoop…",
+      "subcategory_tags": [
+        "missing_activity_types",
+        "price_value_perception",
+        "third_party_integration"
+      ]
+    },
+    {
       "review_id": "14853782031",
       "source": "app_store",
       "rating": 2,
@@ -332,21 +344,21 @@
         "sleep_satisfaction",
         "price_value_perception"
       ]
-    },
-    {
-      "review_id": "14733590321",
-      "source": "app_store",
-      "rating": 5,
-      "date": "2026-10-31T06:01:17-07:00",
-      "text": "I love my Whoop. I love the data it provides and how it helps me approach my health. I love that it is one of the only health devices that takes into account women’s health and menstrual cycles as part of the picture. I have had my whoop for a year and a half. It is the best tool out there for those who are interested in overall health or increasing healthspan. When the renewal came up I admit I seriously debated. When you first get the whoop you get something physical with the cost—but at renewal you are dropping the same price and receive nothing physical in return, and that was a little difficult to wrap my mind around. I personally think if Whoop sent a new band out at renewal they would increase their renewal rate because it is a psychological thing. However, I do love all that my whoop provides. You get as much out of it as you put into it. I wish there was more option for custom behavior tracking",
-      "subcategory_tags": [
-        "price_value_perception",
-        "personalization_use_case_fit",
-        "missing_activity_types"
-      ]
     }
   ],
   "price_value_perception": [
+    {
+      "review_id": "14858501216",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-01T08:15:21-07:00",
+      "text": "I use FitBod for my weekly exercise routine and when the exercise is done, Whoop literally doesn’t understand 1/4 of the uploaded exercises. I’m having to fill in too much to get it conveyed and the total lift lbs is never in line with my exercise app. These are basic decline crunches, Romanian dead lifts, dumbbell skull crush to name a few and Whoop doesn’t even know what they are. \nI’m not renewing $250 a year for membership just to see if I slept good or not. That’s basically the only benefit I’m getting from this vs Apple Watch. Wayyyy to expensive. Unless something changes soon, I’m dropping whoop when my annual subscription comes up for renewal in April 2027. I love the device and app but seriously, you need to do better at a fair price point. Could’ve renewed my annual fee w Black Friday deal for $200 but at the moment I wouldn’t renew for $100.   Pretty sure I would’ve lost four months doing that the way the confirmation screen was reading. Do better Whoop…",
+      "subcategory_tags": [
+        "missing_activity_types",
+        "price_value_perception",
+        "third_party_integration"
+      ]
+    },
     {
       "review_id": "14851482220",
       "source": "app_store",
@@ -680,17 +692,6 @@
         "price_value_perception",
         "feature_ui_friction",
         "missing_metrics"
-      ]
-    },
-    {
-      "review_id": "14673442014",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-10-16T06:27:01-07:00",
-      "text": "Too expensive, I will be getting an Apple Watch   Why pay more than 200 dls for this service.  AI is not accurate.  Very expensive service and not happy with it.",
-      "subcategory_tags": [
-        "price_value_perception",
-        "metric_accuracy"
       ]
     }
   ],
@@ -1739,6 +1740,16 @@
   ],
   "sleep_tracking": [
     {
+      "review_id": "98bef77a-df48-43f7-a034-b4125b1d05e6",
+      "source": "google_play",
+      "rating": 5,
+      "date": "2026-12-02T13:09:32+00:00",
+      "text": "is has been helping me by tracking my sleep, mood, exercise and helped me feel motivated.",
+      "subcategory_tags": [
+        "sleep_satisfaction"
+      ]
+    },
+    {
       "review_id": "14849239826",
       "source": "app_store",
       "rating": 1,
@@ -2067,16 +2078,6 @@
         "metric_accuracy",
         "sleep_accuracy",
         "personalization_use_case_fit"
-      ]
-    },
-    {
-      "review_id": "14665818872",
-      "source": "app_store",
-      "rating": 5,
-      "date": "2026-10-14T07:33:42-07:00",
-      "text": "I’ve been wearing my whoop band for several years now and it’s the best tool for optimizing your sleep and overall health.  Its also led me to quit alcohol completely after seeing how even the slightest amount can wreck my recovery and just how much it impacts my health the next day",
-      "subcategory_tags": [
-        "sleep_satisfaction"
       ]
     }
   ],
@@ -2437,6 +2438,16 @@
   ],
   "sleep_satisfaction": [
     {
+      "review_id": "98bef77a-df48-43f7-a034-b4125b1d05e6",
+      "source": "google_play",
+      "rating": 5,
+      "date": "2026-12-02T13:09:32+00:00",
+      "text": "is has been helping me by tracking my sleep, mood, exercise and helped me feel motivated.",
+      "subcategory_tags": [
+        "sleep_satisfaction"
+      ]
+    },
+    {
       "review_id": "14816872729",
       "source": "app_store",
       "rating": 5,
@@ -2741,16 +2752,6 @@
       "subcategory_tags": [
         "redesign_regression",
         "price_value_perception",
-        "sleep_satisfaction"
-      ]
-    },
-    {
-      "review_id": "14501414205",
-      "source": "app_store",
-      "rating": 5,
-      "date": "2026-09-02T04:31:09-07:00",
-      "text": "Whoop has helped me figure out my sleep so that I am more aware of how my daily habits directly affect my sleep!",
-      "subcategory_tags": [
         "sleep_satisfaction"
       ]
     }
@@ -3105,6 +3106,17 @@
   ],
   "hardware_wearability": [
     {
+      "review_id": "14857317111",
+      "source": "app_store",
+      "rating": 4,
+      "date": "2026-12-01T02:28:44-07:00",
+      "text": "Whoop provides meaningful and actionable insights. Nonetheless also suggests very well structured plans in how to improve your heath metrics. The hardware still is not at its best. Not so comfortable and during runs it dislocates and provide wrong information.",
+      "subcategory_tags": [
+        "comfort_fit",
+        "metric_accuracy"
+      ]
+    },
+    {
       "review_id": "38b21424-9b67-474e-803b-39c8c5433e70",
       "source": "google_play",
       "rating": 2,
@@ -3449,18 +3461,6 @@
         "comfort_fit",
         "activity_detection",
         "data_sync_delays"
-      ]
-    },
-    {
-      "review_id": "1e56220a-53e4-41bc-b57e-fa14540b782a",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2026-08-14T20:43:10+00:00",
-      "text": "I really wanted to like this, but the overall experience feels confusing and overwhelming. The app throws too much information and too many articles at you, and it’s often unclear what’s clickable. The sleep tracking has also made me more anxious, as I constantly check my sleep and recovery numbers. I dislike the strap mechanism—it’s awkward to adjust and gets uncomfortably wet in the shower, yet is difficult to dry. Overall, I’d prefer a much simpler, clearer experience.",
-      "subcategory_tags": [
-        "redesign_regression",
-        "sleep_accuracy",
-        "comfort_fit"
       ]
     }
   ],
@@ -3825,6 +3825,17 @@
   ],
   "comfort_fit": [
     {
+      "review_id": "14857317111",
+      "source": "app_store",
+      "rating": 4,
+      "date": "2026-12-01T02:28:44-07:00",
+      "text": "Whoop provides meaningful and actionable insights. Nonetheless also suggests very well structured plans in how to improve your heath metrics. The hardware still is not at its best. Not so comfortable and during runs it dislocates and provide wrong information.",
+      "subcategory_tags": [
+        "comfort_fit",
+        "metric_accuracy"
+      ]
+    },
+    {
       "review_id": "f3164b47-7817-4058-904c-63e91e1b9879",
       "source": "google_play",
       "rating": 1,
@@ -4153,16 +4164,6 @@
       "rating": 5,
       "date": "2026-02-10T13:27:42",
       "text": "Does not get any better learning about yourself than using one of these I have the mid-tier subscription with a 4.0 and completely satisfied with it. I've had it for about 4 years, I use a bicep band cuz I hate things around my wrists and definitely can't sleep with one on. If you're going to go bicep band my recommendation after years is get a second band so once a week when you charge the whoop swap bands and arms. Keeps smelling nice and manages your whoop tan line. 🤣",
-      "subcategory_tags": [
-        "comfort_fit"
-      ]
-    },
-    {
-      "review_id": "de37864c-0c73-48b0-addf-c0e6729bb6ef",
-      "source": "google_play",
-      "rating": 5,
-      "date": "2026-02-03T20:49:25",
-      "text": "No issues w/app, but being an expensive device, it's silly they don't include abundant details on how to install/open/close the band clasp, they'll have you guess, you could potentially damage the device or break the band. update: I love my Whoop now",
       "subcategory_tags": [
         "comfort_fit"
       ]
@@ -6251,6 +6252,17 @@
   ],
   "data_accuracy": [
     {
+      "review_id": "14857317111",
+      "source": "app_store",
+      "rating": 4,
+      "date": "2026-12-01T02:28:44-07:00",
+      "text": "Whoop provides meaningful and actionable insights. Nonetheless also suggests very well structured plans in how to improve your heath metrics. The hardware still is not at its best. Not so comfortable and during runs it dislocates and provide wrong information.",
+      "subcategory_tags": [
+        "comfort_fit",
+        "metric_accuracy"
+      ]
+    },
+    {
       "review_id": "14849239826",
       "source": "app_store",
       "rating": 1,
@@ -6590,19 +6602,20 @@
         "metric_accuracy",
         "price_value_perception"
       ]
-    },
-    {
-      "review_id": "949820ad-124e-48fd-a582-76760a6a1d76",
-      "source": "google_play",
-      "rating": 5,
-      "date": "2026-10-20T10:08:03+00:00",
-      "text": "تحديث الخطوات أفضل بكثير، الدقة تحسنت وبشكل واضح جدًا. البعض ممن اعتاد على الخوارزمية القديمة قد يشتكي ظنًّا منه أنها أسوء، لكن مِن تجربتي هي أحسن بكثير.",
-      "subcategory_tags": [
-        "metric_accuracy"
-      ]
     }
   ],
   "metric_accuracy": [
+    {
+      "review_id": "14857317111",
+      "source": "app_store",
+      "rating": 4,
+      "date": "2026-12-01T02:28:44-07:00",
+      "text": "Whoop provides meaningful and actionable insights. Nonetheless also suggests very well structured plans in how to improve your heath metrics. The hardware still is not at its best. Not so comfortable and during runs it dislocates and provide wrong information.",
+      "subcategory_tags": [
+        "comfort_fit",
+        "metric_accuracy"
+      ]
+    },
     {
       "review_id": "14849239826",
       "source": "app_store",
@@ -6934,16 +6947,6 @@
       "rating": 3,
       "date": "2026-10-15T17:25:41-07:00",
       "text": "The HR accuracy seems to vary greatly, depending on what sort of activity I’m engaged in.  Cycling is fine.  Running is inconsistent.  Rowing, weight training, and anything else with moving arms is off by 10-40 bpm.",
-      "subcategory_tags": [
-        "metric_accuracy"
-      ]
-    },
-    {
-      "review_id": "2a8f2281-0d83-4b6b-a004-af0f2019a236",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-10-14T15:35:31+00:00",
-      "text": "the tracking device that cant track",
       "subcategory_tags": [
         "metric_accuracy"
       ]
@@ -15627,6 +15630,28 @@
   ],
   "feature_requests": [
     {
+      "review_id": "14858501216",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-01T08:15:21-07:00",
+      "text": "I use FitBod for my weekly exercise routine and when the exercise is done, Whoop literally doesn’t understand 1/4 of the uploaded exercises. I’m having to fill in too much to get it conveyed and the total lift lbs is never in line with my exercise app. These are basic decline crunches, Romanian dead lifts, dumbbell skull crush to name a few and Whoop doesn’t even know what they are. \nI’m not renewing $250 a year for membership just to see if I slept good or not. That’s basically the only benefit I’m getting from this vs Apple Watch. Wayyyy to expensive. Unless something changes soon, I’m dropping whoop when my annual subscription comes up for renewal in April 2027. I love the device and app but seriously, you need to do better at a fair price point. Could’ve renewed my annual fee w Black Friday deal for $200 but at the moment I wouldn’t renew for $100.   Pretty sure I would’ve lost four months doing that the way the confirmation screen was reading. Do better Whoop…",
+      "subcategory_tags": [
+        "missing_activity_types",
+        "price_value_perception",
+        "third_party_integration"
+      ]
+    },
+    {
+      "review_id": "32518d6a-af76-41a4-8c0f-5aeb6e64d249",
+      "source": "google_play",
+      "rating": 3,
+      "date": "2026-12-01T15:02:19+00:00",
+      "text": "the app is great but needs better integration with Samsung health and myfitnesspal but it is good",
+      "subcategory_tags": [
+        "third_party_integration"
+      ]
+    },
+    {
       "review_id": "14848316362",
       "source": "app_store",
       "rating": 1,
@@ -15938,32 +15963,21 @@
         "battery_life",
         "billing_disputes"
       ]
-    },
-    {
-      "review_id": "14653944098",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-10-11T07:03:47-07:00",
-      "text": "Do not get a whoop. It will try to control your life. Tell you when to go to bed. It’s a dumb computer that is rarely ever accurate. Whoop is on the same trajectory as oura ring in the fact that they should be sued for not being accurate. They take your money even when you try to quit the subscription. Whatever you do, do not waste your money on this product",
-      "subcategory_tags": [
-        "price_value_perception",
-        "billing_disputes",
-        "metric_accuracy",
-        "personalization_use_case_fit"
-      ]
-    },
-    {
-      "review_id": "14646506878",
-      "source": "app_store",
-      "rating": 5,
-      "date": "2026-10-09T09:37:16-07:00",
-      "text": "Has probably been the most consistent thing in the last 7 years of my life haha. I love it and they keep getting better. Best device for people who train hard and want to make lifestyle changes according to how their body is responding. My body has changed a lot over the last 7 years and I can change accordingly backed by my specific data. Game changer- get it!",
-      "subcategory_tags": [
-        "personalization_use_case_fit"
-      ]
     }
   ],
   "missing_activity_types": [
+    {
+      "review_id": "14858501216",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-01T08:15:21-07:00",
+      "text": "I use FitBod for my weekly exercise routine and when the exercise is done, Whoop literally doesn’t understand 1/4 of the uploaded exercises. I’m having to fill in too much to get it conveyed and the total lift lbs is never in line with my exercise app. These are basic decline crunches, Romanian dead lifts, dumbbell skull crush to name a few and Whoop doesn’t even know what they are. \nI’m not renewing $250 a year for membership just to see if I slept good or not. That’s basically the only benefit I’m getting from this vs Apple Watch. Wayyyy to expensive. Unless something changes soon, I’m dropping whoop when my annual subscription comes up for renewal in April 2027. I love the device and app but seriously, you need to do better at a fair price point. Could’ve renewed my annual fee w Black Friday deal for $200 but at the moment I wouldn’t renew for $100.   Pretty sure I would’ve lost four months doing that the way the confirmation screen was reading. Do better Whoop…",
+      "subcategory_tags": [
+        "missing_activity_types",
+        "price_value_perception",
+        "third_party_integration"
+      ]
+    },
     {
       "review_id": "14841054992",
       "source": "app_store",
@@ -16282,16 +16296,6 @@
       "text": "I have many rare and overlapping conditions. I'm not the elite athlete this device is built for, which can be frustrating. But the quality of the data and the focus on training/rest have been really helpful in getting me from an HRV in the teens to the high 30s, and to average strains in the 9s to the 13s. I could also compare the gains from 1 yr physical therapy (10x) to that from 1 yr LDN (for pain) with PT (1000x). If I could customize and track activities that suit me, it would be perfect.",
       "subcategory_tags": [
         "personalization_use_case_fit",
-        "missing_activity_types"
-      ]
-    },
-    {
-      "review_id": "13848173191",
-      "source": "app_store",
-      "rating": 4,
-      "date": "2026-03-14T11:56:49-07:00",
-      "text": "Would be great to get an incline walk / treadmill tracking separately from the usual run and walk activities.",
-      "subcategory_tags": [
         "missing_activity_types"
       ]
     }
@@ -16980,6 +16984,28 @@
   ],
   "third_party_integration": [
     {
+      "review_id": "14858501216",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-01T08:15:21-07:00",
+      "text": "I use FitBod for my weekly exercise routine and when the exercise is done, Whoop literally doesn’t understand 1/4 of the uploaded exercises. I’m having to fill in too much to get it conveyed and the total lift lbs is never in line with my exercise app. These are basic decline crunches, Romanian dead lifts, dumbbell skull crush to name a few and Whoop doesn’t even know what they are. \nI’m not renewing $250 a year for membership just to see if I slept good or not. That’s basically the only benefit I’m getting from this vs Apple Watch. Wayyyy to expensive. Unless something changes soon, I’m dropping whoop when my annual subscription comes up for renewal in April 2027. I love the device and app but seriously, you need to do better at a fair price point. Could’ve renewed my annual fee w Black Friday deal for $200 but at the moment I wouldn’t renew for $100.   Pretty sure I would’ve lost four months doing that the way the confirmation screen was reading. Do better Whoop…",
+      "subcategory_tags": [
+        "missing_activity_types",
+        "price_value_perception",
+        "third_party_integration"
+      ]
+    },
+    {
+      "review_id": "32518d6a-af76-41a4-8c0f-5aeb6e64d249",
+      "source": "google_play",
+      "rating": 3,
+      "date": "2026-12-01T15:02:19+00:00",
+      "text": "the app is great but needs better integration with Samsung health and myfitnesspal but it is good",
+      "subcategory_tags": [
+        "third_party_integration"
+      ]
+    },
+    {
       "review_id": "14829349421",
       "source": "app_store",
       "rating": 1,
@@ -17291,27 +17317,6 @@
         "third_party_integration",
         "metric_accuracy",
         "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "34b10f5b-8082-40b0-a791-1e2e795d2f34",
-      "source": "google_play",
-      "rating": 4,
-      "date": "2026-04-02T21:35:40",
-      "text": "could use a calorie counter function. should also have more connected apps available. other than that, it's excellent.",
-      "subcategory_tags": [
-        "missing_metrics",
-        "third_party_integration"
-      ]
-    },
-    {
-      "review_id": "14fe7a25-481c-4df6-ab62-6675fabbeb3d",
-      "source": "google_play",
-      "rating": 4,
-      "date": "2026-03-30T14:25:54",
-      "text": "not a 5 start because experience amd integration with Samsung health is severely lacking",
-      "subcategory_tags": [
-        "third_party_integration"
       ]
     }
   ]
