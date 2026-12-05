@@ -1,6 +1,16 @@
 {
   "pricing_billing": [
     {
+      "review_id": "ffccb2aa-1d97-4a54-8177-43fb655a8bb8",
+      "source": "google_play",
+      "rating": 3,
+      "date": "2026-12-04T06:15:32+00:00",
+      "text": "I love the detail and depth of insight offered by the tended tracking. Having said that its very expensive. 🤑🤑🤑",
+      "subcategory_tags": [
+        "price_value_perception"
+      ]
+    },
+    {
       "review_id": "14858501216",
       "source": "app_store",
       "rating": 3,
@@ -332,21 +342,19 @@
         "build_quality_perception",
         "price_value_perception"
       ]
-    },
-    {
-      "review_id": "14733709530",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-10-31T06:34:08-07:00",
-      "text": "If you want a tracker for calorie counting, steps and overall activity, this is not the device for you. I have used a health tracker for years and this is the worst. The information is inaccurate on a regular basis. The only thing I find it is useful for is tracking sleep but the device is very expensive to be so inaccurate on everything else.",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "sleep_satisfaction",
-        "price_value_perception"
-      ]
     }
   ],
   "price_value_perception": [
+    {
+      "review_id": "ffccb2aa-1d97-4a54-8177-43fb655a8bb8",
+      "source": "google_play",
+      "rating": 3,
+      "date": "2026-12-04T06:15:32+00:00",
+      "text": "I love the detail and depth of insight offered by the tended tracking. Having said that its very expensive. 🤑🤑🤑",
+      "subcategory_tags": [
+        "price_value_perception"
+      ]
+    },
     {
       "review_id": "14858501216",
       "source": "app_store",
@@ -680,18 +688,6 @@
       "subcategory_tags": [
         "metric_accuracy",
         "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "14684980596",
-      "source": "app_store",
-      "rating": 4,
-      "date": "2026-10-19T03:44:25-07:00",
-      "text": "I love this app and I recommend to everyone all the time! The only downsides are the price, like send me some free stuff or something because your margins are probably huge considering what I pay. The strength training tracker is awkward so I don’t use it but would really love to. I’d also like to add my own habits to track even if it can’t give me biofeedback on it I just want the capabilities.",
-      "subcategory_tags": [
-        "price_value_perception",
-        "feature_ui_friction",
-        "missing_metrics"
       ]
     }
   ],
@@ -15623,6 +15619,16 @@
   ],
   "feature_requests": [
     {
+      "review_id": "14865237168",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-12-02T22:51:17-07:00",
+      "text": "I use this app to manage my POTS. I was worsening quickly before joining in Sept of 2025 after comparing to Visible. It has been a life changer being able to manage my body so specifically. My logs have shown good improvement over this last year and Ive been able to take the information this app provides me about my physiological status and budget accordingly. Its truly given me invaluable insights and tools to get back to a semblance of normal.",
+      "subcategory_tags": [
+        "personalization_use_case_fit"
+      ]
+    },
+    {
       "review_id": "14858501216",
       "source": "app_store",
       "rating": 3,
@@ -15939,22 +15945,6 @@
         "activity_detection",
         "missing_activity_types",
         "ai_reliability_bugs"
-      ]
-    },
-    {
-      "review_id": "14664547671",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-10-13T23:46:58-07:00",
-      "text": "This is probably the most expensive annual digital subscription I’ve tried, and the value is just not there. The hardware is cheaply made, the app and data are not very reliable, and the customer support is literally just email replies written by an LLM. The app constantly hounds you in a grindset tone, no matter how you update your profile and goals. The only positive experience I’ve had with it is that the battery does last a couple of weeks. Attempting to turn off annual auto renew is almost impossible, and the cancellation UX they use is probably unlawful in several states with recent regulations.",
-      "subcategory_tags": [
-        "price_value_perception",
-        "build_quality_perception",
-        "metric_accuracy",
-        "ai_only_support_channel",
-        "personalization_use_case_fit",
-        "battery_life",
-        "billing_disputes"
       ]
     }
   ],
@@ -16630,6 +16620,16 @@
   ],
   "personalization_use_case_fit": [
     {
+      "review_id": "14865237168",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-12-02T22:51:17-07:00",
+      "text": "I use this app to manage my POTS. I was worsening quickly before joining in Sept of 2025 after comparing to Visible. It has been a life changer being able to manage my body so specifically. My logs have shown good improvement over this last year and Ive been able to take the information this app provides me about my physiological status and budget accordingly. Its truly given me invaluable insights and tools to get back to a semblance of normal.",
+      "subcategory_tags": [
+        "personalization_use_case_fit"
+      ]
+    },
+    {
       "review_id": "14828539978",
       "source": "app_store",
       "rating": 3,
@@ -16960,18 +16960,6 @@
         "support_satisfaction",
         "ai_positive_reception",
         "personalization_use_case_fit"
-      ]
-    },
-    {
-      "review_id": "14423078152",
-      "source": "app_store",
-      "rating": 5,
-      "date": "2026-08-13T08:10:52-07:00",
-      "text": "I was someone who was mildly impressed with the Apple Watch and I really didn’t find it functional. I also struggled to charge it and put it back on and there were significant gaps in my data in the day time. Also, tracking sleep was something that was important to me and if I’m wearing my watch in the day and I have to charge it at night, I’m losing all the data. Tracking my menstrual cycle was something that I also wanted to do and when I was gifted WHOOP for my birthday from my boyfriend I put it on and committed incredibly. I now have over 400 days of consistent data. I have been working to decrease my health age while also tracking my cycles with great detail and I will be enrolling in advanced labs in the next year to get my bio markers for any health concerns.",
-      "subcategory_tags": [
-        "sleep_satisfaction",
-        "personalization_use_case_fit",
-        "battery_life"
       ]
     }
   ],

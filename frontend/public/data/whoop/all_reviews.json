@@ -1,5 +1,18 @@
 [
   {
+    "review_id": "ffccb2aa-1d97-4a54-8177-43fb655a8bb8",
+    "source": "google_play",
+    "rating": 3,
+    "date": "2026-12-04T06:15:32+00:00",
+    "text": "I love the detail and depth of insight offered by the tended tracking. Having said that its very expensive. 🤑🤑🤑",
+    "parent_category_tags": [
+      "pricing_billing"
+    ],
+    "subcategory_tags": [
+      "price_value_perception"
+    ]
+  },
+  {
     "review_id": "ea247155-431e-4002-9931-eacf4c3a33c5",
     "source": "google_play",
     "rating": 5,
@@ -10,6 +23,19 @@
     ],
     "subcategory_tags": [
       "nan"
+    ]
+  },
+  {
+    "review_id": "14865237168",
+    "source": "app_store",
+    "rating": 5,
+    "date": "2026-12-02T22:51:17-07:00",
+    "text": "I use this app to manage my POTS. I was worsening quickly before joining in Sept of 2025 after comparing to Visible. It has been a life changer being able to manage my body so specifically. My logs have shown good improvement over this last year and Ive been able to take the information this app provides me about my physiological status and budget accordingly. Its truly given me invaluable insights and tools to get back to a semblance of normal.",
+    "parent_category_tags": [
+      "feature_requests"
+    ],
+    "subcategory_tags": [
+      "personalization_use_case_fit"
     ]
   },
   {
