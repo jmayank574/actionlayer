@@ -1,6 +1,33 @@
 {
   "pricing_billing": [
     {
+      "review_id": "14872871505",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-04T17:19:04-07:00",
+      "text": "This has to be the most obnoxious, tacky app I have ever used.\n\nConstant popups from a worthless AI Coach like you're on a low-budget website, that can't be disabled or hidden in any way and covers up the actual health data you're trying to read.\n\nPages and pages of upsell ads, which are also duplicated in multiple areas.  I'm telling you, there are literally like 5 times as many ad tiles in this app than there are health metrics.  And that's with a $240 a year paid subscription.  It's kind of insane.  You can painstakingly go through and hide some of them, but most just stay there forever, including on your health tabs.\n\nGet ready also for an obnoxious urgent notification to pop up and yell at you any time you close the app.  No way to disable it without blocking all notifications from your phone settings.\n\nAnd oh yea, get ready to wait a FULL 15 seconds after switching to the live heart rate monitor before actually seeing your heart rate.  Tab away within the same app, even for an instant, and you have to wait 15 seconds again.\n\nThis app literally made the product effectively dead on arrival for me.  I can't imagine using this on a daily basis.  It is bad enough that I immediately wanted to return the product and cancel my membership, no matter how good the sensor or algorithms are.",
+      "subcategory_tags": [
+        "ai_autonomy",
+        "upsell_pressure",
+        "notification_community_issues",
+        "metric_accuracy",
+        "price_value_perception"
+      ]
+    },
+    {
+      "review_id": "14872733075",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-12-04T16:30:54-07:00",
+      "text": "Dec26 I was ready to drop it to try something else. But then there is nothing there doing this type of detection for my workouts. Sometimes I forget to record activities and whoop saves me time by doing automatically. After renewing the great and sad news came. The good: now they have bought Motra to be even more precise in detecting strength workouts. The sad: the entire granular option for Apple Watch is dead. The only way for whoop to fix is to make an app for watch but I don’t hold my breath. \n\nAnyway I appreciate the dedication whoop has to stay in front of the pack. \n\nThere are other apps that deal with this aspect more elegantly. Here you have to pause the membership or just not wear the device. Yes but there is nothing in the app to detect the new status. You still get notifications about data being not synced. So now I need to disable notifications.",
+      "subcategory_tags": [
+        "activity_detection",
+        "third_party_integration",
+        "notification_community_issues",
+        "plan_trial_structure"
+      ]
+    },
+    {
       "review_id": "ffccb2aa-1d97-4a54-8177-43fb655a8bb8",
       "source": "google_play",
       "rating": 3,
@@ -319,32 +346,23 @@
         "metric_accuracy",
         "build_quality_perception"
       ]
-    },
+    }
+  ],
+  "price_value_perception": [
     {
-      "review_id": "6f1c869c-2017-4c25-b05c-cd4b00b3bc28",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2026-11-07T10:14:00+00:00",
-      "text": "Several display issues and highly inaccurate estimates. This is marketed as a high-end product, but it falls well short of expectations. Not worth the price.",
+      "review_id": "14872871505",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-04T17:19:04-07:00",
+      "text": "This has to be the most obnoxious, tacky app I have ever used.\n\nConstant popups from a worthless AI Coach like you're on a low-budget website, that can't be disabled or hidden in any way and covers up the actual health data you're trying to read.\n\nPages and pages of upsell ads, which are also duplicated in multiple areas.  I'm telling you, there are literally like 5 times as many ad tiles in this app than there are health metrics.  And that's with a $240 a year paid subscription.  It's kind of insane.  You can painstakingly go through and hide some of them, but most just stay there forever, including on your health tabs.\n\nGet ready also for an obnoxious urgent notification to pop up and yell at you any time you close the app.  No way to disable it without blocking all notifications from your phone settings.\n\nAnd oh yea, get ready to wait a FULL 15 seconds after switching to the live heart rate monitor before actually seeing your heart rate.  Tab away within the same app, even for an instant, and you have to wait 15 seconds again.\n\nThis app literally made the product effectively dead on arrival for me.  I can't imagine using this on a daily basis.  It is bad enough that I immediately wanted to return the product and cancel my membership, no matter how good the sensor or algorithms are.",
       "subcategory_tags": [
-        "device_rendering_bugs",
+        "ai_autonomy",
+        "upsell_pressure",
+        "notification_community_issues",
         "metric_accuracy",
         "price_value_perception"
       ]
     },
-    {
-      "review_id": "14740743663",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-11-01T23:07:48-07:00",
-      "text": "I have been using the wolf for about five years, and I upgraded last year to the newer one, and I will say I’m not as happy with it as I was with the previous model. Especially since I’m paying more money",
-      "subcategory_tags": [
-        "build_quality_perception",
-        "price_value_perception"
-      ]
-    }
-  ],
-  "price_value_perception": [
     {
       "review_id": "ffccb2aa-1d97-4a54-8177-43fb655a8bb8",
       "source": "google_play",
@@ -676,17 +694,6 @@
       "date": "2026-10-23T10:46:02-07:00",
       "text": "I think I can get same or better from another brand.",
       "subcategory_tags": [
-        "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "77c135fb-29c7-487f-b235-bf0cb5b59ab9",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-10-22T03:17:34+00:00",
-      "text": "poor step count for such a premium product and app. I have tested manually and with other devices, mobile phone and smart watch and the difference at times reaches up to 50%. This is serious issue for Whoop which must be fixed soon.",
-      "subcategory_tags": [
-        "metric_accuracy",
         "price_value_perception"
       ]
     }
@@ -1048,6 +1055,19 @@
   ],
   "plan_trial_structure": [
     {
+      "review_id": "14872733075",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-12-04T16:30:54-07:00",
+      "text": "Dec26 I was ready to drop it to try something else. But then there is nothing there doing this type of detection for my workouts. Sometimes I forget to record activities and whoop saves me time by doing automatically. After renewing the great and sad news came. The good: now they have bought Motra to be even more precise in detecting strength workouts. The sad: the entire granular option for Apple Watch is dead. The only way for whoop to fix is to make an app for watch but I don’t hold my breath. \n\nAnyway I appreciate the dedication whoop has to stay in front of the pack. \n\nThere are other apps that deal with this aspect more elegantly. Here you have to pause the membership or just not wear the device. Yes but there is nothing in the app to detect the new status. You still get notifications about data being not synced. So now I need to disable notifications.",
+      "subcategory_tags": [
+        "activity_detection",
+        "third_party_integration",
+        "notification_community_issues",
+        "plan_trial_structure"
+      ]
+    },
+    {
       "review_id": "14853782031",
       "source": "app_store",
       "rating": 2,
@@ -1377,20 +1397,23 @@
         "plan_trial_structure",
         "billing_disputes"
       ]
-    },
-    {
-      "review_id": "40055b6e-e11d-48a9-893d-f49c6452c70c",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2025-12-26T23:54:25",
-      "text": "Its sad that you pay so much for the whoop and after the trial period you cannot use the whoop and its a piece of junk, in order to use it you have to pay more and extend the subscription.",
-      "subcategory_tags": [
-        "price_value_perception",
-        "plan_trial_structure"
-      ]
     }
   ],
   "upsell_pressure": [
+    {
+      "review_id": "14872871505",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-04T17:19:04-07:00",
+      "text": "This has to be the most obnoxious, tacky app I have ever used.\n\nConstant popups from a worthless AI Coach like you're on a low-budget website, that can't be disabled or hidden in any way and covers up the actual health data you're trying to read.\n\nPages and pages of upsell ads, which are also duplicated in multiple areas.  I'm telling you, there are literally like 5 times as many ad tiles in this app than there are health metrics.  And that's with a $240 a year paid subscription.  It's kind of insane.  You can painstakingly go through and hide some of them, but most just stay there forever, including on your health tabs.\n\nGet ready also for an obnoxious urgent notification to pop up and yell at you any time you close the app.  No way to disable it without blocking all notifications from your phone settings.\n\nAnd oh yea, get ready to wait a FULL 15 seconds after switching to the live heart rate monitor before actually seeing your heart rate.  Tab away within the same app, even for an instant, and you have to wait 15 seconds again.\n\nThis app literally made the product effectively dead on arrival for me.  I can't imagine using this on a daily basis.  It is bad enough that I immediately wanted to return the product and cancel my membership, no matter how good the sensor or algorithms are.",
+      "subcategory_tags": [
+        "ai_autonomy",
+        "upsell_pressure",
+        "notification_community_issues",
+        "metric_accuracy",
+        "price_value_perception"
+      ]
+    },
     {
       "review_id": "14809340998",
       "source": "app_store",
@@ -1721,20 +1744,21 @@
         "upsell_pressure",
         "price_value_perception"
       ]
-    },
-    {
-      "review_id": "13925810664",
-      "source": "app_store",
-      "rating": 3,
-      "date": "2026-04-05T09:55:53-07:00",
-      "text": "It’s a pretty good health tracker app. The only annoying thing is that they spam you with ads to upgrade in every page. I don’t want to upgrade. Get rid of the ads and you’ll have more space to show more details on the tabs people choose to track. I don’t want to have to click on a tab to take me to the stats. I want it shown on the homepage",
-      "subcategory_tags": [
-        "upsell_pressure",
-        "redesign_regression"
-      ]
     }
   ],
   "sleep_tracking": [
+    {
+      "review_id": "9a455772-3cc3-4ba7-b552-7ef5c17460e3",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-05T05:41:55+00:00",
+      "text": "rubbish. sensors are cheap and science is at the sponge bob level. idiots can't even factor in skin temperature changes based on whether your arm is under or above the blanket while you sleep. it is laughable to provide any serious metrics not looking into basic scenarios. if you train seriously use professional setups, if you aren't you dont need this joke either. a toy. whoop ai is a joke, makes mistakes all the time, misses data and gemini wipes the floor with it. i dont give whoop much time",
+      "subcategory_tags": [
+        "metric_accuracy",
+        "sleep_accuracy",
+        "ai_reliability_bugs"
+      ]
+    },
     {
       "review_id": "98bef77a-df48-43f7-a034-b4125b1d05e6",
       "source": "google_play",
@@ -2063,19 +2087,21 @@
       "subcategory_tags": [
         "sleep_satisfaction"
       ]
-    },
-    {
-      "review_id": "14685072154",
-      "source": "app_store",
-      "rating": 5,
-      "date": "2026-10-19T04:17:31-07:00",
-      "text": "As a die-hard Schmapple Watch wearer, Whoop was the dopamine detox option with added health features. It completely changed my routines. It’s sleep and strain analysis improved my day scheduling, encouraged real rest, and showed when it’s time to push. Vibration alarm clock is an absolute game changer as well. If it told the time I would never wear anything else on my wrist.",
-      "subcategory_tags": [
-        "sleep_satisfaction"
-      ]
     }
   ],
   "sleep_accuracy": [
+    {
+      "review_id": "9a455772-3cc3-4ba7-b552-7ef5c17460e3",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-05T05:41:55+00:00",
+      "text": "rubbish. sensors are cheap and science is at the sponge bob level. idiots can't even factor in skin temperature changes based on whether your arm is under or above the blanket while you sleep. it is laughable to provide any serious metrics not looking into basic scenarios. if you train seriously use professional setups, if you aren't you dont need this joke either. a toy. whoop ai is a joke, makes mistakes all the time, misses data and gemini wipes the floor with it. i dont give whoop much time",
+      "subcategory_tags": [
+        "metric_accuracy",
+        "sleep_accuracy",
+        "ai_reliability_bugs"
+      ]
+    },
     {
       "review_id": "14861908278",
       "source": "app_store",
@@ -2415,16 +2441,6 @@
       "text": "The AI in whoop absolutely sucks. It will repeatedly ask questions for which you already provided detailed answers. It’s sleep tracker will miss large blocks of sleep time which throws of all recovery stats and which the app/AI use for guidance/coaching. It’s to the point where if I have a basic question google can answer it way better than the whoop AI can. Useless product. Going in the trash.",
       "subcategory_tags": [
         "ai_reliability_bugs",
-        "sleep_accuracy"
-      ]
-    },
-    {
-      "review_id": "c9c7aa3b-163f-4ae4-82ec-e384a6842b8b",
-      "source": "google_play",
-      "rating": 3,
-      "date": "2026-09-06T02:07:22+00:00",
-      "text": "Whoop shows me that i m sleeping while I text this message",
-      "subcategory_tags": [
         "sleep_accuracy"
       ]
     }
@@ -6245,6 +6261,57 @@
   ],
   "data_accuracy": [
     {
+      "review_id": "9a455772-3cc3-4ba7-b552-7ef5c17460e3",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-05T05:41:55+00:00",
+      "text": "rubbish. sensors are cheap and science is at the sponge bob level. idiots can't even factor in skin temperature changes based on whether your arm is under or above the blanket while you sleep. it is laughable to provide any serious metrics not looking into basic scenarios. if you train seriously use professional setups, if you aren't you dont need this joke either. a toy. whoop ai is a joke, makes mistakes all the time, misses data and gemini wipes the floor with it. i dont give whoop much time",
+      "subcategory_tags": [
+        "metric_accuracy",
+        "sleep_accuracy",
+        "ai_reliability_bugs"
+      ]
+    },
+    {
+      "review_id": "14872871505",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-04T17:19:04-07:00",
+      "text": "This has to be the most obnoxious, tacky app I have ever used.\n\nConstant popups from a worthless AI Coach like you're on a low-budget website, that can't be disabled or hidden in any way and covers up the actual health data you're trying to read.\n\nPages and pages of upsell ads, which are also duplicated in multiple areas.  I'm telling you, there are literally like 5 times as many ad tiles in this app than there are health metrics.  And that's with a $240 a year paid subscription.  It's kind of insane.  You can painstakingly go through and hide some of them, but most just stay there forever, including on your health tabs.\n\nGet ready also for an obnoxious urgent notification to pop up and yell at you any time you close the app.  No way to disable it without blocking all notifications from your phone settings.\n\nAnd oh yea, get ready to wait a FULL 15 seconds after switching to the live heart rate monitor before actually seeing your heart rate.  Tab away within the same app, even for an instant, and you have to wait 15 seconds again.\n\nThis app literally made the product effectively dead on arrival for me.  I can't imagine using this on a daily basis.  It is bad enough that I immediately wanted to return the product and cancel my membership, no matter how good the sensor or algorithms are.",
+      "subcategory_tags": [
+        "ai_autonomy",
+        "upsell_pressure",
+        "notification_community_issues",
+        "metric_accuracy",
+        "price_value_perception"
+      ]
+    },
+    {
+      "review_id": "14872733075",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-12-04T16:30:54-07:00",
+      "text": "Dec26 I was ready to drop it to try something else. But then there is nothing there doing this type of detection for my workouts. Sometimes I forget to record activities and whoop saves me time by doing automatically. After renewing the great and sad news came. The good: now they have bought Motra to be even more precise in detecting strength workouts. The sad: the entire granular option for Apple Watch is dead. The only way for whoop to fix is to make an app for watch but I don’t hold my breath. \n\nAnyway I appreciate the dedication whoop has to stay in front of the pack. \n\nThere are other apps that deal with this aspect more elegantly. Here you have to pause the membership or just not wear the device. Yes but there is nothing in the app to detect the new status. You still get notifications about data being not synced. So now I need to disable notifications.",
+      "subcategory_tags": [
+        "activity_detection",
+        "third_party_integration",
+        "notification_community_issues",
+        "plan_trial_structure"
+      ]
+    },
+    {
+      "review_id": "14870907608",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-04T06:45:35-07:00",
+      "text": "The AI answers are way off lately.  Simple requests for strength workouts cannot be met. Errors in assessment and continual adjustments needed when questioned. It has all become so trite and not at all individualized.   \n\nHere is one small example. I walk ~14,000+ steps a day and every day there is encouragement to increase my steps - even on days over 20,000 steps.  Other advice is sometimes just way off.\n\nI am not learning anything new from Whoop. It is no longer helpful.",
+      "subcategory_tags": [
+        "ai_reliability_bugs",
+        "personalization_use_case_fit",
+        "metric_accuracy"
+      ]
+    },
+    {
       "review_id": "14861970908",
       "source": "app_store",
       "rating": 3,
@@ -6548,55 +6615,47 @@
         "metric_accuracy",
         "data_sync_delays"
       ]
+    }
+  ],
+  "metric_accuracy": [
+    {
+      "review_id": "9a455772-3cc3-4ba7-b552-7ef5c17460e3",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-05T05:41:55+00:00",
+      "text": "rubbish. sensors are cheap and science is at the sponge bob level. idiots can't even factor in skin temperature changes based on whether your arm is under or above the blanket while you sleep. it is laughable to provide any serious metrics not looking into basic scenarios. if you train seriously use professional setups, if you aren't you dont need this joke either. a toy. whoop ai is a joke, makes mistakes all the time, misses data and gemini wipes the floor with it. i dont give whoop much time",
+      "subcategory_tags": [
+        "metric_accuracy",
+        "sleep_accuracy",
+        "ai_reliability_bugs"
+      ]
     },
     {
-      "review_id": "b977b702-19c0-4648-ac69-9800c548d47c",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2026-10-24T19:11:44+00:00",
-      "text": "★★☆☆☆ After nearly a year with WHOOP, I'm disappointed. Before CPAP, it frequently recorded only 1–2 hours of sleep or missed entire nights. Step counts were inaccurate compared with a pedometer and treadmill. Heart rate was 12 bpm above manual checks, and resting HR was often 10–15 bpm above my Sleep Number bed. Its recovery algorithm doesn't adequately account for sleep disorders or individual circumstances. For the subscription price, I expect more reliable measurements.",
+      "review_id": "14872871505",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-04T17:19:04-07:00",
+      "text": "This has to be the most obnoxious, tacky app I have ever used.\n\nConstant popups from a worthless AI Coach like you're on a low-budget website, that can't be disabled or hidden in any way and covers up the actual health data you're trying to read.\n\nPages and pages of upsell ads, which are also duplicated in multiple areas.  I'm telling you, there are literally like 5 times as many ad tiles in this app than there are health metrics.  And that's with a $240 a year paid subscription.  It's kind of insane.  You can painstakingly go through and hide some of them, but most just stay there forever, including on your health tabs.\n\nGet ready also for an obnoxious urgent notification to pop up and yell at you any time you close the app.  No way to disable it without blocking all notifications from your phone settings.\n\nAnd oh yea, get ready to wait a FULL 15 seconds after switching to the live heart rate monitor before actually seeing your heart rate.  Tab away within the same app, even for an instant, and you have to wait 15 seconds again.\n\nThis app literally made the product effectively dead on arrival for me.  I can't imagine using this on a daily basis.  It is bad enough that I immediately wanted to return the product and cancel my membership, no matter how good the sensor or algorithms are.",
       "subcategory_tags": [
-        "sleep_accuracy",
+        "ai_autonomy",
+        "upsell_pressure",
+        "notification_community_issues",
         "metric_accuracy",
-        "personalization_use_case_fit",
         "price_value_perception"
       ]
     },
     {
-      "review_id": "f2f522d9-2308-4957-997b-b43173e6110b",
-      "source": "google_play",
-      "rating": 5,
-      "date": "2026-10-24T15:21:25+00:00",
-      "text": "fantastic app and band. the longer I use it the more accurate it seems to be. But of course nothing is perfect. my personal issue is that as of late, the last few weeks, it doesn't recognize me walking. Granted, the problem occurs after I've worked out and am walking home. maybe my heart beat hasn't lowered enough to distinguish between the walking and lifting weights. either way it's whatever, I just enter in the info myself. Takes me like 30 secs. so again great job with the app and thanks",
-      "subcategory_tags": [
-        "activity_detection"
-      ]
-    },
-    {
-      "review_id": "14702630668",
+      "review_id": "14870907608",
       "source": "app_store",
       "rating": 1,
-      "date": "2026-10-23T13:28:11-07:00",
-      "text": "Great product, worked well for 6 months and then started missing events, mis reporting and then changes to the interface.  6 emails to support, received AI patronizing emails, each response was over 24 hours and restated the same solution, which was I must be wearing it incorrectly.  6 months no issues then complete breakdown.  6 emails and no resolution.  Worst customer service ever - they had a great product but after you hook your customers and integrating into their daily life’s you end losing them for life as opposed to having happy customers for life. Don’t blame the AI for poor leadership.",
+      "date": "2026-12-04T06:45:35-07:00",
+      "text": "The AI answers are way off lately.  Simple requests for strength workouts cannot be met. Errors in assessment and continual adjustments needed when questioned. It has all become so trite and not at all individualized.   \n\nHere is one small example. I walk ~14,000+ steps a day and every day there is encouragement to increase my steps - even on days over 20,000 steps.  Other advice is sometimes just way off.\n\nI am not learning anything new from Whoop. It is no longer helpful.",
       "subcategory_tags": [
-        "metric_accuracy",
-        "ai_only_support_channel",
-        "support_responsiveness",
-        "support_resolution_quality"
-      ]
-    },
-    {
-      "review_id": "3ec551ea-324d-4041-91a8-67f98c6b7bc1",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-10-22T05:47:59+00:00",
-      "text": "Inaccurate changed my data without permission.",
-      "subcategory_tags": [
+        "ai_reliability_bugs",
+        "personalization_use_case_fit",
         "metric_accuracy"
       ]
-    }
-  ],
-  "metric_accuracy": [
+    },
     {
       "review_id": "14857317111",
       "source": "app_store",
@@ -6909,42 +6968,22 @@
       "subcategory_tags": [
         "metric_accuracy"
       ]
-    },
-    {
-      "review_id": "14674278892",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-10-16T10:28:52-07:00",
-      "text": "Step counts are off more than before they “improved” step accuracy. The pace of aging analysis is flawed, in that you are not compared to fitness standards, you are compared to yourself. Not helpful.  And don’t get me started on it inability to differentiate between light sleep, and being awake. He seems to think if you are in a prone position, you are asleep.",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "sleep_accuracy",
-        "personalization_use_case_fit"
-      ]
-    },
-    {
-      "review_id": "14673442014",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-10-16T06:27:01-07:00",
-      "text": "Too expensive, I will be getting an Apple Watch   Why pay more than 200 dls for this service.  AI is not accurate.  Very expensive service and not happy with it.",
-      "subcategory_tags": [
-        "price_value_perception",
-        "metric_accuracy"
-      ]
-    },
-    {
-      "review_id": "14671501351",
-      "source": "app_store",
-      "rating": 3,
-      "date": "2026-10-15T17:25:41-07:00",
-      "text": "The HR accuracy seems to vary greatly, depending on what sort of activity I’m engaged in.  Cycling is fine.  Running is inconsistent.  Rowing, weight training, and anything else with moving arms is off by 10-40 bpm.",
-      "subcategory_tags": [
-        "metric_accuracy"
-      ]
     }
   ],
   "activity_detection": [
+    {
+      "review_id": "14872733075",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-12-04T16:30:54-07:00",
+      "text": "Dec26 I was ready to drop it to try something else. But then there is nothing there doing this type of detection for my workouts. Sometimes I forget to record activities and whoop saves me time by doing automatically. After renewing the great and sad news came. The good: now they have bought Motra to be even more precise in detecting strength workouts. The sad: the entire granular option for Apple Watch is dead. The only way for whoop to fix is to make an app for watch but I don’t hold my breath. \n\nAnyway I appreciate the dedication whoop has to stay in front of the pack. \n\nThere are other apps that deal with this aspect more elegantly. Here you have to pause the membership or just not wear the device. Yes but there is nothing in the app to detect the new status. You still get notifications about data being not synced. So now I need to disable notifications.",
+      "subcategory_tags": [
+        "activity_detection",
+        "third_party_integration",
+        "notification_community_issues",
+        "plan_trial_structure"
+      ]
+    },
     {
       "review_id": "14861970908",
       "source": "app_store",
@@ -7292,18 +7331,6 @@
         "activity_detection",
         "support_responsiveness",
         "crashes_freezes"
-      ]
-    },
-    {
-      "review_id": "24aea93b-a881-4feb-9856-9372b4658e73",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2026-07-29T11:23:20",
-      "text": "it is kind of fun, but I suspect it makes up data sometimes, and it is really bad at offline data capture. If you're going on a multiday hike out of coverage, Whoop will fail to capture your activities. It needs some work",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "data_sync_delays",
-        "activity_detection"
       ]
     }
   ],
@@ -8054,6 +8081,54 @@
   ],
   "ai_coach": [
     {
+      "review_id": "9a455772-3cc3-4ba7-b552-7ef5c17460e3",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-05T05:41:55+00:00",
+      "text": "rubbish. sensors are cheap and science is at the sponge bob level. idiots can't even factor in skin temperature changes based on whether your arm is under or above the blanket while you sleep. it is laughable to provide any serious metrics not looking into basic scenarios. if you train seriously use professional setups, if you aren't you dont need this joke either. a toy. whoop ai is a joke, makes mistakes all the time, misses data and gemini wipes the floor with it. i dont give whoop much time",
+      "subcategory_tags": [
+        "metric_accuracy",
+        "sleep_accuracy",
+        "ai_reliability_bugs"
+      ]
+    },
+    {
+      "review_id": "14872871505",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-04T17:19:04-07:00",
+      "text": "This has to be the most obnoxious, tacky app I have ever used.\n\nConstant popups from a worthless AI Coach like you're on a low-budget website, that can't be disabled or hidden in any way and covers up the actual health data you're trying to read.\n\nPages and pages of upsell ads, which are also duplicated in multiple areas.  I'm telling you, there are literally like 5 times as many ad tiles in this app than there are health metrics.  And that's with a $240 a year paid subscription.  It's kind of insane.  You can painstakingly go through and hide some of them, but most just stay there forever, including on your health tabs.\n\nGet ready also for an obnoxious urgent notification to pop up and yell at you any time you close the app.  No way to disable it without blocking all notifications from your phone settings.\n\nAnd oh yea, get ready to wait a FULL 15 seconds after switching to the live heart rate monitor before actually seeing your heart rate.  Tab away within the same app, even for an instant, and you have to wait 15 seconds again.\n\nThis app literally made the product effectively dead on arrival for me.  I can't imagine using this on a daily basis.  It is bad enough that I immediately wanted to return the product and cancel my membership, no matter how good the sensor or algorithms are.",
+      "subcategory_tags": [
+        "ai_autonomy",
+        "upsell_pressure",
+        "notification_community_issues",
+        "metric_accuracy",
+        "price_value_perception"
+      ]
+    },
+    {
+      "review_id": "14870907608",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-04T06:45:35-07:00",
+      "text": "The AI answers are way off lately.  Simple requests for strength workouts cannot be met. Errors in assessment and continual adjustments needed when questioned. It has all become so trite and not at all individualized.   \n\nHere is one small example. I walk ~14,000+ steps a day and every day there is encouragement to increase my steps - even on days over 20,000 steps.  Other advice is sometimes just way off.\n\nI am not learning anything new from Whoop. It is no longer helpful.",
+      "subcategory_tags": [
+        "ai_reliability_bugs",
+        "personalization_use_case_fit",
+        "metric_accuracy"
+      ]
+    },
+    {
+      "review_id": "14870436879",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-12-04T04:36:54-07:00",
+      "text": "Does a great job in giving me the data I want when I need it to help me improve my bodies performance. Reviewing my HRV number is very helpful and the AI interface does a good job answering my questions and reviewing data. Alex Abeshaus is a wonderful ambassador for the product. I enjoy talking to her about all the features.",
+      "subcategory_tags": [
+        "ai_positive_reception"
+      ]
+    },
+    {
       "review_id": "bbee78b2-c29c-41a1-a54e-2de7b34c4b0f",
       "source": "google_play",
       "rating": 5,
@@ -8339,52 +8414,33 @@
         "ai_reliability_bugs",
         "support_responsiveness"
       ]
-    },
+    }
+  ],
+  "ai_reliability_bugs": [
     {
-      "review_id": "9b45be40-697d-4e0d-8284-624b282a4192",
+      "review_id": "9a455772-3cc3-4ba7-b552-7ef5c17460e3",
       "source": "google_play",
-      "rating": 5,
-      "date": "2026-09-25T05:38:08+00:00",
-      "text": "It's life changing. To have live and ongoing feedback on your health and AI generated training plans has really given me a new motivation for health and exercise",
-      "subcategory_tags": [
-        "ai_positive_reception"
-      ]
-    },
-    {
-      "review_id": "14576383074",
-      "source": "app_store",
-      "rating": 2,
-      "date": "2026-09-21T07:18:47-07:00",
-      "text": "disabling the dumb AI chatbot is not possible and Strava integration never worked for me",
-      "subcategory_tags": [
-        "ai_autonomy",
-        "third_party_integration"
-      ]
-    },
-    {
-      "review_id": "14556573727",
-      "source": "app_store",
       "rating": 1,
-      "date": "2026-09-16T06:40:23-07:00",
-      "text": "The Whoop coach is constantly giving me incorrect data and then when I correct it says something along the lines of “my bad, I’ll stop making stuff up!” And then the next day it’s back to making stuff up. I can’t trust anything from the coach.",
+      "date": "2026-12-05T05:41:55+00:00",
+      "text": "rubbish. sensors are cheap and science is at the sponge bob level. idiots can't even factor in skin temperature changes based on whether your arm is under or above the blanket while you sleep. it is laughable to provide any serious metrics not looking into basic scenarios. if you train seriously use professional setups, if you aren't you dont need this joke either. a toy. whoop ai is a joke, makes mistakes all the time, misses data and gemini wipes the floor with it. i dont give whoop much time",
       "subcategory_tags": [
+        "metric_accuracy",
+        "sleep_accuracy",
         "ai_reliability_bugs"
       ]
     },
     {
-      "review_id": "069823e4-51a9-4b45-91c9-b67feb586ca8",
-      "source": "google_play",
-      "rating": 3,
-      "date": "2026-09-15T18:44:38+00:00",
-      "text": "I've been using Whoop for a few years and love the usefulness of the data and strength trainer. The AI is unreliable in creating workouts in strength trainer. Most annoying though is the lack of attention to the user experience for Android. I had no issues with Apple, but on Android the button layout clearly has odd gaps, and I can't upload and view my own profile photo. it's these small things that make the app annoying and make you question why you are paying a premium.",
+      "review_id": "14870907608",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-04T06:45:35-07:00",
+      "text": "The AI answers are way off lately.  Simple requests for strength workouts cannot be met. Errors in assessment and continual adjustments needed when questioned. It has all become so trite and not at all individualized.   \n\nHere is one small example. I walk ~14,000+ steps a day and every day there is encouragement to increase my steps - even on days over 20,000 steps.  Other advice is sometimes just way off.\n\nI am not learning anything new from Whoop. It is no longer helpful.",
       "subcategory_tags": [
         "ai_reliability_bugs",
-        "android_specific_bugs",
-        "price_value_perception"
+        "personalization_use_case_fit",
+        "metric_accuracy"
       ]
-    }
-  ],
-  "ai_reliability_bugs": [
+    },
     {
       "review_id": "14843023284",
       "source": "app_store",
@@ -8701,32 +8757,23 @@
         "ai_reliability_bugs",
         "price_value_perception"
       ]
-    },
-    {
-      "review_id": "82bbd4bf-d04e-41fd-91ae-38e9c882ff61",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-08-20T10:40:34+00:00",
-      "text": "the coach feature is absolute junk and ruins the good things the app has to offer. don't roll out AI that doesn't work. constant hallucinations, relying on \"facts\" that have nothing to do with my actual data and giving conflicting advice. you can't turn it off or opt out,, either.",
-      "subcategory_tags": [
-        "ai_reliability_bugs",
-        "ai_autonomy"
-      ]
-    },
-    {
-      "review_id": "14426558788",
-      "source": "app_store",
-      "rating": 4,
-      "date": "2026-08-14T05:30:37-07:00",
-      "text": "I’ve really enjoyed using WHOOP overall, but there are a few areas where I think it could be significantly better.\n\nWhat I love:\n\nThe UI/UX is excellent. The app feels modern, sleek, and very tech-forward. I genuinely enjoy going through it every morning because everything is intuitive, easy to understand, and presented in a way that feels premium. WHOOP does a great job taking a lot of health and fitness data and making it approachable without feeling overwhelming.\n\nI’ve also been impressed with the Recovery score. Most mornings, my recovery has lined up surprisingly well with how I actually feel when I wake up. That’s probably the feature I’ve found most valuable.\n\nWhere it falls short:\n\nThe WHOOP Coach/AI needs improvement. There have been times when its recommendations didn’t seem to match either my recovery data or how I was feeling. One morning I woke up feeling pretty run down with a 50% yellow recovery, yet WHOOP Coach essentially told me to train as usual. Bevel, using much of the same underlying health data, recommended that I take it easy and prioritize recovery. I followed Bevel’s recommendation, rested, and had a great recovery score the following day.\n\nObviously, one example doesn’t prove one recommendation was definitively better, but it made me much less confident in WHOOP Coach. For a product built so heavily around recovery, I’d like the AI to be more conservative and context-aware when recovery is mediocre and the user reports feeling poorly.\n\nSleep detection has also been disappointing compared with my Apple Watch. One night this past week, I was awake for roughly two hours in the middle of the night. My Apple Watch correctly detected that extended period of wakefulness, while WHOOP essentially treated it as a near-perfect night of sleep. That’s a pretty significant miss for a device where sleep is such an important part of the overall experience and Recovery score. For the amount of money Whoop costs you’d think the sleep detection would be on par with the Apple Watch. \n\nOverall, I really like WHOOP. The design, presentation of data, and Recovery experience are some of the best I’ve used. But for me, the AI coaching and sleep/wake detection need to catch up with the rest of the product. If WHOOP can improve those two areas, the overall experience would be much harder to beat. For the price I’d expect better quality. Especially since there are other apps that do similar things for less money.",
-      "subcategory_tags": [
-        "ai_reliability_bugs",
-        "sleep_accuracy",
-        "price_value_perception"
-      ]
     }
   ],
   "ai_autonomy": [
+    {
+      "review_id": "14872871505",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-04T17:19:04-07:00",
+      "text": "This has to be the most obnoxious, tacky app I have ever used.\n\nConstant popups from a worthless AI Coach like you're on a low-budget website, that can't be disabled or hidden in any way and covers up the actual health data you're trying to read.\n\nPages and pages of upsell ads, which are also duplicated in multiple areas.  I'm telling you, there are literally like 5 times as many ad tiles in this app than there are health metrics.  And that's with a $240 a year paid subscription.  It's kind of insane.  You can painstakingly go through and hide some of them, but most just stay there forever, including on your health tabs.\n\nGet ready also for an obnoxious urgent notification to pop up and yell at you any time you close the app.  No way to disable it without blocking all notifications from your phone settings.\n\nAnd oh yea, get ready to wait a FULL 15 seconds after switching to the live heart rate monitor before actually seeing your heart rate.  Tab away within the same app, even for an instant, and you have to wait 15 seconds again.\n\nThis app literally made the product effectively dead on arrival for me.  I can't imagine using this on a daily basis.  It is bad enough that I immediately wanted to return the product and cancel my membership, no matter how good the sensor or algorithms are.",
+      "subcategory_tags": [
+        "ai_autonomy",
+        "upsell_pressure",
+        "notification_community_issues",
+        "metric_accuracy",
+        "price_value_perception"
+      ]
+    },
     {
       "review_id": "14809340998",
       "source": "app_store",
@@ -9051,20 +9098,19 @@
         "plan_trial_structure",
         "ai_autonomy"
       ]
-    },
-    {
-      "review_id": "2af3bf95-2f8b-496c-84fa-79b6f9496c14",
-      "source": "google_play",
-      "rating": 4,
-      "date": "2026-01-07T14:23:40",
-      "text": "A great app, but some improvements I would suggest: Everytime I missclick on a diary item name (eg: \"Consumed dairy?\") , it opens the entry page, but when I return to the main page, it goes back to the top of the page. Kinda annoying that. Would also love to edit the names and delete (or hide) the conversations with the AI coach.",
-      "subcategory_tags": [
-        "feature_ui_friction",
-        "ai_autonomy"
-      ]
     }
   ],
   "ai_positive_reception": [
+    {
+      "review_id": "14870436879",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-12-04T04:36:54-07:00",
+      "text": "Does a great job in giving me the data I want when I need it to help me improve my bodies performance. Reviewing my HRV number is very helpful and the AI interface does a good job answering my questions and reviewing data. Alex Abeshaus is a wonderful ambassador for the product. I enjoy talking to her about all the features.",
+      "subcategory_tags": [
+        "ai_positive_reception"
+      ]
+    },
     {
       "review_id": "bbee78b2-c29c-41a1-a54e-2de7b34c4b0f",
       "source": "google_play",
@@ -9378,16 +9424,6 @@
       "rating": 5,
       "date": "2026-07-16T04:03:28-07:00",
       "text": "I’ve been a member of whoop since 2020 and worn it everyday for the last 3 years. It helps me with all of my marathon training, helping me with understanding better the strain on my body and my recovery. I use the Ai Coach to help with workout planning. Great device.",
-      "subcategory_tags": [
-        "ai_positive_reception"
-      ]
-    },
-    {
-      "review_id": "14307889928",
-      "source": "app_store",
-      "rating": 5,
-      "date": "2026-07-15T15:34:50-07:00",
-      "text": "Much more useful than some other options. The built in features allow tracking of so many different things (sleep, hydration, menstrual cycles, heart rate variability, sleep patterns, and more). The AI is great at analyzing & recommendations if that’s your thing. If I’m going to pay for one of these apps/watches, it’ll be WHOOP.",
       "subcategory_tags": [
         "ai_positive_reception"
       ]
@@ -12208,6 +12244,43 @@
   ],
   "ui_ux": [
     {
+      "review_id": "2e451ba8-efaa-452a-8f42-14c39f46f0ab",
+      "source": "google_play",
+      "rating": 4,
+      "date": "2026-12-05T12:37:13+00:00",
+      "text": "when sliding finger across to explain a time something happened, the system sometimes bounces around and doesn't allow you to set the actual time. for example, I take certain medications at 7:30 every evening. sometimes the time bounces to 7 or 8 and will not stay on 7:30 PM. so, I leave as close as it allows and move on. it would be nice if the time slide was a little less frustrating.",
+      "subcategory_tags": [
+        "feature_ui_friction"
+      ]
+    },
+    {
+      "review_id": "14872871505",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-04T17:19:04-07:00",
+      "text": "This has to be the most obnoxious, tacky app I have ever used.\n\nConstant popups from a worthless AI Coach like you're on a low-budget website, that can't be disabled or hidden in any way and covers up the actual health data you're trying to read.\n\nPages and pages of upsell ads, which are also duplicated in multiple areas.  I'm telling you, there are literally like 5 times as many ad tiles in this app than there are health metrics.  And that's with a $240 a year paid subscription.  It's kind of insane.  You can painstakingly go through and hide some of them, but most just stay there forever, including on your health tabs.\n\nGet ready also for an obnoxious urgent notification to pop up and yell at you any time you close the app.  No way to disable it without blocking all notifications from your phone settings.\n\nAnd oh yea, get ready to wait a FULL 15 seconds after switching to the live heart rate monitor before actually seeing your heart rate.  Tab away within the same app, even for an instant, and you have to wait 15 seconds again.\n\nThis app literally made the product effectively dead on arrival for me.  I can't imagine using this on a daily basis.  It is bad enough that I immediately wanted to return the product and cancel my membership, no matter how good the sensor or algorithms are.",
+      "subcategory_tags": [
+        "ai_autonomy",
+        "upsell_pressure",
+        "notification_community_issues",
+        "metric_accuracy",
+        "price_value_perception"
+      ]
+    },
+    {
+      "review_id": "14872733075",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-12-04T16:30:54-07:00",
+      "text": "Dec26 I was ready to drop it to try something else. But then there is nothing there doing this type of detection for my workouts. Sometimes I forget to record activities and whoop saves me time by doing automatically. After renewing the great and sad news came. The good: now they have bought Motra to be even more precise in detecting strength workouts. The sad: the entire granular option for Apple Watch is dead. The only way for whoop to fix is to make an app for watch but I don’t hold my breath. \n\nAnyway I appreciate the dedication whoop has to stay in front of the pack. \n\nThere are other apps that deal with this aspect more elegantly. Here you have to pause the membership or just not wear the device. Yes but there is nothing in the app to detect the new status. You still get notifications about data being not synced. So now I need to disable notifications.",
+      "subcategory_tags": [
+        "activity_detection",
+        "third_party_integration",
+        "notification_community_issues",
+        "plan_trial_structure"
+      ]
+    },
+    {
       "review_id": "6a93e99f-c4b0-4f48-9452-67aa053d118e",
       "source": "google_play",
       "rating": 2,
@@ -12504,38 +12577,6 @@
       "subcategory_tags": [
         "ongoing_disconnects",
         "update_failures",
-        "feature_ui_friction"
-      ]
-    },
-    {
-      "review_id": "49d094da-58cd-4626-bd1d-cb62063741d4",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-09-20T17:10:16+00:00",
-      "text": "full of bad ux and incorrect suggestions. naps still don't work 100 percent.",
-      "subcategory_tags": [
-        "redesign_regression",
-        "sleep_accuracy"
-      ]
-    },
-    {
-      "review_id": "4786d9cf-1bf6-4cb7-9488-c722d5b4b641",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-09-17T15:32:08+00:00",
-      "text": "none customisable ui overly complex",
-      "subcategory_tags": [
-        "redesign_regression"
-      ]
-    },
-    {
-      "review_id": "14550499817",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-09-14T15:17:32-07:00",
-      "text": "When the AI created a workout plan and started, I couldn’t see what to do: it just redirects to the default workout tracker. I do wanna make the most of the suggested workout plan, so please please fix this asap",
-      "subcategory_tags": [
-        "ai_reliability_bugs",
         "feature_ui_friction"
       ]
     }
@@ -13203,6 +13244,16 @@
   ],
   "feature_ui_friction": [
     {
+      "review_id": "2e451ba8-efaa-452a-8f42-14c39f46f0ab",
+      "source": "google_play",
+      "rating": 4,
+      "date": "2026-12-05T12:37:13+00:00",
+      "text": "when sliding finger across to explain a time something happened, the system sometimes bounces around and doesn't allow you to set the actual time. for example, I take certain medications at 7:30 every evening. sometimes the time bounces to 7 or 8 and will not stay on 7:30 PM. so, I leave as close as it allows and move on. it would be nice if the time slide was a little less frustrating.",
+      "subcategory_tags": [
+        "feature_ui_friction"
+      ]
+    },
+    {
       "review_id": "14809340998",
       "source": "app_store",
       "rating": 3,
@@ -13536,21 +13587,36 @@
         "billing_disputes",
         "feature_ui_friction"
       ]
-    },
-    {
-      "review_id": "2de32e67-826f-4834-a180-b8c3e9ae43ba",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-06-30T12:07:44",
-      "text": "I had been wanting a whoop band for a while and finally got one since they were on sale for the life one which is the one I wanted. I used mine for only a few hours and returned it to Amazon. the app is absolutely terrible. no heart rate on the main screen and it was so concerned with my bedtime I thought I was 6 years old again and there is no way to remove the sleep tile from the home screen. The app has zero customization. It just showed a bunch of stuff I didn't care about.",
-      "subcategory_tags": [
-        "redesign_regression",
-        "personalization_use_case_fit",
-        "feature_ui_friction"
-      ]
     }
   ],
   "notification_community_issues": [
+    {
+      "review_id": "14872871505",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-04T17:19:04-07:00",
+      "text": "This has to be the most obnoxious, tacky app I have ever used.\n\nConstant popups from a worthless AI Coach like you're on a low-budget website, that can't be disabled or hidden in any way and covers up the actual health data you're trying to read.\n\nPages and pages of upsell ads, which are also duplicated in multiple areas.  I'm telling you, there are literally like 5 times as many ad tiles in this app than there are health metrics.  And that's with a $240 a year paid subscription.  It's kind of insane.  You can painstakingly go through and hide some of them, but most just stay there forever, including on your health tabs.\n\nGet ready also for an obnoxious urgent notification to pop up and yell at you any time you close the app.  No way to disable it without blocking all notifications from your phone settings.\n\nAnd oh yea, get ready to wait a FULL 15 seconds after switching to the live heart rate monitor before actually seeing your heart rate.  Tab away within the same app, even for an instant, and you have to wait 15 seconds again.\n\nThis app literally made the product effectively dead on arrival for me.  I can't imagine using this on a daily basis.  It is bad enough that I immediately wanted to return the product and cancel my membership, no matter how good the sensor or algorithms are.",
+      "subcategory_tags": [
+        "ai_autonomy",
+        "upsell_pressure",
+        "notification_community_issues",
+        "metric_accuracy",
+        "price_value_perception"
+      ]
+    },
+    {
+      "review_id": "14872733075",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-12-04T16:30:54-07:00",
+      "text": "Dec26 I was ready to drop it to try something else. But then there is nothing there doing this type of detection for my workouts. Sometimes I forget to record activities and whoop saves me time by doing automatically. After renewing the great and sad news came. The good: now they have bought Motra to be even more precise in detecting strength workouts. The sad: the entire granular option for Apple Watch is dead. The only way for whoop to fix is to make an app for watch but I don’t hold my breath. \n\nAnyway I appreciate the dedication whoop has to stay in front of the pack. \n\nThere are other apps that deal with this aspect more elegantly. Here you have to pause the membership or just not wear the device. Yes but there is nothing in the app to detect the new status. You still get notifications about data being not synced. So now I need to disable notifications.",
+      "subcategory_tags": [
+        "activity_detection",
+        "third_party_integration",
+        "notification_community_issues",
+        "plan_trial_structure"
+      ]
+    },
     {
       "review_id": "14702086943",
       "source": "app_store",
@@ -13864,29 +13930,6 @@
       "date": "2026-04-11T04:16:14",
       "text": "Great functions, good software, just the community feature has a bug that didn't get fixed for me yet so I can't see the chat.",
       "subcategory_tags": [
-        "notification_community_issues"
-      ]
-    },
-    {
-      "review_id": "d4d1a035-9dc3-445a-ba81-2590a852a235",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-04-06T11:53:12",
-      "text": "Overall, the app might be good, but it breaks with team conversations on the android version. it will stop loading any new messages. and I can see the notifications, but the messages don't show up. I've tried uninstalling and reinstalling, That works for a while, but then it immediately breaks again. I've also tried clearing the cache and clearing all stories. nothing works.",
-      "subcategory_tags": [
-        "notification_community_issues",
-        "crashes_freezes"
-      ]
-    },
-    {
-      "review_id": "f0d031a1-d0dd-4ab5-a84a-3ae4b0f1a244",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2026-04-03T13:02:37",
-      "text": "nagivating through the app is confusing, and it tries to upsell you constantly to the higher-priced whoop subscription. the community chat feature doesn't work reliably, oftentimes incoming messages will appear in the phone notifications but the messages aren't visible at all when inside the app.",
-      "subcategory_tags": [
-        "redesign_regression",
-        "upsell_pressure",
         "notification_community_issues"
       ]
     }
@@ -15619,6 +15662,41 @@
   ],
   "feature_requests": [
     {
+      "review_id": "14872733075",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-12-04T16:30:54-07:00",
+      "text": "Dec26 I was ready to drop it to try something else. But then there is nothing there doing this type of detection for my workouts. Sometimes I forget to record activities and whoop saves me time by doing automatically. After renewing the great and sad news came. The good: now they have bought Motra to be even more precise in detecting strength workouts. The sad: the entire granular option for Apple Watch is dead. The only way for whoop to fix is to make an app for watch but I don’t hold my breath. \n\nAnyway I appreciate the dedication whoop has to stay in front of the pack. \n\nThere are other apps that deal with this aspect more elegantly. Here you have to pause the membership or just not wear the device. Yes but there is nothing in the app to detect the new status. You still get notifications about data being not synced. So now I need to disable notifications.",
+      "subcategory_tags": [
+        "activity_detection",
+        "third_party_integration",
+        "notification_community_issues",
+        "plan_trial_structure"
+      ]
+    },
+    {
+      "review_id": "14870907608",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-04T06:45:35-07:00",
+      "text": "The AI answers are way off lately.  Simple requests for strength workouts cannot be met. Errors in assessment and continual adjustments needed when questioned. It has all become so trite and not at all individualized.   \n\nHere is one small example. I walk ~14,000+ steps a day and every day there is encouragement to increase my steps - even on days over 20,000 steps.  Other advice is sometimes just way off.\n\nI am not learning anything new from Whoop. It is no longer helpful.",
+      "subcategory_tags": [
+        "ai_reliability_bugs",
+        "personalization_use_case_fit",
+        "metric_accuracy"
+      ]
+    },
+    {
+      "review_id": "14870294572",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-12-04T03:53:51-07:00",
+      "text": "I love my whoop.  I just wish it tracked calories consumed.",
+      "subcategory_tags": [
+        "missing_metrics"
+      ]
+    },
+    {
       "review_id": "14865237168",
       "source": "app_store",
       "rating": 5,
@@ -15909,42 +15987,6 @@
         "missing_metrics",
         "third_party_integration",
         "feature_ui_friction"
-      ]
-    },
-    {
-      "review_id": "14674278892",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-10-16T10:28:52-07:00",
-      "text": "Step counts are off more than before they “improved” step accuracy. The pace of aging analysis is flawed, in that you are not compared to fitness standards, you are compared to yourself. Not helpful.  And don’t get me started on it inability to differentiate between light sleep, and being awake. He seems to think if you are in a prone position, you are asleep.",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "sleep_accuracy",
-        "personalization_use_case_fit"
-      ]
-    },
-    {
-      "review_id": "14672914795",
-      "source": "app_store",
-      "rating": 2,
-      "date": "2026-10-16T03:38:08-07:00",
-      "text": "Whoop doesn’t provide real time data, in some cases is very delayed where you may need to remove it from hand and put it back to wake it up, especially when you exercise. Also,You will need to add manually the Blood Pressure data. If someone is in perimenopause or menopause they should have the option to select bypassing seeing hormonal displays as it makes the screen to crowded if you are not interested or it doesn’t apply to you.",
-      "subcategory_tags": [
-        "data_sync_delays",
-        "ecg_bp_feature_reliability",
-        "personalization_use_case_fit"
-      ]
-    },
-    {
-      "review_id": "6d935b03-5e38-4724-8d6b-c12af74d9c8f",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2026-10-14T11:18:20+00:00",
-      "text": "Mainly bought this to track gym workouts, but it completely fails. I lift 8,000 kg across machines in an hour, and it logs it as a run. I have to manually enter every machine, weight, and set into that entry. The built-in AI made a routine, but you can't even copy/paste from the chat. If you lift weights, stay away. My smartwatch already tracks everything else anyway. Totally overhyped.",
-      "subcategory_tags": [
-        "activity_detection",
-        "missing_activity_types",
-        "ai_reliability_bugs"
       ]
     }
   ],
@@ -16285,6 +16327,16 @@
   ],
   "missing_metrics": [
     {
+      "review_id": "14870294572",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-12-04T03:53:51-07:00",
+      "text": "I love my whoop.  I just wish it tracked calories consumed.",
+      "subcategory_tags": [
+        "missing_metrics"
+      ]
+    },
+    {
       "review_id": "14848316362",
       "source": "app_store",
       "rating": 1,
@@ -16605,20 +16657,21 @@
         "sleep_satisfaction",
         "missing_metrics"
       ]
-    },
-    {
-      "review_id": "14371604318",
-      "source": "app_store",
-      "rating": 3,
-      "date": "2026-07-31T11:22:38-07:00",
-      "text": "The Whoop App has a lot of things but is still missing a lot of things.\n\nWhen logging an activity, it gives a bunch of options but certain things are missing. For instance there is an activity for “foam rolling”. In addition to foam rolling, we do a lot of trigger point rolling with a lacrosse ball. No option for that or to even add it.\n\nSame with logging supplements, medication, etc.\nThere is something for TRT but not for peptides.\n\nOverall the app is full of useful things but it’s minor details.",
-      "subcategory_tags": [
-        "missing_activity_types",
-        "missing_metrics"
-      ]
     }
   ],
   "personalization_use_case_fit": [
+    {
+      "review_id": "14870907608",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-04T06:45:35-07:00",
+      "text": "The AI answers are way off lately.  Simple requests for strength workouts cannot be met. Errors in assessment and continual adjustments needed when questioned. It has all become so trite and not at all individualized.   \n\nHere is one small example. I walk ~14,000+ steps a day and every day there is encouragement to increase my steps - even on days over 20,000 steps.  Other advice is sometimes just way off.\n\nI am not learning anything new from Whoop. It is no longer helpful.",
+      "subcategory_tags": [
+        "ai_reliability_bugs",
+        "personalization_use_case_fit",
+        "metric_accuracy"
+      ]
+    },
     {
       "review_id": "14865237168",
       "source": "app_store",
@@ -16946,24 +16999,22 @@
         "support_resolution_quality",
         "personalization_use_case_fit"
       ]
-    },
-    {
-      "review_id": "14426655685",
-      "source": "app_store",
-      "rating": 3,
-      "date": "2026-08-14T05:59:49-07:00",
-      "text": "I love my Whoop band! It helps me to stay motivated and gives me clear insights into my health. The AI is getting better and they are putting a lot of effort into developing the product/app more.\n\nMy main issues are is that I feel like there are multiple features that you would think are basic features for a health device that are missing. For example, I have to track activities twice. Once in the actual activity section and then another time in my daily journal. It seems like the activity section should automatically update the Journal so you don’t have to repeat efforts speaking of the activity section, there are times where it misses the activity that I’m doing, especially low strength, activities like blah, blah blah, remember there are times when I’m sitting on the couch and open my app to 15 potential activity spotted messages. Also, the app doesn’t track basic things like blood oxygen levels throughout the day. Want to see the average lifespan of your battery? Sorry, can’t see that. Wanna ask the AI the average length of your dog walks, running, or other physical activity? Sorry, even though it attracts the data attracts your route, you are unable to see this either. Lastly, all the replacement bands are $100 or more. My band that I have now, which is my original band that I came with, desperately needs to be replaced, but because there are no cost-effective replacement I have yet to pull the trigger.\n\nIt’s not all doom and gloom, though. I love the band, which is fairly comfortable and looks good, the WHOOP support team are very responsive and efficient, who is amazing at giving you daily strained targets that feel accurate and attainable, but still push you for training, and the app does genuinely encourage me to look at it each day, which helps with me staying consistent with my daily goals. I do really like the way. The AI is developing as well, being more responsive and being able to help with setting goals and adjusting goals as necessary based on what’s going on in life. \n\nWell, there are a lot of things that need to be developed or fixed, I would still highly recommend the WHOOP to anybody looking for a Fitness device. The speed at which WHOOP developing their app and product gives me hope that the things that I’m asking for will one day soon be features and overall I really do love my WHOOP band. I would probably recommend it best for those who are already moderately active and looking to bring their fitness to the next level, those looking to track and maintain daily habits, or those who generally want more insights into their health. I do still think that other brands might be better for women looking to track their cycles in fertility, or for those who don’t want to wait for the features that I mentioned above.",
-      "subcategory_tags": [
-        "activity_detection",
-        "missing_metrics",
-        "price_value_perception",
-        "support_satisfaction",
-        "ai_positive_reception",
-        "personalization_use_case_fit"
-      ]
     }
   ],
   "third_party_integration": [
+    {
+      "review_id": "14872733075",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-12-04T16:30:54-07:00",
+      "text": "Dec26 I was ready to drop it to try something else. But then there is nothing there doing this type of detection for my workouts. Sometimes I forget to record activities and whoop saves me time by doing automatically. After renewing the great and sad news came. The good: now they have bought Motra to be even more precise in detecting strength workouts. The sad: the entire granular option for Apple Watch is dead. The only way for whoop to fix is to make an app for watch but I don’t hold my breath. \n\nAnyway I appreciate the dedication whoop has to stay in front of the pack. \n\nThere are other apps that deal with this aspect more elegantly. Here you have to pause the membership or just not wear the device. Yes but there is nothing in the app to detect the new status. You still get notifications about data being not synced. So now I need to disable notifications.",
+      "subcategory_tags": [
+        "activity_detection",
+        "third_party_integration",
+        "notification_community_issues",
+        "plan_trial_structure"
+      ]
+    },
     {
       "review_id": "14858501216",
       "source": "app_store",
@@ -17284,19 +17335,6 @@
         "missing_metrics",
         "sleep_accuracy",
         "billing_disputes",
-        "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "f44d0173-1813-4d45-bea4-ce2e2e368e3b",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2026-04-03T18:23:59",
-      "text": "The apps connectivity and syncing messes up especially if it is after business hours. It will not show readings for days that I wore my device or not sync until the next day, even though it states it is all caught up. Does not stay synced up with outside apps to update metrics consistently. Step counting is still in beta, and is getting better, but is not accurate yet. The accuracy is great with everything else. I gave two stars because I am frustrated I spent so much $ for inconsistent sync",
-      "subcategory_tags": [
-        "data_sync_delays",
-        "third_party_integration",
-        "metric_accuracy",
         "price_value_perception"
       ]
     }
