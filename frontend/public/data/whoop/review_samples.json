@@ -6259,6 +6259,18 @@
   ],
   "data_accuracy": [
     {
+      "review_id": "14882679356",
+      "source": "app_store",
+      "rating": 4,
+      "date": "2026-12-07T02:26:54-07:00",
+      "text": "I like a lot of the functions of whoop but recently the new algorithms have me some issue. I was not impressed that I couldn’t get a human to help me. Chat or some version of it kept telling me I was right to be frustrated and that a rep would call me and that never happened. So customer service is the reason I would change platforms",
+      "subcategory_tags": [
+        "metric_accuracy",
+        "ai_only_support_channel",
+        "support_responsiveness"
+      ]
+    },
+    {
       "review_id": "14875342183",
       "source": "app_store",
       "rating": 3,
@@ -6603,20 +6615,21 @@
         "support_resolution_quality",
         "price_value_perception"
       ]
-    },
-    {
-      "review_id": "14728300407",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-10-29T21:59:47-07:00",
-      "text": "Stop the calorie counting, Whoop. Showing I burned my BMR daily despite exercising and moving, tracking strain, is dangerous!! Imagine I was a young impressionable mind or  someone with a bad relationship with food, you want them to eat 800 calories a day to lose weight?? Do better. Your algorithm isn't all that.",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "personalization_use_case_fit"
-      ]
     }
   ],
   "metric_accuracy": [
+    {
+      "review_id": "14882679356",
+      "source": "app_store",
+      "rating": 4,
+      "date": "2026-12-07T02:26:54-07:00",
+      "text": "I like a lot of the functions of whoop but recently the new algorithms have me some issue. I was not impressed that I couldn’t get a human to help me. Chat or some version of it kept telling me I was right to be frustrated and that a rep would call me and that never happened. So customer service is the reason I would change platforms",
+      "subcategory_tags": [
+        "metric_accuracy",
+        "ai_only_support_channel",
+        "support_responsiveness"
+      ]
+    },
     {
       "review_id": "9a455772-3cc3-4ba7-b552-7ef5c17460e3",
       "source": "google_play",
@@ -6956,16 +6969,6 @@
       "subcategory_tags": [
         "metric_accuracy",
         "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "949820ad-124e-48fd-a582-76760a6a1d76",
-      "source": "google_play",
-      "rating": 5,
-      "date": "2026-10-20T10:08:03+00:00",
-      "text": "تحديث الخطوات أفضل بكثير، الدقة تحسنت وبشكل واضح جدًا. البعض ممن اعتاد على الخوارزمية القديمة قد يشتكي ظنًّا منه أنها أسوء، لكن مِن تجربتي هي أحسن بكثير.",
-      "subcategory_tags": [
-        "metric_accuracy"
       ]
     }
   ],
@@ -9432,6 +9435,18 @@
   ],
   "customer_support": [
     {
+      "review_id": "14882679356",
+      "source": "app_store",
+      "rating": 4,
+      "date": "2026-12-07T02:26:54-07:00",
+      "text": "I like a lot of the functions of whoop but recently the new algorithms have me some issue. I was not impressed that I couldn’t get a human to help me. Chat or some version of it kept telling me I was right to be frustrated and that a rep would call me and that never happened. So customer service is the reason I would change platforms",
+      "subcategory_tags": [
+        "metric_accuracy",
+        "ai_only_support_channel",
+        "support_responsiveness"
+      ]
+    },
+    {
       "review_id": "14853090159",
       "source": "app_store",
       "rating": 3,
@@ -9779,20 +9794,21 @@
         "ai_reliability_bugs",
         "support_responsiveness"
       ]
-    },
-    {
-      "review_id": "4ac7e56a-1b5a-46aa-bfb2-2c15fa2c02c4",
-      "source": "google_play",
-      "rating": 4,
-      "date": "2026-09-22T17:38:33+00:00",
-      "text": "Nice b-day gift, wife started me off with the Life membership but too many features and information, expensive, and unnecessary so i switched to $200 One membership. Still high priced. 4 stars because I like watching my numbers. Zone 0-5 feature is very helpful. For the price I'm paying customer service should be a lot better easier to get a hold of.",
-      "subcategory_tags": [
-        "price_value_perception",
-        "support_responsiveness"
-      ]
     }
   ],
   "support_responsiveness": [
+    {
+      "review_id": "14882679356",
+      "source": "app_store",
+      "rating": 4,
+      "date": "2026-12-07T02:26:54-07:00",
+      "text": "I like a lot of the functions of whoop but recently the new algorithms have me some issue. I was not impressed that I couldn’t get a human to help me. Chat or some version of it kept telling me I was right to be frustrated and that a rep would call me and that never happened. So customer service is the reason I would change platforms",
+      "subcategory_tags": [
+        "metric_accuracy",
+        "ai_only_support_channel",
+        "support_responsiveness"
+      ]
+    },
     {
       "review_id": "14853090159",
       "source": "app_store",
@@ -10134,19 +10150,6 @@
       "subcategory_tags": [
         "support_responsiveness",
         "support_resolution_quality"
-      ]
-    },
-    {
-      "review_id": "1d02dc43-48dc-47c6-be79-1c28ff313fa2",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-06-11T22:26:58",
-      "text": "Stay away. App always have problems, crashes all the time get stuck ,don't detect sleep and now I can't even use the app at all its fully stuck and waiting for customer support but nothing. Don't waste you money here go and buy Fitbit air or any Garmin. Once my yearly subscription is over I will not be renewing. I really regretted using whoop.",
-      "subcategory_tags": [
-        "crashes_freezes",
-        "sleep_accuracy",
-        "support_responsiveness",
-        "price_value_perception"
       ]
     }
   ],
@@ -10519,6 +10522,18 @@
   ],
   "ai_only_support_channel": [
     {
+      "review_id": "14882679356",
+      "source": "app_store",
+      "rating": 4,
+      "date": "2026-12-07T02:26:54-07:00",
+      "text": "I like a lot of the functions of whoop but recently the new algorithms have me some issue. I was not impressed that I couldn’t get a human to help me. Chat or some version of it kept telling me I was right to be frustrated and that a rep would call me and that never happened. So customer service is the reason I would change platforms",
+      "subcategory_tags": [
+        "metric_accuracy",
+        "ai_only_support_channel",
+        "support_responsiveness"
+      ]
+    },
+    {
       "review_id": "14702630668",
       "source": "app_store",
       "rating": 1,
@@ -10878,18 +10893,6 @@
       "subcategory_tags": [
         "ai_only_support_channel",
         "ai_autonomy"
-      ]
-    },
-    {
-      "review_id": "13768311380",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-02-19T19:29:23-07:00",
-      "text": "The support for Whoop is HORRIBLE. Maybe the worst I have experienced. They think they are an advanced AI company but they just have templated responses so when you have a problem with your Whoop syncing they just send you AI LISTS for you to endlessly try to pair your device when it lags behind syncing between the device and your phone. The technology isn’t bad but the support is 1 star at best.",
-      "subcategory_tags": [
-        "ai_only_support_channel",
-        "support_resolution_quality",
-        "data_sync_delays"
       ]
     }
   ],
@@ -12245,6 +12248,16 @@
   ],
   "ui_ux": [
     {
+      "review_id": "14883414912",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-07T06:18:31-07:00",
+      "text": "The app looks terrible on the iPhone Duo. In the age of vibe coding this should be done easily.",
+      "subcategory_tags": [
+        "device_rendering_bugs"
+      ]
+    },
+    {
       "review_id": "2e451ba8-efaa-452a-8f42-14c39f46f0ab",
       "source": "google_play",
       "rating": 4,
@@ -12565,18 +12578,6 @@
       "date": "2026-09-22T11:16:04+00:00",
       "text": "started having issues with last update. As of 9/22/26, sliders for daily journal entries slides too slow to the right and jumps to the left when trying to set the time. time will also often move 30 minutes when you let go of the slider. makes it a pain to fill out the daily journal.",
       "subcategory_tags": [
-        "update_failures",
-        "feature_ui_friction"
-      ]
-    },
-    {
-      "review_id": "58d253dc-12e8-4390-9704-97f9212abf1d",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2026-09-21T05:02:54+00:00",
-      "text": "Recent app issues. App disconnects from my whoop device since the most recent update, won't reconnect until I restart my phone. also the sliders for times are difficult to use. Pixel 10 Pro XL",
-      "subcategory_tags": [
-        "ongoing_disconnects",
         "update_failures",
         "feature_ui_friction"
       ]
@@ -12927,6 +12928,16 @@
   ],
   "device_rendering_bugs": [
     {
+      "review_id": "14883414912",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-07T06:18:31-07:00",
+      "text": "The app looks terrible on the iPhone Duo. In the age of vibe coding this should be done easily.",
+      "subcategory_tags": [
+        "device_rendering_bugs"
+      ]
+    },
+    {
       "review_id": "6a93e99f-c4b0-4f48-9452-67aa053d118e",
       "source": "google_play",
       "rating": 2,
@@ -13229,17 +13240,6 @@
       "text": "Dear Developers of Whoop. Congratulations, you created a good application. I have to note the below The close window \"x\" button on the top left corner is covered by the status bar of the operating system and can't tap it. I have also the same problem when buttons are located in the bottom of the screen. operating system: android 16 device:Google pixel 10 Thanks",
       "subcategory_tags": [
         "device_rendering_bugs"
-      ]
-    },
-    {
-      "review_id": "cb3a9c5f-70c1-43f4-bd02-925cb3e9d8dc",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2025-11-01T07:05:48",
-      "text": "While good information is provided, the UI for Android has numerous flaws. i cannot edit sleep as the buttons to do so are pushed so far to the top, you end up only able to edit system information. The alarm clock will sometimes show and other times not even show.",
-      "subcategory_tags": [
-        "device_rendering_bugs",
-        "sleep_alarm_ui"
       ]
     }
   ],

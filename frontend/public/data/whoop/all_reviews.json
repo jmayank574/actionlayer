@@ -1,5 +1,35 @@
 [
   {
+    "review_id": "14883414912",
+    "source": "app_store",
+    "rating": 2,
+    "date": "2026-12-07T06:18:31-07:00",
+    "text": "The app looks terrible on the iPhone Duo. In the age of vibe coding this should be done easily.",
+    "parent_category_tags": [
+      "ui_ux"
+    ],
+    "subcategory_tags": [
+      "device_rendering_bugs"
+    ]
+  },
+  {
+    "review_id": "14882679356",
+    "source": "app_store",
+    "rating": 4,
+    "date": "2026-12-07T02:26:54-07:00",
+    "text": "I like a lot of the functions of whoop but recently the new algorithms have me some issue. I was not impressed that I couldn’t get a human to help me. Chat or some version of it kept telling me I was right to be frustrated and that a rep would call me and that never happened. So customer service is the reason I would change platforms",
+    "parent_category_tags": [
+      "data_accuracy",
+      "customer_support",
+      "customer_support"
+    ],
+    "subcategory_tags": [
+      "metric_accuracy",
+      "ai_only_support_channel",
+      "support_responsiveness"
+    ]
+  },
+  {
     "review_id": "14879345809",
     "source": "app_store",
     "rating": 5,
