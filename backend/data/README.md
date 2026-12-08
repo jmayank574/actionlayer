@@ -1,15 +1,15 @@
 # WHOOP review dataset
 
-Generated 2026-12-08T02:50:15.405074
+Generated 2026-12-08T23:57:52.242390
 
 Every row below came from a live Google Play or Apple App Store response — nothing in this dataset is model-generated, inferred, or backfilled. Counts reflect exactly what each source returned.
 
 ## Since last pull
 
-- New reviews: **5**
+- New reviews: **2**
 - Edited since last seen: 0
-- Returned again, unchanged: 3207
-- Carried over from a prior pull (not returned this time, e.g. aged out of Apple's ~500-review RSS window): 689
+- Returned again, unchanged: 3473
+- Carried over from a prior pull (not returned this time, e.g. aged out of Apple's ~500-review RSS window): 428
 
 ## By source
 
@@ -22,24 +22,24 @@ Every row below came from a live Google Play or Apple App Store response — not
 
 ### app_store
 
-- Total reviews: **861**
-- Date range: 2025-11-17T19:06:49 to 2026-12-06T06:39:42
-- Rating distribution: 1★: 253 | 2★: 75 | 3★: 82 | 4★: 83 | 5★: 368
+- Total reviews: **863**
+- Date range: 2025-11-17T19:06:49 to 2026-12-07T06:18:31
+- Rating distribution: 1★: 253 | 2★: 76 | 3★: 82 | 4★: 84 | 5★: 368
 - Average review length: 52.5 words
 
 ## Combined
 
-- Total reviews: **3901**
-- Date range: 2017-08-25T20:34:31 to 2026-12-06T06:39:42
-- Rating distribution: 1★: 1391 | 2★: 453 | 3★: 427 | 4★: 369 | 5★: 1261
+- Total reviews: **3903**
+- Date range: 2017-08-25T20:34:31 to 2026-12-07T06:18:31
+- Rating distribution: 1★: 1391 | 2★: 454 | 3★: 427 | 4★: 370 | 5★: 1261
 - Average review length: 41.0 words
 
 ## Filtering applied
 
-- Dropped as empty/near-empty (<5 words): 477
+- Dropped as empty/near-empty (<5 words): 513
 - Dropped as duplicates (same review_id + text): 0
 - No filtering by rating, sentiment, or topic — this is the full unfiltered distribution, 5-star reviews included.
 
 ## Rate-limiting / access issues hit during this pull
 
-- None.
+- App Store: hit Apple's 10-page RSS cap (~500 reviews) — this is a limit of Apple's public feed, not a failure of the pull. Apple does not expose full review history through any public endpoint.
