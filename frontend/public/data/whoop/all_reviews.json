@@ -1,5 +1,80 @@
 [
   {
+    "review_id": "14879345809",
+    "source": "app_store",
+    "rating": 5,
+    "date": "2026-12-06T06:39:42-07:00",
+    "text": "Whoop shows me how I’m sleeping and has really helped me make minor changes that have made a great difference. So much good in this tool!",
+    "parent_category_tags": [
+      "sleep_tracking"
+    ],
+    "subcategory_tags": [
+      "sleep_satisfaction"
+    ]
+  },
+  {
+    "review_id": "d53fc9ac-330c-4066-84be-493367162253",
+    "source": "google_play",
+    "rating": 1,
+    "date": "2026-12-05T22:27:36+00:00",
+    "text": "WHOOP makes upgrading your subscription effortless but buries cancellation instructions in small print, redirects you to an external website, and then subjects you to roughly ten consecutive retention screens. This is a textbook example of manipulative UX design known as dark patterns. If your business model relies on exhausting customers into continued payment, you have a serious ethical problem. I was simply cancelling my membership. Now I'm actively discouraging others from joining.",
+    "parent_category_tags": [
+      "pricing_billing",
+      "pricing_billing"
+    ],
+    "subcategory_tags": [
+      "billing_disputes",
+      "upsell_pressure"
+    ]
+  },
+  {
+    "review_id": "14876658700",
+    "source": "app_store",
+    "rating": 5,
+    "date": "2026-12-05T14:28:11-07:00",
+    "text": "This app has been helping me every day to keep track and find out what’s triggering for my autoimmune, even tho it’s created mainly for training. I’ve input into it my medical needs, results of exams and have trained its ai to tailor my profile. Love it and do recommend it!",
+    "parent_category_tags": [
+      "feature_requests",
+      "ai_coach"
+    ],
+    "subcategory_tags": [
+      "personalization_use_case_fit",
+      "ai_positive_reception"
+    ]
+  },
+  {
+    "review_id": "14876286687",
+    "source": "app_store",
+    "rating": 1,
+    "date": "2026-12-05T12:21:30-07:00",
+    "text": "Cancel one week late, pay for a full year no refund.",
+    "parent_category_tags": [
+      "pricing_billing"
+    ],
+    "subcategory_tags": [
+      "billing_disputes"
+    ]
+  },
+  {
+    "review_id": "14875342183",
+    "source": "app_store",
+    "rating": 3,
+    "date": "2026-12-05T07:44:03-07:00",
+    "text": "Sensors and basic algorithms on this are good. Tracking runs and workouts is unreliable. The AI are a waste of time and annoying. The app is loaded with useless features and upsales. Overall, not worth the subscription. I’m using a basic tracker and a dedicated workout app instead.",
+    "parent_category_tags": [
+      "data_accuracy",
+      "ai_coach",
+      "pricing_billing",
+      "pricing_billing"
+    ],
+    "subcategory_tags": [
+      "activity_detection",
+      "ai_reliability_bugs",
+      "upsell_pressure",
+      "price_value_perception"
+    ]
+  },
+  {
     "review_id": "2e451ba8-efaa-452a-8f42-14c39f46f0ab",
     "source": "google_play",
     "rating": 4,

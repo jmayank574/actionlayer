@@ -1,6 +1,40 @@
 {
   "pricing_billing": [
     {
+      "review_id": "d53fc9ac-330c-4066-84be-493367162253",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-05T22:27:36+00:00",
+      "text": "WHOOP makes upgrading your subscription effortless but buries cancellation instructions in small print, redirects you to an external website, and then subjects you to roughly ten consecutive retention screens. This is a textbook example of manipulative UX design known as dark patterns. If your business model relies on exhausting customers into continued payment, you have a serious ethical problem. I was simply cancelling my membership. Now I'm actively discouraging others from joining.",
+      "subcategory_tags": [
+        "billing_disputes",
+        "upsell_pressure"
+      ]
+    },
+    {
+      "review_id": "14876286687",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-05T12:21:30-07:00",
+      "text": "Cancel one week late, pay for a full year no refund.",
+      "subcategory_tags": [
+        "billing_disputes"
+      ]
+    },
+    {
+      "review_id": "14875342183",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-05T07:44:03-07:00",
+      "text": "Sensors and basic algorithms on this are good. Tracking runs and workouts is unreliable. The AI are a waste of time and annoying. The app is loaded with useless features and upsales. Overall, not worth the subscription. I’m using a basic tracker and a dedicated workout app instead.",
+      "subcategory_tags": [
+        "activity_detection",
+        "ai_reliability_bugs",
+        "upsell_pressure",
+        "price_value_perception"
+      ]
+    },
+    {
       "review_id": "14872871505",
       "source": "app_store",
       "rating": 1,
@@ -312,43 +346,22 @@
         "billing_disputes",
         "support_responsiveness"
       ]
-    },
-    {
-      "review_id": "da4579d4-0663-4d50-8ab3-818922b348e0",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-11-11T06:29:40+00:00",
-      "text": "I dont think it deserves this much expencive and then every yearly subscriptions not worth it the blood pressure and some other things I think i does from assumptions I would recommend those huwai ,samsung or app watches much better than this",
-      "subcategory_tags": [
-        "price_value_perception",
-        "ecg_bp_feature_reliability",
-        "metric_accuracy"
-      ]
-    },
-    {
-      "review_id": "14775353162",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-11-10T15:51:04-07:00",
-      "text": "Take note of the lawsuits against Whoop before signing your year commitment.",
-      "subcategory_tags": [
-        "billing_disputes"
-      ]
-    },
-    {
-      "review_id": "14774927517",
-      "source": "app_store",
-      "rating": 3,
-      "date": "2026-11-10T13:09:29-07:00",
-      "text": "After three years as a WHOOP member and an impressive, 1200 day streak I finally decided to cancel my subscription\n\nFor a long time, I was a huge advocate of WHOOP. I genuinely believed in the product and the value it offered, however, over the past year, I’ve increasingly questioned whether it’s keeping pace with the competition, particularly when it comes to accuracy, consistency, and innovation. I recently switched to the Apple Watch Ultra 4 and the difference in both the readings and the depth of data available have been significant. It’s made me question just how much value I was getting from WHOOP.\n\nAt $52 a month it’s becoming increasingly difficult to justify the expense, especially for a device without a screen when competitors are offering considerably more functionality without the same ongoing subscript costs\n\nWhat disappoints me is the apparent shift in priorities WHOOP seems increasingly focused on celebrity, partnerships, endorsements, and marketing rather than delivering meaningful product from my perspective, the pace of improvement has slowed considerably while the cost of membership has continued to rise\n\nIt’s a real shame because I spent three years champion the brand building WHOOP into my daily routine walking away after 1200 consecutive days of tracking isn’t something I expected to do\n\nBut ultimately Brown loyalty only goes so far when the competition improves and the value proposition becomes harder to defend something has to give\n\nFor me, WHOOP has lost the competitive edge that made it so compelling in the first place",
-      "subcategory_tags": [
-        "price_value_perception",
-        "metric_accuracy",
-        "build_quality_perception"
-      ]
     }
   ],
   "price_value_perception": [
+    {
+      "review_id": "14875342183",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-05T07:44:03-07:00",
+      "text": "Sensors and basic algorithms on this are good. Tracking runs and workouts is unreliable. The AI are a waste of time and annoying. The app is loaded with useless features and upsales. Overall, not worth the subscription. I’m using a basic tracker and a dedicated workout app instead.",
+      "subcategory_tags": [
+        "activity_detection",
+        "ai_reliability_bugs",
+        "upsell_pressure",
+        "price_value_perception"
+      ]
+    },
     {
       "review_id": "14872871505",
       "source": "app_store",
@@ -686,19 +699,30 @@
         "personalization_use_case_fit",
         "price_value_perception"
       ]
-    },
-    {
-      "review_id": "14702140110",
-      "source": "app_store",
-      "rating": 4,
-      "date": "2026-10-23T10:46:02-07:00",
-      "text": "I think I can get same or better from another brand.",
-      "subcategory_tags": [
-        "price_value_perception"
-      ]
     }
   ],
   "billing_disputes": [
+    {
+      "review_id": "d53fc9ac-330c-4066-84be-493367162253",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-05T22:27:36+00:00",
+      "text": "WHOOP makes upgrading your subscription effortless but buries cancellation instructions in small print, redirects you to an external website, and then subjects you to roughly ten consecutive retention screens. This is a textbook example of manipulative UX design known as dark patterns. If your business model relies on exhausting customers into continued payment, you have a serious ethical problem. I was simply cancelling my membership. Now I'm actively discouraging others from joining.",
+      "subcategory_tags": [
+        "billing_disputes",
+        "upsell_pressure"
+      ]
+    },
+    {
+      "review_id": "14876286687",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-05T12:21:30-07:00",
+      "text": "Cancel one week late, pay for a full year no refund.",
+      "subcategory_tags": [
+        "billing_disputes"
+      ]
+    },
     {
       "review_id": "14851942722",
       "source": "app_store",
@@ -1024,32 +1048,6 @@
         "billing_disputes",
         "support_responsiveness",
         "support_resolution_quality"
-      ]
-    },
-    {
-      "review_id": "14509772320",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-09-04T07:21:18-07:00",
-      "text": "Got this band plus 1 year membership with Chase Sapphire Reserve perk. Not even worth the tax I had to pay on this benefit. The most basic feature, counting steps, is wildly inaccurate. So how can I trust anything else coming from this device. The narrative content provided in app is just AI slop and worthless. Battery life is good and recharging while wearing device is cool. These features allow you to wear band almost 24/7 which is nice but the band starts to stink after wearing in the shower a few times (which defeats purpose of having strong battery and charging features). I canceled after giving this 5 months into a 1 year membership. Much happier with cheaper, more accurate fitness band with no subscription fees.",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "ai_reliability_bugs",
-        "battery_life",
-        "comfort_fit",
-        "billing_disputes",
-        "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "14507801422",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-09-03T18:40:49-07:00",
-      "text": "Will advertise free but wont let you continue without payment. Scammers should be sued for wrongfully collecting my sensitive information",
-      "subcategory_tags": [
-        "billing_disputes",
-        "plan_trial_structure"
       ]
     }
   ],
@@ -1401,6 +1399,30 @@
   ],
   "upsell_pressure": [
     {
+      "review_id": "d53fc9ac-330c-4066-84be-493367162253",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-05T22:27:36+00:00",
+      "text": "WHOOP makes upgrading your subscription effortless but buries cancellation instructions in small print, redirects you to an external website, and then subjects you to roughly ten consecutive retention screens. This is a textbook example of manipulative UX design known as dark patterns. If your business model relies on exhausting customers into continued payment, you have a serious ethical problem. I was simply cancelling my membership. Now I'm actively discouraging others from joining.",
+      "subcategory_tags": [
+        "billing_disputes",
+        "upsell_pressure"
+      ]
+    },
+    {
+      "review_id": "14875342183",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-05T07:44:03-07:00",
+      "text": "Sensors and basic algorithms on this are good. Tracking runs and workouts is unreliable. The AI are a waste of time and annoying. The app is loaded with useless features and upsales. Overall, not worth the subscription. I’m using a basic tracker and a dedicated workout app instead.",
+      "subcategory_tags": [
+        "activity_detection",
+        "ai_reliability_bugs",
+        "upsell_pressure",
+        "price_value_perception"
+      ]
+    },
+    {
       "review_id": "14872871505",
       "source": "app_store",
       "rating": 1,
@@ -1722,31 +1744,19 @@
         "upsell_pressure",
         "price_value_perception"
       ]
-    },
-    {
-      "review_id": "14032472155",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-05-05T15:48:52-07:00",
-      "text": "App keeps asking you to upgrade and buy but doesn’t allow those who got new gadget from day airport  to upgrade",
-      "subcategory_tags": [
-        "upsell_pressure",
-        "plan_trial_structure"
-      ]
-    },
-    {
-      "review_id": "13991390907",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-04-24T03:10:40-07:00",
-      "text": "Do not purchase a Whoop. You pay several hundred dollars a year and they still fill the home screen with their ads that don’t go away. Really disappointed with it.",
-      "subcategory_tags": [
-        "upsell_pressure",
-        "price_value_perception"
-      ]
     }
   ],
   "sleep_tracking": [
+    {
+      "review_id": "14879345809",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-12-06T06:39:42-07:00",
+      "text": "Whoop shows me how I’m sleeping and has really helped me make minor changes that have made a great difference. So much good in this tool!",
+      "subcategory_tags": [
+        "sleep_satisfaction"
+      ]
+    },
     {
       "review_id": "9a455772-3cc3-4ba7-b552-7ef5c17460e3",
       "source": "google_play",
@@ -2076,16 +2086,6 @@
       "subcategory_tags": [
         "sleep_satisfaction",
         "upsell_pressure"
-      ]
-    },
-    {
-      "review_id": "14685153453",
-      "source": "app_store",
-      "rating": 5,
-      "date": "2026-10-19T04:45:22-07:00",
-      "text": "I am religiously track my sleep, recovery, and strain. Very helpful to keep my sleep check especially.",
-      "subcategory_tags": [
-        "sleep_satisfaction"
       ]
     }
   ],
@@ -2447,6 +2447,16 @@
   ],
   "sleep_satisfaction": [
     {
+      "review_id": "14879345809",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-12-06T06:39:42-07:00",
+      "text": "Whoop shows me how I’m sleeping and has really helped me make minor changes that have made a great difference. So much good in this tool!",
+      "subcategory_tags": [
+        "sleep_satisfaction"
+      ]
+    },
+    {
       "review_id": "98bef77a-df48-43f7-a034-b4125b1d05e6",
       "source": "google_play",
       "rating": 5,
@@ -2749,18 +2759,6 @@
       "date": "2026-09-05T09:11:03-07:00",
       "text": "WHOOP has completely changed how I approach fitness and recovery. The sleep tracking, recovery scores, and strain recommendations give me actionable insights every day. It’s easy to wear, the data is detailed, and it’s helped me improve both performance and consistency.",
       "subcategory_tags": [
-        "sleep_satisfaction"
-      ]
-    },
-    {
-      "review_id": "b59257e7-d38a-4526-ae5d-602f781b7578",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-09-03T13:33:31+00:00",
-      "text": "difficult to use the app doesn't offer a lot of functionality in terms of figuring out where things are but it does have ai that you can ask questions I use it to tell me how I slept probably not worth the money",
-      "subcategory_tags": [
-        "redesign_regression",
-        "price_value_perception",
         "sleep_satisfaction"
       ]
     }
@@ -6261,6 +6259,19 @@
   ],
   "data_accuracy": [
     {
+      "review_id": "14875342183",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-05T07:44:03-07:00",
+      "text": "Sensors and basic algorithms on this are good. Tracking runs and workouts is unreliable. The AI are a waste of time and annoying. The app is loaded with useless features and upsales. Overall, not worth the subscription. I’m using a basic tracker and a dedicated workout app instead.",
+      "subcategory_tags": [
+        "activity_detection",
+        "ai_reliability_bugs",
+        "upsell_pressure",
+        "price_value_perception"
+      ]
+    },
+    {
       "review_id": "9a455772-3cc3-4ba7-b552-7ef5c17460e3",
       "source": "google_play",
       "rating": 1,
@@ -6602,18 +6613,6 @@
       "subcategory_tags": [
         "metric_accuracy",
         "personalization_use_case_fit"
-      ]
-    },
-    {
-      "review_id": "14722102564",
-      "source": "app_store",
-      "rating": 2,
-      "date": "2026-10-28T08:18:52-07:00",
-      "text": "Feedback seems to be on a roulette wheel. Days I have no sleep it tells me how great my recovery was. A relaxing day tells me I was the highest stress ever. Extra sleep and it shows me less. Regularly wear and tells me it’s off body.",
-      "subcategory_tags": [
-        "sleep_accuracy",
-        "metric_accuracy",
-        "data_sync_delays"
       ]
     }
   ],
@@ -6972,6 +6971,19 @@
   ],
   "activity_detection": [
     {
+      "review_id": "14875342183",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-05T07:44:03-07:00",
+      "text": "Sensors and basic algorithms on this are good. Tracking runs and workouts is unreliable. The AI are a waste of time and annoying. The app is loaded with useless features and upsales. Overall, not worth the subscription. I’m using a basic tracker and a dedicated workout app instead.",
+      "subcategory_tags": [
+        "activity_detection",
+        "ai_reliability_bugs",
+        "upsell_pressure",
+        "price_value_perception"
+      ]
+    },
+    {
       "review_id": "14872733075",
       "source": "app_store",
       "rating": 5,
@@ -7316,21 +7328,6 @@
       "subcategory_tags": [
         "metric_accuracy",
         "activity_detection"
-      ]
-    },
-    {
-      "review_id": "abc20aac-c89c-4824-9d67-43c978fcbc3e",
-      "source": "google_play",
-      "rating": 4,
-      "date": "2026-08-02T16:08:49",
-      "text": "Monitoring of sleep and recovery ,HRV ,are very good. But many rooms of improvement for the expensive cost of memberships. Ai advice are mainly push you to more exercise and sleep. And data collections , diary are time consuming. It cannot detect activities uncless you log in. customer service are slow. Multiple lag time and hang of app requiring forced close and restore. Ai advice of activities are not medical advice , but its act like one. So I use it just baseline daily monitor.",
-      "subcategory_tags": [
-        "sleep_satisfaction",
-        "price_value_perception",
-        "ai_reliability_bugs",
-        "activity_detection",
-        "support_responsiveness",
-        "crashes_freezes"
       ]
     }
   ],
@@ -8081,6 +8078,30 @@
   ],
   "ai_coach": [
     {
+      "review_id": "14876658700",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-12-05T14:28:11-07:00",
+      "text": "This app has been helping me every day to keep track and find out what’s triggering for my autoimmune, even tho it’s created mainly for training. I’ve input into it my medical needs, results of exams and have trained its ai to tailor my profile. Love it and do recommend it!",
+      "subcategory_tags": [
+        "personalization_use_case_fit",
+        "ai_positive_reception"
+      ]
+    },
+    {
+      "review_id": "14875342183",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-05T07:44:03-07:00",
+      "text": "Sensors and basic algorithms on this are good. Tracking runs and workouts is unreliable. The AI are a waste of time and annoying. The app is loaded with useless features and upsales. Overall, not worth the subscription. I’m using a basic tracker and a dedicated workout app instead.",
+      "subcategory_tags": [
+        "activity_detection",
+        "ai_reliability_bugs",
+        "upsell_pressure",
+        "price_value_perception"
+      ]
+    },
+    {
       "review_id": "9a455772-3cc3-4ba7-b552-7ef5c17460e3",
       "source": "google_play",
       "rating": 1,
@@ -8391,32 +8412,22 @@
         "ai_reliability_bugs",
         "metric_accuracy"
       ]
-    },
-    {
-      "review_id": "e8a22be5-93c7-40a2-8434-44d47cf3dee1",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2026-09-29T10:08:50+00:00",
-      "text": "The AI feature is not a learning AI so it makes many wrong assumptions. As someone who travels many time zones the sleep score is way off.",
-      "subcategory_tags": [
-        "ai_reliability_bugs",
-        "sleep_accuracy"
-      ]
-    },
-    {
-      "review_id": "14596508840",
-      "source": "app_store",
-      "rating": 3,
-      "date": "2026-09-26T10:50:21-07:00",
-      "text": "Sleep is really what Whoop is mostly about in my opinion.  It’s very good at that. However, I’ve found a major bug in its use.  It doesn’t have a “select all” capability to capture whatever you’ve been chatting about with its AI.  It only has “save to clipboard” which only allows one paragraph at a time to be copied which is brutally tedious and slow.  Their work around is the go into “Coach” which has the history of previous chats and capture it that way except that has been removed from the app.  We’ll see how their Support fixes this issue or not.",
-      "subcategory_tags": [
-        "sleep_satisfaction",
-        "ai_reliability_bugs",
-        "support_responsiveness"
-      ]
     }
   ],
   "ai_reliability_bugs": [
+    {
+      "review_id": "14875342183",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-05T07:44:03-07:00",
+      "text": "Sensors and basic algorithms on this are good. Tracking runs and workouts is unreliable. The AI are a waste of time and annoying. The app is loaded with useless features and upsales. Overall, not worth the subscription. I’m using a basic tracker and a dedicated workout app instead.",
+      "subcategory_tags": [
+        "activity_detection",
+        "ai_reliability_bugs",
+        "upsell_pressure",
+        "price_value_perception"
+      ]
+    },
     {
       "review_id": "9a455772-3cc3-4ba7-b552-7ef5c17460e3",
       "source": "google_play",
@@ -8744,17 +8755,6 @@
         "sleep_accuracy",
         "ai_reliability_bugs",
         "metric_accuracy",
-        "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "14450516919",
-      "source": "app_store",
-      "rating": 2,
-      "date": "2026-08-20T04:50:29-07:00",
-      "text": "I think the only thing that really stands out with this tracker is the aging/health span info. There are lots of other devices with screens that could give you some of the same information. Granted, this one is less distracting, and the accuracy is probably better. The AI generated daily outlooks have been incredibly inaccurate lately. I will probably use the device for the remainder of the year and break away before I have to re-up my subscription.",
-      "subcategory_tags": [
-        "ai_reliability_bugs",
         "price_value_perception"
       ]
     }
@@ -9102,6 +9102,17 @@
   ],
   "ai_positive_reception": [
     {
+      "review_id": "14876658700",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-12-05T14:28:11-07:00",
+      "text": "This app has been helping me every day to keep track and find out what’s triggering for my autoimmune, even tho it’s created mainly for training. I’ve input into it my medical needs, results of exams and have trained its ai to tailor my profile. Love it and do recommend it!",
+      "subcategory_tags": [
+        "personalization_use_case_fit",
+        "ai_positive_reception"
+      ]
+    },
+    {
       "review_id": "14870436879",
       "source": "app_store",
       "rating": 5,
@@ -9416,16 +9427,6 @@
         "sleep_satisfaction",
         "ai_positive_reception",
         "feature_ui_friction"
-      ]
-    },
-    {
-      "review_id": "14309748017",
-      "source": "app_store",
-      "rating": 5,
-      "date": "2026-07-16T04:03:28-07:00",
-      "text": "I’ve been a member of whoop since 2020 and worn it everyday for the last 3 years. It helps me with all of my marathon training, helping me with understanding better the strain on my body and my recovery. I use the Ai Coach to help with workout planning. Great device.",
-      "subcategory_tags": [
-        "ai_positive_reception"
       ]
     }
   ],
@@ -15662,6 +15663,17 @@
   ],
   "feature_requests": [
     {
+      "review_id": "14876658700",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-12-05T14:28:11-07:00",
+      "text": "This app has been helping me every day to keep track and find out what’s triggering for my autoimmune, even tho it’s created mainly for training. I’ve input into it my medical needs, results of exams and have trained its ai to tailor my profile. Love it and do recommend it!",
+      "subcategory_tags": [
+        "personalization_use_case_fit",
+        "ai_positive_reception"
+      ]
+    },
+    {
       "review_id": "14872733075",
       "source": "app_store",
       "rating": 5,
@@ -15975,18 +15987,6 @@
         "price_value_perception",
         "feature_ui_friction",
         "missing_metrics"
-      ]
-    },
-    {
-      "review_id": "1ea9686c-fb6e-44a6-9911-f5581bbbb3fc",
-      "source": "google_play",
-      "rating": 5,
-      "date": "2026-10-17T16:11:23+00:00",
-      "text": "Love everything being in one place and being able to track my fitness plan. For future updates it would be nice to have macro tracking built in. I understand you integrate with other apps for this purpose but having multiple subscriptions is getting dull in 2026. Also please add a way to manually reorder journal items so I can arrange them from morning to night and log behaviors as I go through my day. Otherwise great app!",
-      "subcategory_tags": [
-        "missing_metrics",
-        "third_party_integration",
-        "feature_ui_friction"
       ]
     }
   ],
@@ -16661,6 +16661,17 @@
   ],
   "personalization_use_case_fit": [
     {
+      "review_id": "14876658700",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-12-05T14:28:11-07:00",
+      "text": "This app has been helping me every day to keep track and find out what’s triggering for my autoimmune, even tho it’s created mainly for training. I’ve input into it my medical needs, results of exams and have trained its ai to tailor my profile. Love it and do recommend it!",
+      "subcategory_tags": [
+        "personalization_use_case_fit",
+        "ai_positive_reception"
+      ]
+    },
+    {
       "review_id": "14870907608",
       "source": "app_store",
       "rating": 1,
@@ -16986,18 +16997,6 @@
       "subcategory_tags": [
         "personalization_use_case_fit",
         "ai_positive_reception"
-      ]
-    },
-    {
-      "review_id": "14440002686",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-08-17T12:34:55-07:00",
-      "text": "Whoop support sucks. I keep experiencing the same issues over and over again. The app’s backend records everything correctly, but the data often doesn’t appear in the app until a day later.\n\nI’ve had Whoop for about seven months, and I’ve consistently experienced syncing issues. Unfortunately, the support experience has been just as frustrating. The support team often seems either unwilling to properly troubleshoot the issue or lacking sufficient product knowledge, and the same can be said about phone support.\n\nFor someone whose schedule frequently changes, Whoop also seems unable to adapt properly. In comparison, my Apple Watch paired with Bevel handles changing schedules and data much better and provides a far more reliable experience.",
-      "subcategory_tags": [
-        "data_sync_delays",
-        "support_resolution_quality",
-        "personalization_use_case_fit"
       ]
     }
   ],
