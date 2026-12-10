@@ -1,6 +1,19 @@
 {
   "pricing_billing": [
     {
+      "review_id": "14887985922",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-08T09:07:29-07:00",
+      "text": "So far updates to the software and hardware are marginal.  On the hardware side, Whoop band is not better and not compatible with older Whoop.  Software took features, like strain outlook for the day, on the Home Screen.  Also Whoop AI has not been working.  I was going to give it one star but there are some value.  Also my experience has me rethinking about tracking fitness or switching to Hume.",
+      "subcategory_tags": [
+        "build_quality_perception",
+        "redesign_regression",
+        "ai_reliability_bugs",
+        "price_value_perception"
+      ]
+    },
+    {
       "review_id": "d53fc9ac-330c-4066-84be-493367162253",
       "source": "google_play",
       "rating": 1,
@@ -335,20 +348,22 @@
         "price_value_perception",
         "build_quality_perception"
       ]
-    },
-    {
-      "review_id": "14778386306",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-11-11T10:06:11-07:00",
-      "text": "Returning the unit is obviously intentionally designed to be difficult so they can charge $110 restock fee. I paid for return shipping. None of the links to return labels they sent work. No responses or contact from support. YIKES",
-      "subcategory_tags": [
-        "billing_disputes",
-        "support_responsiveness"
-      ]
     }
   ],
   "price_value_perception": [
+    {
+      "review_id": "14887985922",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-08T09:07:29-07:00",
+      "text": "So far updates to the software and hardware are marginal.  On the hardware side, Whoop band is not better and not compatible with older Whoop.  Software took features, like strain outlook for the day, on the Home Screen.  Also Whoop AI has not been working.  I was going to give it one star but there are some value.  Also my experience has me rethinking about tracking fitness or switching to Hume.",
+      "subcategory_tags": [
+        "build_quality_perception",
+        "redesign_regression",
+        "ai_reliability_bugs",
+        "price_value_perception"
+      ]
+    },
     {
       "review_id": "14875342183",
       "source": "app_store",
@@ -685,19 +700,6 @@
       "subcategory_tags": [
         "price_value_perception",
         "strap_clasp_durability"
-      ]
-    },
-    {
-      "review_id": "b977b702-19c0-4648-ac69-9800c548d47c",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2026-10-24T19:11:44+00:00",
-      "text": "★★☆☆☆ After nearly a year with WHOOP, I'm disappointed. Before CPAP, it frequently recorded only 1–2 hours of sleep or missed entire nights. Step counts were inaccurate compared with a pedometer and treadmill. Heart rate was 12 bpm above manual checks, and resting HR was often 10–15 bpm above my Sleep Number bed. Its recovery algorithm doesn't adequately account for sleep disorders or individual circumstances. For the subscription price, I expect more reliable measurements.",
-      "subcategory_tags": [
-        "sleep_accuracy",
-        "metric_accuracy",
-        "personalization_use_case_fit",
-        "price_value_perception"
       ]
     }
   ],
@@ -3113,6 +3115,19 @@
   ],
   "hardware_wearability": [
     {
+      "review_id": "14887985922",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-08T09:07:29-07:00",
+      "text": "So far updates to the software and hardware are marginal.  On the hardware side, Whoop band is not better and not compatible with older Whoop.  Software took features, like strain outlook for the day, on the Home Screen.  Also Whoop AI has not been working.  I was going to give it one star but there are some value.  Also my experience has me rethinking about tracking fitness or switching to Hume.",
+      "subcategory_tags": [
+        "build_quality_perception",
+        "redesign_regression",
+        "ai_reliability_bugs",
+        "price_value_perception"
+      ]
+    },
+    {
       "review_id": "14857317111",
       "source": "app_store",
       "rating": 4,
@@ -3456,18 +3471,6 @@
         "strap_clasp_durability",
         "ai_only_support_channel",
         "support_resolution_quality"
-      ]
-    },
-    {
-      "review_id": "537c60d5-58e0-401e-81f3-842229a73452",
-      "source": "google_play",
-      "rating": 3,
-      "date": "2026-08-20T05:30:44+00:00",
-      "text": "Unobtrusive but buggy. The band is comfortable and doesn't intrude on day to day activities. The app has a lot of good info but seems to miss detecting exercise activities several times per week. When I manually add the activity, the app inconsistently records and displays the results. I wear the band consistently and never shut the app off. Seems to be a data sync issue leading into a record issue.",
-      "subcategory_tags": [
-        "comfort_fit",
-        "activity_detection",
-        "data_sync_delays"
       ]
     }
   ],
@@ -4530,6 +4533,19 @@
   ],
   "build_quality_perception": [
     {
+      "review_id": "14887985922",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-08T09:07:29-07:00",
+      "text": "So far updates to the software and hardware are marginal.  On the hardware side, Whoop band is not better and not compatible with older Whoop.  Software took features, like strain outlook for the day, on the Home Screen.  Also Whoop AI has not been working.  I was going to give it one star but there are some value.  Also my experience has me rethinking about tracking fitness or switching to Hume.",
+      "subcategory_tags": [
+        "build_quality_perception",
+        "redesign_regression",
+        "ai_reliability_bugs",
+        "price_value_perception"
+      ]
+    },
+    {
       "review_id": "38b21424-9b67-474e-803b-39c8c5433e70",
       "source": "google_play",
       "rating": 2,
@@ -4873,18 +4889,6 @@
       "date": "2025-11-23T01:29:40",
       "text": "my Whoop 5 doesn't always read my vitals correctly. The Whoop 4 was better.",
       "subcategory_tags": [
-        "metric_accuracy",
-        "build_quality_perception"
-      ]
-    },
-    {
-      "review_id": "4e93c6e7-51b7-442f-b149-88d00fb2d121",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2025-10-26T20:07:53",
-      "text": "The new WHOOP 5 is terrible. The older version (which I've gifted to a family member) was much better and more accurate. Constantly getting half the sleep time recorded, a lot of abnormal and inaccurate recordings. Pretty disappointed",
-      "subcategory_tags": [
-        "sleep_accuracy",
         "metric_accuracy",
         "build_quality_perception"
       ]
@@ -8081,6 +8085,30 @@
   ],
   "ai_coach": [
     {
+      "review_id": "14887985922",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-08T09:07:29-07:00",
+      "text": "So far updates to the software and hardware are marginal.  On the hardware side, Whoop band is not better and not compatible with older Whoop.  Software took features, like strain outlook for the day, on the Home Screen.  Also Whoop AI has not been working.  I was going to give it one star but there are some value.  Also my experience has me rethinking about tracking fitness or switching to Hume.",
+      "subcategory_tags": [
+        "build_quality_perception",
+        "redesign_regression",
+        "ai_reliability_bugs",
+        "price_value_perception"
+      ]
+    },
+    {
+      "review_id": "14884982630",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-07T14:31:36-07:00",
+      "text": "The application is not at all optimized for Apple devices. There are a lot of bugs and the AI agent completely sucks for 2027. on iPhone duo, the experience is terrible. I really hope that the dev team at WHOOP\n is going to do something about it.",
+      "subcategory_tags": [
+        "ai_reliability_bugs",
+        "crashes_freezes"
+      ]
+    },
+    {
       "review_id": "14876658700",
       "source": "app_store",
       "rating": 5,
@@ -8392,32 +8420,33 @@
         "ai_reliability_bugs",
         "crashes_freezes"
       ]
-    },
-    {
-      "review_id": "6d6ba9d3-55c2-4888-8b07-c410b638fd6a",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2026-10-08T08:51:57+00:00",
-      "text": "تطبيق ممتاز لكن به الكثير من المشاكل في هواتف اندرويد...مشاكل لا تغتفر.. التطبيق يعلق باستمرار وبلا سبب وكثيرا ما أحتاج الى اعادة تشغيله.. التطبيق ينتقل من العرض الرأسي الى العرض الافقي من تلقاء نفسه ويمسح ما كان في المشاهدة... لا توجد طريقة تحكم لعملية الانتقال من رأسي الى أفقي خاصية التحليل بالذكاء الاصطناعي غير مستقرة وتفقد المحادثة ان حدث اي انتقال غير مقصود داخل التطبيق او خرجت من التطبيق..",
-      "subcategory_tags": [
-        "android_specific_bugs",
-        "crashes_freezes",
-        "ai_reliability_bugs"
-      ]
-    },
-    {
-      "review_id": "14610218540",
-      "source": "app_store",
-      "rating": 3,
-      "date": "2026-09-30T02:02:26-07:00",
-      "text": "The AI manager is incredibly inconsistent and comes from too many locations on the app some days. It tells me to do one thing on Tuesday. It tells me to do another sometimes they get mixed messages from all the sites. It’s as if there’s 15 brains and one doesn’t know what the other one saying also beats per minute can be very erratic while you’re exercising and I think sometimes it under plays how much zone work you’ve actually done. Certainly a lot of bugs need to be fixed before I could give this four or five stars.",
-      "subcategory_tags": [
-        "ai_reliability_bugs",
-        "metric_accuracy"
-      ]
     }
   ],
   "ai_reliability_bugs": [
+    {
+      "review_id": "14887985922",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-08T09:07:29-07:00",
+      "text": "So far updates to the software and hardware are marginal.  On the hardware side, Whoop band is not better and not compatible with older Whoop.  Software took features, like strain outlook for the day, on the Home Screen.  Also Whoop AI has not been working.  I was going to give it one star but there are some value.  Also my experience has me rethinking about tracking fitness or switching to Hume.",
+      "subcategory_tags": [
+        "build_quality_perception",
+        "redesign_regression",
+        "ai_reliability_bugs",
+        "price_value_perception"
+      ]
+    },
+    {
+      "review_id": "14884982630",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-07T14:31:36-07:00",
+      "text": "The application is not at all optimized for Apple devices. There are a lot of bugs and the AI agent completely sucks for 2027. on iPhone duo, the experience is terrible. I really hope that the dev team at WHOOP\n is going to do something about it.",
+      "subcategory_tags": [
+        "ai_reliability_bugs",
+        "crashes_freezes"
+      ]
+    },
     {
       "review_id": "14875342183",
       "source": "app_store",
@@ -8735,30 +8764,6 @@
       "text": "ai bug the ai window gets stuck on full screen and I can't exit it and rest of app becomes inaccessible...",
       "subcategory_tags": [
         "ai_reliability_bugs"
-      ]
-    },
-    {
-      "review_id": "c1784e8a-f45c-419d-b6f9-4374ae268aa5",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2026-08-23T12:18:55+00:00",
-      "text": "Unsure what's been going on with the AI coach for the past week, but my God it's become unreliable. If you want to upload your workout for it to map to an activity, good luck - constant hallucinations, misreading text in one version but then reading it correctly when uploading the second time, glitchy memory, inconsistent analysis of what you upload. Really not impressed considering how much I pay for a Whoop subscription",
-      "subcategory_tags": [
-        "ai_reliability_bugs",
-        "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "3b2df189-fe72-4d0c-bfd7-9e7dd77b91e7",
-      "source": "google_play",
-      "rating": 3,
-      "date": "2026-08-21T22:50:47+00:00",
-      "text": "I've used WHOOP for nearly 3 months and have been frustrated with it more than a few times. Like other users, I’ve had to manually add sleep records because WHOOP fails to auto detect it. The AI uses inconsistent and sometimes contradictory language and observations. I'm paying a subscription fee for this product and expect higher data accuracy and analysis than I'm getting. I'm undecided if I'll renew my subscription.",
-      "subcategory_tags": [
-        "sleep_accuracy",
-        "ai_reliability_bugs",
-        "metric_accuracy",
-        "price_value_perception"
       ]
     }
   ],
@@ -11223,6 +11228,17 @@
   ],
   "app_stability": [
     {
+      "review_id": "14884982630",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-07T14:31:36-07:00",
+      "text": "The application is not at all optimized for Apple devices. There are a lot of bugs and the AI agent completely sucks for 2027. on iPhone duo, the experience is terrible. I really hope that the dev team at WHOOP\n is going to do something about it.",
+      "subcategory_tags": [
+        "ai_reliability_bugs",
+        "crashes_freezes"
+      ]
+    },
+    {
       "review_id": "d6eda2c2-5144-4735-8b43-c5584fa5e007",
       "source": "google_play",
       "rating": 1,
@@ -11548,20 +11564,20 @@
         "crashes_freezes",
         "feature_ui_friction"
       ]
-    },
-    {
-      "review_id": "14421809447",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-08-13T01:16:38-07:00",
-      "text": "Health data still unavailable after iOS update",
-      "subcategory_tags": [
-        "data_sync_delays",
-        "update_failures"
-      ]
     }
   ],
   "crashes_freezes": [
+    {
+      "review_id": "14884982630",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-07T14:31:36-07:00",
+      "text": "The application is not at all optimized for Apple devices. There are a lot of bugs and the AI agent completely sucks for 2027. on iPhone duo, the experience is terrible. I really hope that the dev team at WHOOP\n is going to do something about it.",
+      "subcategory_tags": [
+        "ai_reliability_bugs",
+        "crashes_freezes"
+      ]
+    },
     {
       "review_id": "d6eda2c2-5144-4735-8b43-c5584fa5e007",
       "source": "google_play",
@@ -11886,17 +11902,6 @@
       "text": "could not get the app to work on several occasions very disappointing",
       "subcategory_tags": [
         "crashes_freezes"
-      ]
-    },
-    {
-      "review_id": "90501301-b637-463d-8418-61ad73541081",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2026-07-28T02:29:02",
-      "text": "Recently the app became buggy, freezing when I opened it. anointing a popup about how helpful the app has been pop up every time and even I rate it",
-      "subcategory_tags": [
-        "crashes_freezes",
-        "upsell_pressure"
       ]
     }
   ],
@@ -12248,6 +12253,39 @@
   ],
   "ui_ux": [
     {
+      "review_id": "14887985922",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-08T09:07:29-07:00",
+      "text": "So far updates to the software and hardware are marginal.  On the hardware side, Whoop band is not better and not compatible with older Whoop.  Software took features, like strain outlook for the day, on the Home Screen.  Also Whoop AI has not been working.  I was going to give it one star but there are some value.  Also my experience has me rethinking about tracking fitness or switching to Hume.",
+      "subcategory_tags": [
+        "build_quality_perception",
+        "redesign_regression",
+        "ai_reliability_bugs",
+        "price_value_perception"
+      ]
+    },
+    {
+      "review_id": "14887308530",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-08T05:52:18-07:00",
+      "text": "While the metrics and the actual data that’s collected is really good and has improved my fitness, I just can’t stand looking at the ugly app anymore. It looks like a college guy’s dorm. Colors are uninspiring, the dark grey is soul sucking, weird little graphics, just overall clunky. Switching to Oura just because I can’t stand looking at it. Maybe hire their designers instead.",
+      "subcategory_tags": [
+        "redesign_regression"
+      ]
+    },
+    {
+      "review_id": "14887299969",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-08T05:49:52-07:00",
+      "text": "For users using large text, the app overlaps words and images, and some text goes off screen. Needs adaptive views for large text.",
+      "subcategory_tags": [
+        "device_rendering_bugs"
+      ]
+    },
+    {
       "review_id": "14883414912",
       "source": "app_store",
       "rating": 2,
@@ -12547,43 +12585,32 @@
         "redesign_regression",
         "price_value_perception"
       ]
-    },
+    }
+  ],
+  "redesign_regression": [
     {
-      "review_id": "4a2cc4dc-ba82-4c1b-85d5-fe498c447b7f",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-09-25T15:20:47+00:00",
-      "text": "I'm glad my subscription ends next year. The quality of the app declined over time. The sliders in the journal are especially jumping all around, barely usable. At the price point of the subscription, this is just unacceptable.",
+      "review_id": "14887985922",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-08T09:07:29-07:00",
+      "text": "So far updates to the software and hardware are marginal.  On the hardware side, Whoop band is not better and not compatible with older Whoop.  Software took features, like strain outlook for the day, on the Home Screen.  Also Whoop AI has not been working.  I was going to give it one star but there are some value.  Also my experience has me rethinking about tracking fitness or switching to Hume.",
       "subcategory_tags": [
-        "feature_ui_friction",
+        "build_quality_perception",
+        "redesign_regression",
+        "ai_reliability_bugs",
         "price_value_perception"
       ]
     },
     {
-      "review_id": "ed88b181-e688-4a2b-a23c-e1f2868267f1",
-      "source": "google_play",
+      "review_id": "14887308530",
+      "source": "app_store",
       "rating": 2,
-      "date": "2026-09-22T21:34:25+00:00",
-      "text": "very cluttered app. I get multiple notifications that are difficult to find with so many different \"badges\" or cards. I just don't find the app very intuitive. still trying to make sense of how it's going to help me personally.",
+      "date": "2026-12-08T05:52:18-07:00",
+      "text": "While the metrics and the actual data that’s collected is really good and has improved my fitness, I just can’t stand looking at the ugly app anymore. It looks like a college guy’s dorm. Colors are uninspiring, the dark grey is soul sucking, weird little graphics, just overall clunky. Switching to Oura just because I can’t stand looking at it. Maybe hire their designers instead.",
       "subcategory_tags": [
-        "redesign_regression",
-        "notification_community_issues",
-        "personalization_use_case_fit"
+        "redesign_regression"
       ]
     },
-    {
-      "review_id": "a82f171e-f630-4ad2-a792-b3257b5ae797",
-      "source": "google_play",
-      "rating": 3,
-      "date": "2026-09-22T11:16:04+00:00",
-      "text": "started having issues with last update. As of 9/22/26, sliders for daily journal entries slides too slow to the right and jumps to the left when trying to set the time. time will also often move 30 minutes when you let go of the slider. makes it a pain to fill out the daily journal.",
-      "subcategory_tags": [
-        "update_failures",
-        "feature_ui_friction"
-      ]
-    }
-  ],
-  "redesign_regression": [
     {
       "review_id": "ef354246-3199-42d7-8cc3-f0530b2e5e47",
       "source": "google_play",
@@ -12901,32 +12928,19 @@
         "third_party_integration",
         "personalization_use_case_fit"
       ]
-    },
-    {
-      "review_id": "14217262337",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-06-23T09:13:15-07:00",
-      "text": "In addition to inaccurate measurements (eg steps), the ui is horrendous and the most important settings are not visible.  I am locked in for 2 years - otherwise I would have returned... If in doubt, get aura instead.",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "redesign_regression",
-        "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "14207745478",
-      "source": "app_store",
-      "rating": 2,
-      "date": "2026-06-20T21:29:52-07:00",
-      "text": "Five-year user. For improving sleep and performance.  \n\nGreat Data, but the recent UI upgrade forces a new “sleep app badge” that obstructs view of sleep data screens and delivers punishing “you’re failing” messages.\n\nThe recent upgrade disables more than once use of Copy function inside the WHOOP Coach performance insights chat. \nThe only workaround is to close the app and login again which obstructs use of the coach performance App",
-      "subcategory_tags": [
-        "redesign_regression",
-        "ai_reliability_bugs"
-      ]
     }
   ],
   "device_rendering_bugs": [
+    {
+      "review_id": "14887299969",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-08T05:49:52-07:00",
+      "text": "For users using large text, the app overlaps words and images, and some text goes off screen. Needs adaptive views for large text.",
+      "subcategory_tags": [
+        "device_rendering_bugs"
+      ]
+    },
     {
       "review_id": "14883414912",
       "source": "app_store",
@@ -13229,16 +13243,6 @@
       "text": "Recently the UI has changed and I can't edit certain fields like sleep or naps because the button is too close to the top of the screen",
       "subcategory_tags": [
         "sleep_alarm_ui",
-        "device_rendering_bugs"
-      ]
-    },
-    {
-      "review_id": "dc69388c-0426-4981-b981-feb4a7b6f709",
-      "source": "google_play",
-      "rating": 5,
-      "date": "2025-11-02T08:43:17",
-      "text": "Dear Developers of Whoop. Congratulations, you created a good application. I have to note the below The close window \"x\" button on the top left corner is covered by the status bar of the operating system and can't tap it. I have also the same problem when buttons are located in the bottom of the screen. operating system: android 16 device:Google pixel 10 Thanks",
-      "subcategory_tags": [
         "device_rendering_bugs"
       ]
     }

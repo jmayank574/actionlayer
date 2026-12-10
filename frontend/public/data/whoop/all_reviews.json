@@ -1,5 +1,78 @@
 [
   {
+    "review_id": "14887985922",
+    "source": "app_store",
+    "rating": 2,
+    "date": "2026-12-08T09:07:29-07:00",
+    "text": "So far updates to the software and hardware are marginal.  On the hardware side, Whoop band is not better and not compatible with older Whoop.  Software took features, like strain outlook for the day, on the Home Screen.  Also Whoop AI has not been working.  I was going to give it one star but there are some value.  Also my experience has me rethinking about tracking fitness or switching to Hume.",
+    "parent_category_tags": [
+      "hardware_wearability",
+      "ui_ux",
+      "ai_coach",
+      "pricing_billing"
+    ],
+    "subcategory_tags": [
+      "build_quality_perception",
+      "redesign_regression",
+      "ai_reliability_bugs",
+      "price_value_perception"
+    ]
+  },
+  {
+    "review_id": "14887308530",
+    "source": "app_store",
+    "rating": 2,
+    "date": "2026-12-08T05:52:18-07:00",
+    "text": "While the metrics and the actual data that’s collected is really good and has improved my fitness, I just can’t stand looking at the ugly app anymore. It looks like a college guy’s dorm. Colors are uninspiring, the dark grey is soul sucking, weird little graphics, just overall clunky. Switching to Oura just because I can’t stand looking at it. Maybe hire their designers instead.",
+    "parent_category_tags": [
+      "ui_ux"
+    ],
+    "subcategory_tags": [
+      "redesign_regression"
+    ]
+  },
+  {
+    "review_id": "14887299969",
+    "source": "app_store",
+    "rating": 3,
+    "date": "2026-12-08T05:49:52-07:00",
+    "text": "For users using large text, the app overlaps words and images, and some text goes off screen. Needs adaptive views for large text.",
+    "parent_category_tags": [
+      "ui_ux"
+    ],
+    "subcategory_tags": [
+      "device_rendering_bugs"
+    ]
+  },
+  {
+    "review_id": "14887236159",
+    "source": "app_store",
+    "rating": 5,
+    "date": "2026-12-08T05:31:27-07:00",
+    "text": "Whoop is providing great service and is easy to use.",
+    "parent_category_tags": [
+      "nan"
+    ],
+    "subcategory_tags": [
+      "nan"
+    ]
+  },
+  {
+    "review_id": "14884982630",
+    "source": "app_store",
+    "rating": 3,
+    "date": "2026-12-07T14:31:36-07:00",
+    "text": "The application is not at all optimized for Apple devices. There are a lot of bugs and the AI agent completely sucks for 2027. on iPhone duo, the experience is terrible. I really hope that the dev team at WHOOP\n is going to do something about it.",
+    "parent_category_tags": [
+      "ai_coach",
+      "app_stability"
+    ],
+    "subcategory_tags": [
+      "ai_reliability_bugs",
+      "crashes_freezes"
+    ]
+  },
+  {
     "review_id": "14883414912",
     "source": "app_store",
     "rating": 2,

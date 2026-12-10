@@ -1,21 +1,21 @@
 {
-  "total_reviews": 3903,
-  "newly_tagged_this_run": 2,
-  "carried_over_this_run": 3901,
-  "tagged_ok": 3903,
+  "total_reviews": 3908,
+  "newly_tagged_this_run": 5,
+  "carried_over_this_run": 3903,
+  "tagged_ok": 3908,
   "failed": 0,
   "coverage_pct_this_run": 100.0,
   "invalid_subcategory_ids_dropped": 0,
   "unexpected_review_ids_dropped": 0,
-  "other_ungrouped_count": 804,
+  "other_ungrouped_count": 805,
   "other_ungrouped_rate": 0.206,
   "other_ungrouped_reference_range": [
     0.1,
     0.15
   ],
   "other_ungrouped_out_of_reference_range": true,
-  "multi_label_count": 1871,
-  "multi_label_rate": 0.4794,
+  "multi_label_count": 1873,
+  "multi_label_rate": 0.4793,
   "multi_label_reference_range": [
     0.35,
     0.4
