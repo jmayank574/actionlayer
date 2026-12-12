@@ -1,5 +1,37 @@
 [
   {
+    "review_id": "beb35808-f86c-43ef-b334-a5c6606a485d",
+    "source": "google_play",
+    "rating": 3,
+    "date": "2026-12-10T11:41:27+00:00",
+    "text": "they make it very difficult to delete your profile, I stopped using it after 6 7 month",
+    "parent_category_tags": [
+      "pricing_billing"
+    ],
+    "subcategory_tags": [
+      "billing_disputes"
+    ]
+  },
+  {
+    "review_id": "c4464bbe-cb79-4525-9bc7-f64b06d2ba48",
+    "source": "google_play",
+    "rating": 1,
+    "date": "2026-12-10T07:29:30+00:00",
+    "text": "By far my worst purchase. The step count is inaccurate. It takes ages to load data. I have complained to their support team, but the problem remains. Just a waste of money and time.",
+    "parent_category_tags": [
+      "data_accuracy",
+      "sync_connectivity",
+      "customer_support",
+      "pricing_billing"
+    ],
+    "subcategory_tags": [
+      "metric_accuracy",
+      "data_sync_delays",
+      "support_resolution_quality",
+      "price_value_perception"
+    ]
+  },
+  {
     "review_id": "14890866144",
     "source": "app_store",
     "rating": 5,

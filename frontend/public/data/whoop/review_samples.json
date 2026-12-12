@@ -1,6 +1,29 @@
 {
   "pricing_billing": [
     {
+      "review_id": "beb35808-f86c-43ef-b334-a5c6606a485d",
+      "source": "google_play",
+      "rating": 3,
+      "date": "2026-12-10T11:41:27+00:00",
+      "text": "they make it very difficult to delete your profile, I stopped using it after 6 7 month",
+      "subcategory_tags": [
+        "billing_disputes"
+      ]
+    },
+    {
+      "review_id": "c4464bbe-cb79-4525-9bc7-f64b06d2ba48",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-10T07:29:30+00:00",
+      "text": "By far my worst purchase. The step count is inaccurate. It takes ages to load data. I have complained to their support team, but the problem remains. Just a waste of money and time.",
+      "subcategory_tags": [
+        "metric_accuracy",
+        "data_sync_delays",
+        "support_resolution_quality",
+        "price_value_perception"
+      ]
+    },
+    {
       "review_id": "14887985922",
       "source": "app_store",
       "rating": 2,
@@ -324,33 +347,22 @@
         "metric_accuracy",
         "price_value_perception"
       ]
-    },
-    {
-      "review_id": "14785561870",
-      "source": "app_store",
-      "rating": 2,
-      "date": "2026-11-13T06:24:47-07:00",
-      "text": "As a professional pianist, I spend hours seated playing music, yet WHOOP repeatedly counts thousands of steps from my hand movements.\n\nI reported this issue several times and warned that replacing the tracker wouldn’t fix an algorithm problem. WHOOP sent a replacement anyway, and the problem continues.\n\nIronically, WHOOP just awarded me a “Steady Stepper” achievement for supposedly exceeding 10,000 steps on 25 days!\n\nMy concern goes beyond steps. How can I trust personalized health recommendations based on questionable activity data?\n\nWHOOP offered two months of membership credit, but the underlying issue remains unresolved.\n\nUnlike my Apple Watch, WHOOP requires an expensive annual subscription. I expected better accuracy and technical support.\n\nPremium subscription prices should come with premium reliability—not misleading statistics and congratulatory badges.",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "support_resolution_quality",
-        "price_value_perception",
-        "personalization_use_case_fit"
-      ]
-    },
-    {
-      "review_id": "b56caffe-67a9-48af-a987-9e0d36e8750f",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-11-13T00:16:17+00:00",
-      "text": "So many fake reviews glorifying this terrible item... It isn't finished like fitbit. Expensive and the app is just terrible. You literally waste money on their advertising, not research and quality.",
-      "subcategory_tags": [
-        "price_value_perception",
-        "build_quality_perception"
-      ]
     }
   ],
   "price_value_perception": [
+    {
+      "review_id": "c4464bbe-cb79-4525-9bc7-f64b06d2ba48",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-10T07:29:30+00:00",
+      "text": "By far my worst purchase. The step count is inaccurate. It takes ages to load data. I have complained to their support team, but the problem remains. Just a waste of money and time.",
+      "subcategory_tags": [
+        "metric_accuracy",
+        "data_sync_delays",
+        "support_resolution_quality",
+        "price_value_perception"
+      ]
+    },
     {
       "review_id": "14887985922",
       "source": "app_store",
@@ -690,20 +702,19 @@
         "price_value_perception",
         "build_quality_perception"
       ]
-    },
-    {
-      "review_id": "14724090626",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-10-28T19:53:59-07:00",
-      "text": "Not worth $359, Apple Watch Ultra does better job, device whoop provided for $359 was horrible band keeps coming off often a little hard the band it will break it so be gentle. Over all not at all a good product. Oura Ring or Apple Watch does far better job then whoop",
-      "subcategory_tags": [
-        "price_value_perception",
-        "strap_clasp_durability"
-      ]
     }
   ],
   "billing_disputes": [
+    {
+      "review_id": "beb35808-f86c-43ef-b334-a5c6606a485d",
+      "source": "google_play",
+      "rating": 3,
+      "date": "2026-12-10T11:41:27+00:00",
+      "text": "they make it very difficult to delete your profile, I stopped using it after 6 7 month",
+      "subcategory_tags": [
+        "billing_disputes"
+      ]
+    },
     {
       "review_id": "d53fc9ac-330c-4066-84be-493367162253",
       "source": "google_play",
@@ -1038,18 +1049,6 @@
       "text": "Scam! Make it impossible to cancel.",
       "subcategory_tags": [
         "billing_disputes"
-      ]
-    },
-    {
-      "review_id": "14515137454",
-      "source": "app_store",
-      "rating": 2,
-      "date": "2026-09-05T14:31:43-07:00",
-      "text": "I rarely leave negative reviews, but this has been unacceptable.\n\nMy WHOOP failed about one week into the free trial in January. I emailed support immediately and repeatedly requested a replacement, but never received a proper resolution. Despite this, I was charged $239, even though I had not approved the payment and my issue had not been resolved.\n\nAfter months of emails, WHOOP finally confirmed in writing that they would send a complete WHOOP 5.0 replacement and provide the 12 months of Peak membership associated with that charge.\n\nIt is now September, more than six months later, and I am still being told they are “investigating.”\n\nI’m not even asking for a refund anymore. I just want WHOOP to honor what they already approved.",
-      "subcategory_tags": [
-        "billing_disputes",
-        "support_responsiveness",
-        "support_resolution_quality"
       ]
     }
   ],
@@ -4896,6 +4895,19 @@
   ],
   "sync_connectivity": [
     {
+      "review_id": "c4464bbe-cb79-4525-9bc7-f64b06d2ba48",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-10T07:29:30+00:00",
+      "text": "By far my worst purchase. The step count is inaccurate. It takes ages to load data. I have complained to their support team, but the problem remains. Just a waste of money and time.",
+      "subcategory_tags": [
+        "metric_accuracy",
+        "data_sync_delays",
+        "support_resolution_quality",
+        "price_value_perception"
+      ]
+    },
+    {
       "review_id": "14837468605",
       "source": "app_store",
       "rating": 1,
@@ -5227,18 +5239,6 @@
         "data_sync_delays",
         "support_resolution_quality",
         "personalization_use_case_fit"
-      ]
-    },
-    {
-      "review_id": "14426493523",
-      "source": "app_store",
-      "rating": 3,
-      "date": "2026-08-14T05:10:28-07:00",
-      "text": "Unsure why, but lost sleep tracking for 4 days..Took 45 minutes with helpful Customer Service rep to try to resolve…still trying to confirm I’m back connected",
-      "subcategory_tags": [
-        "sleep_accuracy",
-        "data_sync_delays",
-        "support_responsiveness"
       ]
     }
   ],
@@ -5915,6 +5915,19 @@
   ],
   "data_sync_delays": [
     {
+      "review_id": "c4464bbe-cb79-4525-9bc7-f64b06d2ba48",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-10T07:29:30+00:00",
+      "text": "By far my worst purchase. The step count is inaccurate. It takes ages to load data. I have complained to their support team, but the problem remains. Just a waste of money and time.",
+      "subcategory_tags": [
+        "metric_accuracy",
+        "data_sync_delays",
+        "support_resolution_quality",
+        "price_value_perception"
+      ]
+    },
+    {
       "review_id": "14810338404",
       "source": "app_store",
       "rating": 1,
@@ -6247,21 +6260,22 @@
         "data_sync_delays",
         "support_responsiveness"
       ]
-    },
-    {
-      "review_id": "14314490406",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-07-17T07:27:45-07:00",
-      "text": "I have been trying for almost 11 days to get my whoop to pair with IPhone 17 pro max and not one of the now 6 reps on email has helped a bit. I’ve lost all data and all training facts. This is unacceptable for the “leading” wearable fitness tracker. I’ve done everything they have instructed me to do almost 7x now. Any suggestions??",
-      "subcategory_tags": [
-        "onboarding_pairing",
-        "support_resolution_quality",
-        "data_sync_delays"
-      ]
     }
   ],
   "data_accuracy": [
+    {
+      "review_id": "c4464bbe-cb79-4525-9bc7-f64b06d2ba48",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-10T07:29:30+00:00",
+      "text": "By far my worst purchase. The step count is inaccurate. It takes ages to load data. I have complained to their support team, but the problem remains. Just a waste of money and time.",
+      "subcategory_tags": [
+        "metric_accuracy",
+        "data_sync_delays",
+        "support_resolution_quality",
+        "price_value_perception"
+      ]
+    },
     {
       "review_id": "14882679356",
       "source": "app_store",
@@ -6607,21 +6621,22 @@
         "sleep_accuracy",
         "activity_detection"
       ]
-    },
-    {
-      "review_id": "14732202299",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-10-30T21:01:52-07:00",
-      "text": "Just be aware that many Whoop’s don’t actually work. They give you wrong data or no data which calls in to question all their data. Then when you try to replace the faulty product you get a long list of ridiculous actions to perform.  Don’t waste your money. And there is no real guarantee.",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "support_resolution_quality",
-        "price_value_perception"
-      ]
     }
   ],
   "metric_accuracy": [
+    {
+      "review_id": "c4464bbe-cb79-4525-9bc7-f64b06d2ba48",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-10T07:29:30+00:00",
+      "text": "By far my worst purchase. The step count is inaccurate. It takes ages to load data. I have complained to their support team, but the problem remains. Just a waste of money and time.",
+      "subcategory_tags": [
+        "metric_accuracy",
+        "data_sync_delays",
+        "support_resolution_quality",
+        "price_value_perception"
+      ]
+    },
     {
       "review_id": "14882679356",
       "source": "app_store",
@@ -6962,17 +6977,6 @@
       "text": "Inaccurate changed my data without permission.",
       "subcategory_tags": [
         "metric_accuracy"
-      ]
-    },
-    {
-      "review_id": "77c135fb-29c7-487f-b235-bf0cb5b59ab9",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-10-22T03:17:34+00:00",
-      "text": "poor step count for such a premium product and app. I have tested manually and with other devices, mobile phone and smart watch and the difference at times reaches up to 50%. This is serious issue for Whoop which must be fixed soon.",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "price_value_perception"
       ]
     }
   ],
@@ -9440,6 +9444,19 @@
   ],
   "customer_support": [
     {
+      "review_id": "c4464bbe-cb79-4525-9bc7-f64b06d2ba48",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-10T07:29:30+00:00",
+      "text": "By far my worst purchase. The step count is inaccurate. It takes ages to load data. I have complained to their support team, but the problem remains. Just a waste of money and time.",
+      "subcategory_tags": [
+        "metric_accuracy",
+        "data_sync_delays",
+        "support_resolution_quality",
+        "price_value_perception"
+      ]
+    },
+    {
       "review_id": "14882679356",
       "source": "app_store",
       "rating": 4,
@@ -9786,18 +9803,6 @@
         "support_responsiveness",
         "support_resolution_quality",
         "billing_disputes"
-      ]
-    },
-    {
-      "review_id": "14596508840",
-      "source": "app_store",
-      "rating": 3,
-      "date": "2026-09-26T10:50:21-07:00",
-      "text": "Sleep is really what Whoop is mostly about in my opinion.  It’s very good at that. However, I’ve found a major bug in its use.  It doesn’t have a “select all” capability to capture whatever you’ve been chatting about with its AI.  It only has “save to clipboard” which only allows one paragraph at a time to be copied which is brutally tedious and slow.  Their work around is the go into “Coach” which has the history of previous chats and capture it that way except that has been removed from the app.  We’ll see how their Support fixes this issue or not.",
-      "subcategory_tags": [
-        "sleep_satisfaction",
-        "ai_reliability_bugs",
-        "support_responsiveness"
       ]
     }
   ],
@@ -10160,6 +10165,19 @@
   ],
   "support_resolution_quality": [
     {
+      "review_id": "c4464bbe-cb79-4525-9bc7-f64b06d2ba48",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-10T07:29:30+00:00",
+      "text": "By far my worst purchase. The step count is inaccurate. It takes ages to load data. I have complained to their support team, but the problem remains. Just a waste of money and time.",
+      "subcategory_tags": [
+        "metric_accuracy",
+        "data_sync_delays",
+        "support_resolution_quality",
+        "price_value_perception"
+      ]
+    },
+    {
       "review_id": "14848316362",
       "source": "app_store",
       "rating": 1,
@@ -10510,18 +10528,6 @@
       "subcategory_tags": [
         "crashes_freezes",
         "support_resolution_quality"
-      ]
-    },
-    {
-      "review_id": "14440002686",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-08-17T12:34:55-07:00",
-      "text": "Whoop support sucks. I keep experiencing the same issues over and over again. The app’s backend records everything correctly, but the data often doesn’t appear in the app until a day later.\n\nI’ve had Whoop for about seven months, and I’ve consistently experienced syncing issues. Unfortunately, the support experience has been just as frustrating. The support team often seems either unwilling to properly troubleshoot the issue or lacking sufficient product knowledge, and the same can be said about phone support.\n\nFor someone whose schedule frequently changes, Whoop also seems unable to adapt properly. In comparison, my Apple Watch paired with Bevel handles changing schedules and data much better and provides a far more reliable experience.",
-      "subcategory_tags": [
-        "data_sync_delays",
-        "support_resolution_quality",
-        "personalization_use_case_fit"
       ]
     }
   ],
