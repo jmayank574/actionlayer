@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-12T06:24:53.494034",
+  "generated_at": "2026-12-13T05:06:18.792779",
   "product": "WHOOP",
   "sources": {
     "google_play": {
-      "total": 3042,
+      "total": 3044,
       "date_range": [
         "2017-08-25T20:34:31",
-        "2026-12-10T11:41:27"
+        "2026-12-11T12:54:03"
       ],
       "rating_distribution": {
         "1": 1139,
-        "2": 378,
+        "2": 379,
         "3": 346,
         "4": 286,
-        "5": 893
+        "5": 894
       },
       "avg_length_words": 37.7
     },
@@ -34,17 +34,17 @@
     }
   },
   "combined": {
-    "total": 3911,
+    "total": 3913,
     "date_range": [
       "2017-08-25T20:34:31",
-      "2026-12-10T11:41:27"
+      "2026-12-11T12:54:03"
     ],
     "rating_distribution": {
       "1": 1392,
-      "2": 456,
+      "2": 457,
       "3": 430,
       "4": 369,
-      "5": 1264
+      "5": 1265
     },
     "avg_length_words": 41.0
   },
@@ -58,7 +58,7 @@
   "merge_counts": {
     "new": 2,
     "updated": 0,
-    "unchanged": 3029,
+    "unchanged": 3031,
     "carried_over": 880
   }
 }
