@@ -15673,6 +15673,16 @@
   ],
   "feature_requests": [
     {
+      "review_id": "5701c53d-90fd-43cb-a097-fa850d5bc61e",
+      "source": "google_play",
+      "rating": 2,
+      "date": "2026-12-11T11:43:42+00:00",
+      "text": "I think this should keep up with pacing points like visible does for those of us with chronic illnesses it's been semi ok for what I need it for but it's better than not having something at all",
+      "subcategory_tags": [
+        "personalization_use_case_fit"
+      ]
+    },
+    {
       "review_id": "14876658700",
       "source": "app_store",
       "rating": 5,
@@ -15985,18 +15995,6 @@
         "metric_accuracy",
         "personalization_use_case_fit",
         "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "14684980596",
-      "source": "app_store",
-      "rating": 4,
-      "date": "2026-10-19T03:44:25-07:00",
-      "text": "I love this app and I recommend to everyone all the time! The only downsides are the price, like send me some free stuff or something because your margins are probably huge considering what I pay. The strength training tracker is awkward so I don’t use it but would really love to. I’d also like to add my own habits to track even if it can’t give me biofeedback on it I just want the capabilities.",
-      "subcategory_tags": [
-        "price_value_perception",
-        "feature_ui_friction",
-        "missing_metrics"
       ]
     }
   ],
@@ -16671,6 +16669,16 @@
   ],
   "personalization_use_case_fit": [
     {
+      "review_id": "5701c53d-90fd-43cb-a097-fa850d5bc61e",
+      "source": "google_play",
+      "rating": 2,
+      "date": "2026-12-11T11:43:42+00:00",
+      "text": "I think this should keep up with pacing points like visible does for those of us with chronic illnesses it's been semi ok for what I need it for but it's better than not having something at all",
+      "subcategory_tags": [
+        "personalization_use_case_fit"
+      ]
+    },
+    {
       "review_id": "14876658700",
       "source": "app_store",
       "rating": 5,
@@ -16996,17 +17004,6 @@
         "crashes_freezes",
         "ai_reliability_bugs",
         "personalization_use_case_fit"
-      ]
-    },
-    {
-      "review_id": "97dd672a-ecc3-4f24-951f-9fbeb849a23b",
-      "source": "google_play",
-      "rating": 5,
-      "date": "2026-09-02T23:20:16+00:00",
-      "text": "Buggy-ness or not, I love this app. Unlike others, I've not used it for much fitness tracking but to manage my ADHD and normally crippling menstrual cycles. In less than 2 months, the coaching is more tailored to my executive dysfunction and has noticeably raised my focused work time. It advises me on handling distractions & to get to bed on time or what to do the next day if I haven't listened. A friend with chronic illness suggested it to me, so it has more to offer besides workout metrics!",
-      "subcategory_tags": [
-        "personalization_use_case_fit",
-        "ai_positive_reception"
       ]
     }
   ],

@@ -1,5 +1,31 @@
 [
   {
+    "review_id": "b28d2d04-96af-440a-8304-51412aee896c",
+    "source": "google_play",
+    "rating": 5,
+    "date": "2026-12-11T12:54:03+00:00",
+    "text": "Whoop has made me more aware of my health and the cause-effect of behaviors.",
+    "parent_category_tags": [
+      "nan"
+    ],
+    "subcategory_tags": [
+      "nan"
+    ]
+  },
+  {
+    "review_id": "5701c53d-90fd-43cb-a097-fa850d5bc61e",
+    "source": "google_play",
+    "rating": 2,
+    "date": "2026-12-11T11:43:42+00:00",
+    "text": "I think this should keep up with pacing points like visible does for those of us with chronic illnesses it's been semi ok for what I need it for but it's better than not having something at all",
+    "parent_category_tags": [
+      "feature_requests"
+    ],
+    "subcategory_tags": [
+      "personalization_use_case_fit"
+    ]
+  },
+  {
     "review_id": "beb35808-f86c-43ef-b334-a5c6606a485d",
     "source": "google_play",
     "rating": 3,
