@@ -1,64 +1,64 @@
 {
-  "generated_at": "2026-12-13T05:06:18.792779",
+  "generated_at": "2026-12-14T04:12:48.359265",
   "product": "WHOOP",
   "sources": {
     "google_play": {
-      "total": 3044,
+      "total": 3047,
       "date_range": [
         "2017-08-25T20:34:31",
-        "2026-12-11T12:54:03"
+        "2026-12-12T14:51:54"
       ],
       "rating_distribution": {
         "1": 1139,
-        "2": 379,
-        "3": 346,
-        "4": 286,
+        "2": 380,
+        "3": 347,
+        "4": 287,
         "5": 894
       },
-      "avg_length_words": 37.7
+      "avg_length_words": 37.6
     },
     "app_store": {
-      "total": 869,
+      "total": 875,
       "date_range": [
         "2025-11-17T19:06:49",
-        "2026-12-09T03:23:27"
+        "2026-12-12T08:08:23"
       ],
       "rating_distribution": {
-        "1": 253,
+        "1": 255,
         "2": 78,
-        "3": 84,
+        "3": 85,
         "4": 83,
-        "5": 371
+        "5": 374
       },
-      "avg_length_words": 52.5
+      "avg_length_words": 52.3
     }
   },
   "combined": {
-    "total": 3913,
+    "total": 3922,
     "date_range": [
       "2017-08-25T20:34:31",
-      "2026-12-11T12:54:03"
+      "2026-12-12T14:51:54"
     ],
     "rating_distribution": {
-      "1": 1392,
-      "2": 457,
-      "3": 430,
-      "4": 369,
-      "5": 1265
+      "1": 1394,
+      "2": 458,
+      "3": 432,
+      "4": 370,
+      "5": 1268
     },
-    "avg_length_words": 41.0
+    "avg_length_words": 40.9
   },
   "drop_counts": {
-    "dropped_empty_or_short": 460,
+    "dropped_empty_or_short": 518,
     "dropped_duplicate": 0
   },
   "issues": [
-    "App Store: page 1 returned 0 entries (HTTP 200) -- likely a transient per-storefront throttle from Apple, not a real empty feed. No reviews collected this pull; prior data was left untouched by the upsert."
+    "App Store: hit Apple's 10-page RSS cap (~500 reviews) \u2014 this is a limit of Apple's public feed, not a failure of the pull. Apple does not expose full review history through any public endpoint."
   ],
   "merge_counts": {
-    "new": 2,
+    "new": 9,
     "updated": 0,
-    "unchanged": 3031,
-    "carried_over": 880
+    "unchanged": 3469,
+    "carried_over": 444
   }
 }
