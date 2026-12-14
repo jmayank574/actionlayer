@@ -1,5 +1,70 @@
 [
   {
+    "review_id": "14904208480",
+    "source": "app_store",
+    "rating": 3,
+    "date": "2026-12-12T08:08:23-07:00",
+    "text": "one of the only apps i use on a regular basis that hasn’t improved in any meaningful way over the past 2 years. even with their top of the range device and subscription, the experience is 98% identical to that when i was paying half the annual price. \n\nwith all the data they have, you would think they could do so much more. i’m just disappointed they haven’t",
+    "parent_category_tags": [
+      "pricing_billing"
+    ],
+    "subcategory_tags": [
+      "price_value_perception"
+    ]
+  },
+  {
+    "review_id": "6a3628cc-5134-4885-b3fc-9933725a42ca",
+    "source": "google_play",
+    "rating": 3,
+    "date": "2026-12-12T14:51:54+00:00",
+    "text": "not catching naps, which is important to me as I nap almost daily... therefore, mediocre tool, I must say",
+    "parent_category_tags": [
+      "sleep_tracking"
+    ],
+    "subcategory_tags": [
+      "sleep_accuracy"
+    ]
+  },
+  {
+    "review_id": "14903973654",
+    "source": "app_store",
+    "rating": 5,
+    "date": "2026-12-12T07:05:04-07:00",
+    "text": "I always felt like I wanted to know what was going on with my body, how many days it took to recover from workouts. My sleep was always an issue that was not addressed, tracking it with Whoop allowed me to hone in on sleep and therefore expediting my recovery. Super happy with Whoop for the info!",
+    "parent_category_tags": [
+      "sleep_tracking"
+    ],
+    "subcategory_tags": [
+      "sleep_satisfaction"
+    ]
+  },
+  {
+    "review_id": "6dd50810-f9d8-43ac-8dba-e5ac581a68f3",
+    "source": "google_play",
+    "rating": 2,
+    "date": "2026-12-12T13:47:29+00:00",
+    "text": "when moving the time bar there is no + or - on each end to adjust the time in 30 minute increments",
+    "parent_category_tags": [
+      "ui_ux"
+    ],
+    "subcategory_tags": [
+      "feature_ui_friction"
+    ]
+  },
+  {
+    "review_id": "261696b1-97a2-4bd8-88ed-90330f3d2a0e",
+    "source": "google_play",
+    "rating": 4,
+    "date": "2026-12-12T08:39:25+00:00",
+    "text": "the whoop does not accurately estimate how many calories i burn , that's ir's the only downside",
+    "parent_category_tags": [
+      "data_accuracy"
+    ],
+    "subcategory_tags": [
+      "metric_accuracy"
+    ]
+  },
+  {
     "review_id": "b28d2d04-96af-440a-8304-51412aee896c",
     "source": "google_play",
     "rating": 5,
@@ -26,6 +91,34 @@
     ]
   },
   {
+    "review_id": "14896749547",
+    "source": "app_store",
+    "rating": 1,
+    "date": "2026-12-10T12:03:17-07:00",
+    "text": "Under counts steps even when connected to Strava",
+    "parent_category_tags": [
+      "data_accuracy",
+      "feature_requests"
+    ],
+    "subcategory_tags": [
+      "metric_accuracy",
+      "third_party_integration"
+    ]
+  },
+  {
+    "review_id": "14895954720",
+    "source": "app_store",
+    "rating": 5,
+    "date": "2026-12-10T07:56:35-07:00",
+    "text": "lo mejor que e tenido",
+    "parent_category_tags": [
+      "nan"
+    ],
+    "subcategory_tags": [
+      "nan"
+    ]
+  },
+  {
     "review_id": "beb35808-f86c-43ef-b334-a5c6606a485d",
     "source": "google_play",
     "rating": 3,
@@ -36,6 +129,19 @@
     ],
     "subcategory_tags": [
       "billing_disputes"
+    ]
+  },
+  {
+    "review_id": "14894768646",
+    "source": "app_store",
+    "rating": 1,
+    "date": "2026-12-10T01:49:24-07:00",
+    "text": "Really? I have to keep the app running for detections!\nI lost a whole night of sleep data because the app isn’t open??\nPATHETIC",
+    "parent_category_tags": [
+      "sync_connectivity"
+    ],
+    "subcategory_tags": [
+      "data_sync_delays"
     ]
   },
   {
@@ -55,6 +161,19 @@
       "data_sync_delays",
       "support_resolution_quality",
       "price_value_perception"
+    ]
+  },
+  {
+    "review_id": "14893174946",
+    "source": "app_store",
+    "rating": 5,
+    "date": "2026-12-09T15:05:49-07:00",
+    "text": "The interaction with this keeps me motivated and inspired to keep going!",
+    "parent_category_tags": [
+      "nan"
+    ],
+    "subcategory_tags": [
+      "nan"
     ]
   },
   {

@@ -1,6 +1,16 @@
 {
   "pricing_billing": [
     {
+      "review_id": "14904208480",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-12T08:08:23-07:00",
+      "text": "one of the only apps i use on a regular basis that hasn’t improved in any meaningful way over the past 2 years. even with their top of the range device and subscription, the experience is 98% identical to that when i was paying half the annual price. \n\nwith all the data they have, you would think they could do so much more. i’m just disappointed they haven’t",
+      "subcategory_tags": [
+        "price_value_perception"
+      ]
+    },
+    {
       "review_id": "beb35808-f86c-43ef-b334-a5c6606a485d",
       "source": "google_play",
       "rating": 3,
@@ -335,21 +345,19 @@
         "metric_accuracy",
         "price_value_perception"
       ]
-    },
-    {
-      "review_id": "14793653713",
-      "source": "app_store",
-      "rating": 3,
-      "date": "2026-11-15T05:38:34-07:00",
-      "text": "I’m really disappointed with this device. I have the Whoop with the MG sensor, and it consistently misses my in-bed and wake-up times. The app is also sluggish, and it takes far too long to read my on-demand heart rate. Overall, my Google Fitbit Air does a much better job",
-      "subcategory_tags": [
-        "sleep_accuracy",
-        "metric_accuracy",
-        "price_value_perception"
-      ]
     }
   ],
   "price_value_perception": [
+    {
+      "review_id": "14904208480",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-12T08:08:23-07:00",
+      "text": "one of the only apps i use on a regular basis that hasn’t improved in any meaningful way over the past 2 years. even with their top of the range device and subscription, the experience is 98% identical to that when i was paying half the annual price. \n\nwith all the data they have, you would think they could do so much more. i’m just disappointed they haven’t",
+      "subcategory_tags": [
+        "price_value_perception"
+      ]
+    },
     {
       "review_id": "c4464bbe-cb79-4525-9bc7-f64b06d2ba48",
       "source": "google_play",
@@ -690,17 +698,6 @@
         "metric_accuracy",
         "support_resolution_quality",
         "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "14725534590",
-      "source": "app_store",
-      "rating": 2,
-      "date": "2026-10-29T05:48:19-07:00",
-      "text": "I love whoop and have used it for years. I will continue to use it, however, very disappointed in the company for going the money grabbing route and distributing a wired charger with the new generation devices and asking users to pay an extra $50 for the wireless charger which was their standard with previous generations. Part of the appeal of the product was that you never have to take it off and have truly continuous data for years on end. Intentional charger regression in order to make a quick buck selling extra chargers seems to go against the whole ethos of the original company and product.",
-      "subcategory_tags": [
-        "price_value_perception",
-        "build_quality_perception"
       ]
     }
   ],
@@ -1749,6 +1746,26 @@
   ],
   "sleep_tracking": [
     {
+      "review_id": "6a3628cc-5134-4885-b3fc-9933725a42ca",
+      "source": "google_play",
+      "rating": 3,
+      "date": "2026-12-12T14:51:54+00:00",
+      "text": "not catching naps, which is important to me as I nap almost daily... therefore, mediocre tool, I must say",
+      "subcategory_tags": [
+        "sleep_accuracy"
+      ]
+    },
+    {
+      "review_id": "14903973654",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-12-12T07:05:04-07:00",
+      "text": "I always felt like I wanted to know what was going on with my body, how many days it took to recover from workouts. My sleep was always an issue that was not addressed, tracking it with Whoop allowed me to hone in on sleep and therefore expediting my recovery. Super happy with Whoop for the info!",
+      "subcategory_tags": [
+        "sleep_satisfaction"
+      ]
+    },
+    {
       "review_id": "14879345809",
       "source": "app_store",
       "rating": 5,
@@ -2067,30 +2084,19 @@
         "personalization_use_case_fit",
         "price_value_perception"
       ]
-    },
-    {
-      "review_id": "14689591077",
-      "source": "app_store",
-      "rating": 5,
-      "date": "2026-10-20T07:39:32-07:00",
-      "text": "Thanks to whoop I know the habits that can help me with my sleep and recovery! Now I am feeling great",
-      "subcategory_tags": [
-        "sleep_satisfaction"
-      ]
-    },
-    {
-      "review_id": "14688188456",
-      "source": "app_store",
-      "rating": 4,
-      "date": "2026-10-19T23:01:03-07:00",
-      "text": "Creating too much while not needed, understand they want to build loyalty but focus just on sleep and recovery for me it’s what’s matter the most.",
-      "subcategory_tags": [
-        "sleep_satisfaction",
-        "upsell_pressure"
-      ]
     }
   ],
   "sleep_accuracy": [
+    {
+      "review_id": "6a3628cc-5134-4885-b3fc-9933725a42ca",
+      "source": "google_play",
+      "rating": 3,
+      "date": "2026-12-12T14:51:54+00:00",
+      "text": "not catching naps, which is important to me as I nap almost daily... therefore, mediocre tool, I must say",
+      "subcategory_tags": [
+        "sleep_accuracy"
+      ]
+    },
     {
       "review_id": "9a455772-3cc3-4ba7-b552-7ef5c17460e3",
       "source": "google_play",
@@ -2433,20 +2439,19 @@
         "activity_detection",
         "sleep_accuracy"
       ]
-    },
-    {
-      "review_id": "14515985475",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-09-05T20:08:06-07:00",
-      "text": "The AI in whoop absolutely sucks. It will repeatedly ask questions for which you already provided detailed answers. It’s sleep tracker will miss large blocks of sleep time which throws of all recovery stats and which the app/AI use for guidance/coaching. It’s to the point where if I have a basic question google can answer it way better than the whoop AI can. Useless product. Going in the trash.",
-      "subcategory_tags": [
-        "ai_reliability_bugs",
-        "sleep_accuracy"
-      ]
     }
   ],
   "sleep_satisfaction": [
+    {
+      "review_id": "14903973654",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-12-12T07:05:04-07:00",
+      "text": "I always felt like I wanted to know what was going on with my body, how many days it took to recover from workouts. My sleep was always an issue that was not addressed, tracking it with Whoop allowed me to hone in on sleep and therefore expediting my recovery. Super happy with Whoop for the info!",
+      "subcategory_tags": [
+        "sleep_satisfaction"
+      ]
+    },
     {
       "review_id": "14879345809",
       "source": "app_store",
@@ -2749,16 +2754,6 @@
       "rating": 5,
       "date": "2026-09-09T03:39:02-07:00",
       "text": "The whoop is just a great tool to have if your an athlete but even if you just use it to track your sleep! I’d recommend it to anyone!",
-      "subcategory_tags": [
-        "sleep_satisfaction"
-      ]
-    },
-    {
-      "review_id": "14514166550",
-      "source": "app_store",
-      "rating": 5,
-      "date": "2026-09-05T09:11:03-07:00",
-      "text": "WHOOP has completely changed how I approach fitness and recovery. The sleep tracking, recovery scores, and strain recommendations give me actionable insights every day. It’s easy to wear, the data is detailed, and it’s helped me improve both performance and consistency.",
       "subcategory_tags": [
         "sleep_satisfaction"
       ]
@@ -4895,6 +4890,16 @@
   ],
   "sync_connectivity": [
     {
+      "review_id": "14894768646",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-10T01:49:24-07:00",
+      "text": "Really? I have to keep the app running for detections!\nI lost a whole night of sleep data because the app isn’t open??\nPATHETIC",
+      "subcategory_tags": [
+        "data_sync_delays"
+      ]
+    },
+    {
       "review_id": "c4464bbe-cb79-4525-9bc7-f64b06d2ba48",
       "source": "google_play",
       "rating": 1,
@@ -5227,18 +5232,6 @@
         "comfort_fit",
         "activity_detection",
         "data_sync_delays"
-      ]
-    },
-    {
-      "review_id": "14440002686",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-08-17T12:34:55-07:00",
-      "text": "Whoop support sucks. I keep experiencing the same issues over and over again. The app’s backend records everything correctly, but the data often doesn’t appear in the app until a day later.\n\nI’ve had Whoop for about seven months, and I’ve consistently experienced syncing issues. Unfortunately, the support experience has been just as frustrating. The support team often seems either unwilling to properly troubleshoot the issue or lacking sufficient product knowledge, and the same can be said about phone support.\n\nFor someone whose schedule frequently changes, Whoop also seems unable to adapt properly. In comparison, my Apple Watch paired with Bevel handles changing schedules and data much better and provides a far more reliable experience.",
-      "subcategory_tags": [
-        "data_sync_delays",
-        "support_resolution_quality",
-        "personalization_use_case_fit"
       ]
     }
   ],
@@ -5915,6 +5908,16 @@
   ],
   "data_sync_delays": [
     {
+      "review_id": "14894768646",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-10T01:49:24-07:00",
+      "text": "Really? I have to keep the app running for detections!\nI lost a whole night of sleep data because the app isn’t open??\nPATHETIC",
+      "subcategory_tags": [
+        "data_sync_delays"
+      ]
+    },
+    {
       "review_id": "c4464bbe-cb79-4525-9bc7-f64b06d2ba48",
       "source": "google_play",
       "rating": 1,
@@ -6249,20 +6252,30 @@
       "subcategory_tags": [
         "data_sync_delays"
       ]
-    },
-    {
-      "review_id": "14315473549",
-      "source": "app_store",
-      "rating": 3,
-      "date": "2026-07-17T12:23:13-07:00",
-      "text": "I really want to like this, it looks like it checks my wish list of not needing to take off to charge. But during my membership for the last three months it failed to sync twice and it’s hard to resynce myself, also not straightforward on how to reach support easily.",
-      "subcategory_tags": [
-        "data_sync_delays",
-        "support_responsiveness"
-      ]
     }
   ],
   "data_accuracy": [
+    {
+      "review_id": "261696b1-97a2-4bd8-88ed-90330f3d2a0e",
+      "source": "google_play",
+      "rating": 4,
+      "date": "2026-12-12T08:39:25+00:00",
+      "text": "the whoop does not accurately estimate how many calories i burn , that's ir's the only downside",
+      "subcategory_tags": [
+        "metric_accuracy"
+      ]
+    },
+    {
+      "review_id": "14896749547",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-10T12:03:17-07:00",
+      "text": "Under counts steps even when connected to Strava",
+      "subcategory_tags": [
+        "metric_accuracy",
+        "third_party_integration"
+      ]
+    },
     {
       "review_id": "c4464bbe-cb79-4525-9bc7-f64b06d2ba48",
       "source": "google_play",
@@ -6598,32 +6611,30 @@
         "sleep_satisfaction",
         "price_value_perception"
       ]
-    },
-    {
-      "review_id": "14733473666",
-      "source": "app_store",
-      "rating": 4,
-      "date": "2026-10-31T05:27:33-07:00",
-      "text": "Whoop provides meaningful and actionable insights. Nonetheless also suggests very well structured plans in how to improve your heath metrics. The hardware still is not at its best. Not so comfortable and during runs it dislocate and provide wrong information.",
-      "subcategory_tags": [
-        "comfort_fit",
-        "metric_accuracy",
-        "build_quality_perception"
-      ]
-    },
-    {
-      "review_id": "14732390346",
-      "source": "app_store",
-      "rating": 4,
-      "date": "2026-10-30T22:26:30-07:00",
-      "text": "I noticed whoop is very generous with sleep evaluations.. I get up 2-3 times and I feel bad in the morning and still I get fabulous report about recovery and catching up on my sleep. Many times I noticed whoop concluding my yoga and walking sessions  falsely while I am sitting on the couch",
-      "subcategory_tags": [
-        "sleep_accuracy",
-        "activity_detection"
-      ]
     }
   ],
   "metric_accuracy": [
+    {
+      "review_id": "261696b1-97a2-4bd8-88ed-90330f3d2a0e",
+      "source": "google_play",
+      "rating": 4,
+      "date": "2026-12-12T08:39:25+00:00",
+      "text": "the whoop does not accurately estimate how many calories i burn , that's ir's the only downside",
+      "subcategory_tags": [
+        "metric_accuracy"
+      ]
+    },
+    {
+      "review_id": "14896749547",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-10T12:03:17-07:00",
+      "text": "Under counts steps even when connected to Strava",
+      "subcategory_tags": [
+        "metric_accuracy",
+        "third_party_integration"
+      ]
+    },
     {
       "review_id": "c4464bbe-cb79-4525-9bc7-f64b06d2ba48",
       "source": "google_play",
@@ -6954,29 +6965,6 @@
         "metric_accuracy",
         "personalization_use_case_fit",
         "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "14702630668",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-10-23T13:28:11-07:00",
-      "text": "Great product, worked well for 6 months and then started missing events, mis reporting and then changes to the interface.  6 emails to support, received AI patronizing emails, each response was over 24 hours and restated the same solution, which was I must be wearing it incorrectly.  6 months no issues then complete breakdown.  6 emails and no resolution.  Worst customer service ever - they had a great product but after you hook your customers and integrating into their daily life’s you end losing them for life as opposed to having happy customers for life. Don’t blame the AI for poor leadership.",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "ai_only_support_channel",
-        "support_responsiveness",
-        "support_resolution_quality"
-      ]
-    },
-    {
-      "review_id": "3ec551ea-324d-4041-91a8-67f98c6b7bc1",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-10-22T05:47:59+00:00",
-      "text": "Inaccurate changed my data without permission.",
-      "subcategory_tags": [
-        "metric_accuracy"
       ]
     }
   ],
@@ -12259,6 +12247,16 @@
   ],
   "ui_ux": [
     {
+      "review_id": "6dd50810-f9d8-43ac-8dba-e5ac581a68f3",
+      "source": "google_play",
+      "rating": 2,
+      "date": "2026-12-12T13:47:29+00:00",
+      "text": "when moving the time bar there is no + or - on each end to adjust the time in 30 minute increments",
+      "subcategory_tags": [
+        "feature_ui_friction"
+      ]
+    },
+    {
       "review_id": "14887985922",
       "source": "app_store",
       "rating": 2,
@@ -12577,19 +12575,6 @@
       "text": "I don't need to see my streak every time I open the app. the device is supposed to be always on, showing me the streak is meaningless and just add load time and extra clicks every time I open the app",
       "subcategory_tags": [
         "redesign_regression"
-      ]
-    },
-    {
-      "review_id": "14632497555",
-      "source": "app_store",
-      "rating": 2,
-      "date": "2026-10-05T17:25:14-07:00",
-      "text": "Doesn’t capture naps reliably and when it does, doesn’t subtract from sleep debt which is illogical.\nShows often low oxygen 88%. Dedicated oximeter shows 98-99%.\nOverly complicated menu.\nI would’ve given it 3 stars for accuracy but comparing “medical grade” subscription cost to basic Fitbit Charge 3 which is more accurate in heart rate, steps and detecting sleep, I give it 2.",
-      "subcategory_tags": [
-        "sleep_accuracy",
-        "metric_accuracy",
-        "redesign_regression",
-        "price_value_perception"
       ]
     }
   ],
@@ -13255,6 +13240,16 @@
   ],
   "feature_ui_friction": [
     {
+      "review_id": "6dd50810-f9d8-43ac-8dba-e5ac581a68f3",
+      "source": "google_play",
+      "rating": 2,
+      "date": "2026-12-12T13:47:29+00:00",
+      "text": "when moving the time bar there is no + or - on each end to adjust the time in 30 minute increments",
+      "subcategory_tags": [
+        "feature_ui_friction"
+      ]
+    },
+    {
       "review_id": "2e451ba8-efaa-452a-8f42-14c39f46f0ab",
       "source": "google_play",
       "rating": 4,
@@ -13584,19 +13579,6 @@
       "subcategory_tags": [
         "feature_ui_friction",
         "missing_activity_types"
-      ]
-    },
-    {
-      "review_id": "14285494669",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-07-10T03:06:20-07:00",
-      "text": "Been using Whoop for 4 months religiously and have had nothing but frustration with the faulty data and bad AI coaching.  Zero improvement in sleep and horrible workout plans with the strength trainer.  You’ll go for a run and 10 minutes later get a notification asking if you’re going to go for a run…it’s so frustrating.  I want my money back but I’m stuck with it.",
-      "subcategory_tags": [
-        "ai_reliability_bugs",
-        "activity_detection",
-        "billing_disputes",
-        "feature_ui_friction"
       ]
     }
   ],
@@ -15683,6 +15665,17 @@
       ]
     },
     {
+      "review_id": "14896749547",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-10T12:03:17-07:00",
+      "text": "Under counts steps even when connected to Strava",
+      "subcategory_tags": [
+        "metric_accuracy",
+        "third_party_integration"
+      ]
+    },
+    {
       "review_id": "14876658700",
       "source": "app_store",
       "rating": 5,
@@ -15982,19 +15975,6 @@
       "subcategory_tags": [
         "metric_accuracy",
         "personalization_use_case_fit"
-      ]
-    },
-    {
-      "review_id": "b977b702-19c0-4648-ac69-9800c548d47c",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2026-10-24T19:11:44+00:00",
-      "text": "★★☆☆☆ After nearly a year with WHOOP, I'm disappointed. Before CPAP, it frequently recorded only 1–2 hours of sleep or missed entire nights. Step counts were inaccurate compared with a pedometer and treadmill. Heart rate was 12 bpm above manual checks, and resting HR was often 10–15 bpm above my Sleep Number bed. Its recovery algorithm doesn't adequately account for sleep disorders or individual circumstances. For the subscription price, I expect more reliable measurements.",
-      "subcategory_tags": [
-        "sleep_accuracy",
-        "metric_accuracy",
-        "personalization_use_case_fit",
-        "price_value_perception"
       ]
     }
   ],
@@ -17009,6 +16989,17 @@
   ],
   "third_party_integration": [
     {
+      "review_id": "14896749547",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-10T12:03:17-07:00",
+      "text": "Under counts steps even when connected to Strava",
+      "subcategory_tags": [
+        "metric_accuracy",
+        "third_party_integration"
+      ]
+    },
+    {
       "review_id": "14872733075",
       "source": "app_store",
       "rating": 5,
@@ -17327,21 +17318,6 @@
       "text": "Annoying that it doesn’t properly connect to Apple health",
       "subcategory_tags": [
         "third_party_integration"
-      ]
-    },
-    {
-      "review_id": "ef4d7c4f-5238-4031-b319-7af06afd07a9",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-04-04T06:43:08",
-      "text": "Not being able to use the app without an Internet connection is simply bad. Doesn't import nutrition data from Android Health nor activities from Strava. Having to enter data manually and answer daily questions that can be automatically filled from its own workout data makes it a grind. Graphs look good but you can't use them to edit mistakes the device often makes for sleep time. Already cancelled my subscription just two months into the annual plan. What a waste of money.",
-      "subcategory_tags": [
-        "data_sync_delays",
-        "third_party_integration",
-        "missing_metrics",
-        "sleep_accuracy",
-        "billing_disputes",
-        "price_value_perception"
       ]
     }
   ]

@@ -4581,3 +4581,16 @@ beb35808-f86c-43ef-b334-a5c6606a485d,google_play,3,2026-12-10T11:41:27+00:00,"th
 c4464bbe-cb79-4525-9bc7-f64b06d2ba48,google_play,1,2026-12-10T07:29:30+00:00,"By far my worst purchase. The step count is inaccurate. It takes ages to load data. I have complained to their support team, but the problem remains. Just a waste of money and time.",data_accuracy;sync_connectivity;customer_support;pricing_billing,metric_accuracy;data_sync_delays;support_resolution_quality;price_value_perception,high;medium;medium;high,4,OK
 b28d2d04-96af-440a-8304-51412aee896c,google_play,5,2026-12-11T12:54:03+00:00,Whoop has made me more aware of my health and the cause-effect of behaviors.,,,,0,OK
 5701c53d-90fd-43cb-a097-fa850d5bc61e,google_play,2,2026-12-11T11:43:42+00:00,I think this should keep up with pacing points like visible does for those of us with chronic illnesses it's been semi ok for what I need it for but it's better than not having something at all,feature_requests,personalization_use_case_fit,medium,1,OK
+6a3628cc-5134-4885-b3fc-9933725a42ca,google_play,3,2026-12-12T14:51:54+00:00,"not catching naps, which is important to me as I nap almost daily... therefore, mediocre tool, I must say",sleep_tracking,sleep_accuracy,high,1,OK
+6dd50810-f9d8-43ac-8dba-e5ac581a68f3,google_play,2,2026-12-12T13:47:29+00:00,when moving the time bar there is no + or - on each end to adjust the time in 30 minute increments,ui_ux,feature_ui_friction,medium,1,OK
+261696b1-97a2-4bd8-88ed-90330f3d2a0e,google_play,4,2026-12-12T08:39:25+00:00,"the whoop does not accurately estimate how many calories i burn , that's ir's the only downside",data_accuracy,metric_accuracy,high,1,OK
+14904208480,app_store,3,2026-12-12T08:08:23-07:00,"one of the only apps i use on a regular basis that hasn’t improved in any meaningful way over the past 2 years. even with their top of the range device and subscription, the experience is 98% identical to that when i was paying half the annual price. 
+
+with all the data they have, you would think they could do so much more. i’m just disappointed they haven’t",pricing_billing,price_value_perception,high,1,OK
+14903973654,app_store,5,2026-12-12T07:05:04-07:00,"I always felt like I wanted to know what was going on with my body, how many days it took to recover from workouts. My sleep was always an issue that was not addressed, tracking it with Whoop allowed me to hone in on sleep and therefore expediting my recovery. Super happy with Whoop for the info!",sleep_tracking,sleep_satisfaction,high,1,OK
+14896749547,app_store,1,2026-12-10T12:03:17-07:00,Under counts steps even when connected to Strava,data_accuracy;feature_requests,metric_accuracy;third_party_integration,high;medium,2,OK
+14895954720,app_store,5,2026-12-10T07:56:35-07:00,lo mejor que e tenido,,,,0,OK
+14894768646,app_store,1,2026-12-10T01:49:24-07:00,"Really? I have to keep the app running for detections!
+I lost a whole night of sleep data because the app isn’t open??
+PATHETIC",sync_connectivity,data_sync_delays,high,1,OK
+14893174946,app_store,5,2026-12-09T15:05:49-07:00,The interaction with this keeps me motivated and inspired to keep going!,,,,0,OK
