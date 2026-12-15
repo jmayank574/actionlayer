@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-14T04:12:48.359265",
+  "generated_at": "2026-12-15T10:38:50.493993",
   "product": "WHOOP",
   "sources": {
     "google_play": {
-      "total": 3047,
+      "total": 3051,
       "date_range": [
         "2017-08-25T20:34:31",
-        "2026-12-12T14:51:54"
+        "2026-12-14T06:22:09"
       ],
       "rating_distribution": {
-        "1": 1139,
-        "2": 380,
+        "1": 1140,
+        "2": 381,
         "3": 347,
         "4": 287,
-        "5": 894
+        "5": 896
       },
-      "avg_length_words": 37.6
+      "avg_length_words": 37.7
     },
     "app_store": {
       "total": 875,
@@ -34,31 +34,31 @@
     }
   },
   "combined": {
-    "total": 3922,
+    "total": 3926,
     "date_range": [
       "2017-08-25T20:34:31",
-      "2026-12-12T14:51:54"
+      "2026-12-14T06:22:09"
     ],
     "rating_distribution": {
-      "1": 1394,
-      "2": 458,
+      "1": 1395,
+      "2": 459,
       "3": 432,
       "4": 370,
-      "5": 1268
+      "5": 1270
     },
     "avg_length_words": 40.9
   },
   "drop_counts": {
-    "dropped_empty_or_short": 518,
+    "dropped_empty_or_short": 460,
     "dropped_duplicate": 0
   },
   "issues": [
-    "App Store: hit Apple's 10-page RSS cap (~500 reviews) \u2014 this is a limit of Apple's public feed, not a failure of the pull. Apple does not expose full review history through any public endpoint."
+    "App Store: page 1 returned 0 entries (HTTP 200) -- likely a transient per-storefront throttle from Apple, not a real empty feed. No reviews collected this pull; prior data was left untouched by the upsert."
   ],
   "merge_counts": {
-    "new": 9,
+    "new": 4,
     "updated": 0,
-    "unchanged": 3469,
-    "carried_over": 444
+    "unchanged": 3036,
+    "carried_over": 886
   }
 }
