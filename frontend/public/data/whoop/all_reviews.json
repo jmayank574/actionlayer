@@ -1,5 +1,65 @@
 [
   {
+    "review_id": "7f3331e7-2183-491f-abc7-e720c92f7931",
+    "source": "google_play",
+    "rating": 1,
+    "date": "2026-12-14T06:22:09+00:00",
+    "text": "gimmicky overpriced garbage, I'll stick to garmin. subscription model is a total ripoff, don't be so greedy",
+    "parent_category_tags": [
+      "pricing_billing"
+    ],
+    "subcategory_tags": [
+      "price_value_perception"
+    ]
+  },
+  {
+    "review_id": "9b135a7e-d2e5-4313-b5b9-acc729ca3d7b",
+    "source": "google_play",
+    "rating": 5,
+    "date": "2026-12-13T17:54:10+00:00",
+    "text": "The Whoop app has changed my life! It makes it so much easier to plan and accomplish doing more workouts, eating better, and drinking less. I am much more knowledgeable on my own health and body data, and what works best. It's like my own personal trainer!",
+    "parent_category_tags": [
+      "nan"
+    ],
+    "subcategory_tags": [
+      "nan"
+    ]
+  },
+  {
+    "review_id": "734f9310-c909-4f52-a754-3b641af8fc9b",
+    "source": "google_play",
+    "rating": 5,
+    "date": "2026-12-13T14:10:58+00:00",
+    "text": "Best wearable tracker I've used by far, a bit pricey but worth it for enthusiast or professional athletes?.",
+    "parent_category_tags": [
+      "pricing_billing"
+    ],
+    "subcategory_tags": [
+      "price_value_perception"
+    ]
+  },
+  {
+    "review_id": "d0cce53e-831d-4471-94e3-b0713ff20fc4",
+    "source": "google_play",
+    "rating": 2,
+    "date": "2026-12-13T09:46:42+00:00",
+    "text": "This app uses AI for working and these guys are saving to much on you regardless, that subscription costs over $300... After workout or sleep u usually wait 10+ minutes after report is ready. Moreover in most cases report just starts to generate only when you open the app. It makes it unusable. Chats in the app are unusable, only 1 lelel of zoom is available. Retrospective charts are also hardly reachable and not really informative. AI recommendations are trivial and absolutely not useful.",
+    "parent_category_tags": [
+      "pricing_billing",
+      "sync_connectivity",
+      "ai_coach",
+      "ui_ux",
+      "feature_requests"
+    ],
+    "subcategory_tags": [
+      "price_value_perception",
+      "data_sync_delays",
+      "ai_reliability_bugs",
+      "redesign_regression",
+      "personalization_use_case_fit"
+    ]
+  },
+  {
     "review_id": "14904208480",
     "source": "app_store",
     "rating": 3,

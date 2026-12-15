@@ -1,6 +1,40 @@
 {
   "pricing_billing": [
     {
+      "review_id": "7f3331e7-2183-491f-abc7-e720c92f7931",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-14T06:22:09+00:00",
+      "text": "gimmicky overpriced garbage, I'll stick to garmin. subscription model is a total ripoff, don't be so greedy",
+      "subcategory_tags": [
+        "price_value_perception"
+      ]
+    },
+    {
+      "review_id": "734f9310-c909-4f52-a754-3b641af8fc9b",
+      "source": "google_play",
+      "rating": 5,
+      "date": "2026-12-13T14:10:58+00:00",
+      "text": "Best wearable tracker I've used by far, a bit pricey but worth it for enthusiast or professional athletes?.",
+      "subcategory_tags": [
+        "price_value_perception"
+      ]
+    },
+    {
+      "review_id": "d0cce53e-831d-4471-94e3-b0713ff20fc4",
+      "source": "google_play",
+      "rating": 2,
+      "date": "2026-12-13T09:46:42+00:00",
+      "text": "This app uses AI for working and these guys are saving to much on you regardless, that subscription costs over $300... After workout or sleep u usually wait 10+ minutes after report is ready. Moreover in most cases report just starts to generate only when you open the app. It makes it unusable. Chats in the app are unusable, only 1 lelel of zoom is available. Retrospective charts are also hardly reachable and not really informative. AI recommendations are trivial and absolutely not useful.",
+      "subcategory_tags": [
+        "price_value_perception",
+        "data_sync_delays",
+        "ai_reliability_bugs",
+        "redesign_regression",
+        "personalization_use_case_fit"
+      ]
+    },
+    {
       "review_id": "14904208480",
       "source": "app_store",
       "rating": 3,
@@ -309,45 +343,43 @@
         "plan_trial_structure",
         "billing_disputes"
       ]
-    },
-    {
-      "review_id": "e5b7783b-4b0e-482c-93ea-85ade5640497",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-11-17T05:54:18+00:00",
-      "text": "god forbid you pay for this forsaken piece of garbage. 400 dollars and it counts my metro and car trips like walking high intensity. yes whoop, i walked 'briskly' for 45 minutes at a speed of 60 miles per hour. true true.",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "activity_detection",
-        "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "14799379615",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-11-16T15:07:27-07:00",
-      "text": "Crazy bad prices and not even formatted for iPhone Duo. Open the display and you’ll get some weird view of your stress. That’s it. No thx.",
-      "subcategory_tags": [
-        "price_value_perception",
-        "device_rendering_bugs"
-      ]
-    },
-    {
-      "review_id": "04d1e850-10b3-4f83-89ac-9ba9b73efa5d",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2026-11-16T03:38:39+00:00",
-      "text": "While it's helpful to see how you slept for the night, I'm not convinced this is a good application at this time. I've received alerts that I had a nice bike ride after I'd been sitting at the computer for an hour. After falling asleep for thirty minutes, I've received notifications waking me up to let me know I should get to bed on time. And there have been numerous times where my heart rate reading is inaccurate. my first year is almost up and I won't be renewing.",
-      "subcategory_tags": [
-        "activity_detection",
-        "sleep_accuracy",
-        "metric_accuracy",
-        "price_value_perception"
-      ]
     }
   ],
   "price_value_perception": [
+    {
+      "review_id": "7f3331e7-2183-491f-abc7-e720c92f7931",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-14T06:22:09+00:00",
+      "text": "gimmicky overpriced garbage, I'll stick to garmin. subscription model is a total ripoff, don't be so greedy",
+      "subcategory_tags": [
+        "price_value_perception"
+      ]
+    },
+    {
+      "review_id": "734f9310-c909-4f52-a754-3b641af8fc9b",
+      "source": "google_play",
+      "rating": 5,
+      "date": "2026-12-13T14:10:58+00:00",
+      "text": "Best wearable tracker I've used by far, a bit pricey but worth it for enthusiast or professional athletes?.",
+      "subcategory_tags": [
+        "price_value_perception"
+      ]
+    },
+    {
+      "review_id": "d0cce53e-831d-4471-94e3-b0713ff20fc4",
+      "source": "google_play",
+      "rating": 2,
+      "date": "2026-12-13T09:46:42+00:00",
+      "text": "This app uses AI for working and these guys are saving to much on you regardless, that subscription costs over $300... After workout or sleep u usually wait 10+ minutes after report is ready. Moreover in most cases report just starts to generate only when you open the app. It makes it unusable. Chats in the app are unusable, only 1 lelel of zoom is available. Retrospective charts are also hardly reachable and not really informative. AI recommendations are trivial and absolutely not useful.",
+      "subcategory_tags": [
+        "price_value_perception",
+        "data_sync_delays",
+        "ai_reliability_bugs",
+        "redesign_regression",
+        "personalization_use_case_fit"
+      ]
+    },
     {
       "review_id": "14904208480",
       "source": "app_store",
@@ -661,42 +693,6 @@
       "text": "I have been using the wolf for about five years, and I upgraded last year to the newer one, and I will say I’m not as happy with it as I was with the previous model. Especially since I’m paying more money",
       "subcategory_tags": [
         "build_quality_perception",
-        "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "14733709530",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-10-31T06:34:08-07:00",
-      "text": "If you want a tracker for calorie counting, steps and overall activity, this is not the device for you. I have used a health tracker for years and this is the worst. The information is inaccurate on a regular basis. The only thing I find it is useful for is tracking sleep but the device is very expensive to be so inaccurate on everything else.",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "sleep_satisfaction",
-        "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "14733590321",
-      "source": "app_store",
-      "rating": 5,
-      "date": "2026-10-31T06:01:17-07:00",
-      "text": "I love my Whoop. I love the data it provides and how it helps me approach my health. I love that it is one of the only health devices that takes into account women’s health and menstrual cycles as part of the picture. I have had my whoop for a year and a half. It is the best tool out there for those who are interested in overall health or increasing healthspan. When the renewal came up I admit I seriously debated. When you first get the whoop you get something physical with the cost—but at renewal you are dropping the same price and receive nothing physical in return, and that was a little difficult to wrap my mind around. I personally think if Whoop sent a new band out at renewal they would increase their renewal rate because it is a psychological thing. However, I do love all that my whoop provides. You get as much out of it as you put into it. I wish there was more option for custom behavior tracking",
-      "subcategory_tags": [
-        "price_value_perception",
-        "personalization_use_case_fit",
-        "missing_activity_types"
-      ]
-    },
-    {
-      "review_id": "14732202299",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-10-30T21:01:52-07:00",
-      "text": "Just be aware that many Whoop’s don’t actually work. They give you wrong data or no data which calls in to question all their data. Then when you try to replace the faulty product you get a long list of ridiculous actions to perform.  Don’t waste your money. And there is no real guarantee.",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "support_resolution_quality",
         "price_value_perception"
       ]
     }
@@ -4890,6 +4886,20 @@
   ],
   "sync_connectivity": [
     {
+      "review_id": "d0cce53e-831d-4471-94e3-b0713ff20fc4",
+      "source": "google_play",
+      "rating": 2,
+      "date": "2026-12-13T09:46:42+00:00",
+      "text": "This app uses AI for working and these guys are saving to much on you regardless, that subscription costs over $300... After workout or sleep u usually wait 10+ minutes after report is ready. Moreover in most cases report just starts to generate only when you open the app. It makes it unusable. Chats in the app are unusable, only 1 lelel of zoom is available. Retrospective charts are also hardly reachable and not really informative. AI recommendations are trivial and absolutely not useful.",
+      "subcategory_tags": [
+        "price_value_perception",
+        "data_sync_delays",
+        "ai_reliability_bugs",
+        "redesign_regression",
+        "personalization_use_case_fit"
+      ]
+    },
+    {
       "review_id": "14894768646",
       "source": "app_store",
       "rating": 1,
@@ -5220,18 +5230,6 @@
       "subcategory_tags": [
         "onboarding_pairing",
         "billing_disputes"
-      ]
-    },
-    {
-      "review_id": "537c60d5-58e0-401e-81f3-842229a73452",
-      "source": "google_play",
-      "rating": 3,
-      "date": "2026-08-20T05:30:44+00:00",
-      "text": "Unobtrusive but buggy. The band is comfortable and doesn't intrude on day to day activities. The app has a lot of good info but seems to miss detecting exercise activities several times per week. When I manually add the activity, the app inconsistently records and displays the results. I wear the band consistently and never shut the app off. Seems to be a data sync issue leading into a record issue.",
-      "subcategory_tags": [
-        "comfort_fit",
-        "activity_detection",
-        "data_sync_delays"
       ]
     }
   ],
@@ -5908,6 +5906,20 @@
   ],
   "data_sync_delays": [
     {
+      "review_id": "d0cce53e-831d-4471-94e3-b0713ff20fc4",
+      "source": "google_play",
+      "rating": 2,
+      "date": "2026-12-13T09:46:42+00:00",
+      "text": "This app uses AI for working and these guys are saving to much on you regardless, that subscription costs over $300... After workout or sleep u usually wait 10+ minutes after report is ready. Moreover in most cases report just starts to generate only when you open the app. It makes it unusable. Chats in the app are unusable, only 1 lelel of zoom is available. Retrospective charts are also hardly reachable and not really informative. AI recommendations are trivial and absolutely not useful.",
+      "subcategory_tags": [
+        "price_value_perception",
+        "data_sync_delays",
+        "ai_reliability_bugs",
+        "redesign_regression",
+        "personalization_use_case_fit"
+      ]
+    },
+    {
       "review_id": "14894768646",
       "source": "app_store",
       "rating": 1,
@@ -6240,16 +6252,6 @@
       "text": "frustrating seems to take more than 30 minutes to process sleep 2 or 3 times a week. WHOOP : invest in more server capacity !",
       "subcategory_tags": [
         "sleep_accuracy",
-        "data_sync_delays"
-      ]
-    },
-    {
-      "review_id": "14322543713",
-      "source": "app_store",
-      "rating": 3,
-      "date": "2026-07-19T07:18:21-07:00",
-      "text": "My Whoop keeps stopping, losing data, I keep it on and charged, wrote in and got some direction, nothing worked and no one seemed to care.",
-      "subcategory_tags": [
         "data_sync_delays"
       ]
     }
@@ -8077,6 +8079,20 @@
   ],
   "ai_coach": [
     {
+      "review_id": "d0cce53e-831d-4471-94e3-b0713ff20fc4",
+      "source": "google_play",
+      "rating": 2,
+      "date": "2026-12-13T09:46:42+00:00",
+      "text": "This app uses AI for working and these guys are saving to much on you regardless, that subscription costs over $300... After workout or sleep u usually wait 10+ minutes after report is ready. Moreover in most cases report just starts to generate only when you open the app. It makes it unusable. Chats in the app are unusable, only 1 lelel of zoom is available. Retrospective charts are also hardly reachable and not really informative. AI recommendations are trivial and absolutely not useful.",
+      "subcategory_tags": [
+        "price_value_perception",
+        "data_sync_delays",
+        "ai_reliability_bugs",
+        "redesign_regression",
+        "personalization_use_case_fit"
+      ]
+    },
+    {
       "review_id": "14887985922",
       "source": "app_store",
       "rating": 2,
@@ -8401,20 +8417,23 @@
         "ai_reliability_bugs",
         "sleep_satisfaction"
       ]
-    },
-    {
-      "review_id": "14645917488",
-      "source": "app_store",
-      "rating": 4,
-      "date": "2026-10-09T06:45:41-07:00",
-      "text": "I love my whoop, I just wish the AI had a memory of previous conversations and was a little more useful… I also wish the app crashed less especially during workouts…",
-      "subcategory_tags": [
-        "ai_reliability_bugs",
-        "crashes_freezes"
-      ]
     }
   ],
   "ai_reliability_bugs": [
+    {
+      "review_id": "d0cce53e-831d-4471-94e3-b0713ff20fc4",
+      "source": "google_play",
+      "rating": 2,
+      "date": "2026-12-13T09:46:42+00:00",
+      "text": "This app uses AI for working and these guys are saving to much on you regardless, that subscription costs over $300... After workout or sleep u usually wait 10+ minutes after report is ready. Moreover in most cases report just starts to generate only when you open the app. It makes it unusable. Chats in the app are unusable, only 1 lelel of zoom is available. Retrospective charts are also hardly reachable and not really informative. AI recommendations are trivial and absolutely not useful.",
+      "subcategory_tags": [
+        "price_value_perception",
+        "data_sync_delays",
+        "ai_reliability_bugs",
+        "redesign_regression",
+        "personalization_use_case_fit"
+      ]
+    },
     {
       "review_id": "14887985922",
       "source": "app_store",
@@ -8744,16 +8763,6 @@
       "rating": 4,
       "date": "2026-08-25T10:39:00-07:00",
       "text": "It’s great does a good job, but I wish the AI was a little more aware on my workouts and plans we discussed and executed together. Kind of just does its own unless I remind it. Other than that it’s good",
-      "subcategory_tags": [
-        "ai_reliability_bugs"
-      ]
-    },
-    {
-      "review_id": "2955ad1b-6478-4de9-9ffd-6abee47d43e6",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2026-08-24T14:07:45+00:00",
-      "text": "ai bug the ai window gets stuck on full screen and I can't exit it and rest of app becomes inaccessible...",
       "subcategory_tags": [
         "ai_reliability_bugs"
       ]
@@ -12247,6 +12256,20 @@
   ],
   "ui_ux": [
     {
+      "review_id": "d0cce53e-831d-4471-94e3-b0713ff20fc4",
+      "source": "google_play",
+      "rating": 2,
+      "date": "2026-12-13T09:46:42+00:00",
+      "text": "This app uses AI for working and these guys are saving to much on you regardless, that subscription costs over $300... After workout or sleep u usually wait 10+ minutes after report is ready. Moreover in most cases report just starts to generate only when you open the app. It makes it unusable. Chats in the app are unusable, only 1 lelel of zoom is available. Retrospective charts are also hardly reachable and not really informative. AI recommendations are trivial and absolutely not useful.",
+      "subcategory_tags": [
+        "price_value_perception",
+        "data_sync_delays",
+        "ai_reliability_bugs",
+        "redesign_regression",
+        "personalization_use_case_fit"
+      ]
+    },
+    {
       "review_id": "6dd50810-f9d8-43ac-8dba-e5ac581a68f3",
       "source": "google_play",
       "rating": 2,
@@ -12566,19 +12589,23 @@
         "feature_ui_friction",
         "missing_activity_types"
       ]
-    },
-    {
-      "review_id": "c3e1cd19-ce90-43a4-9479-1823268f36ff",
-      "source": "google_play",
-      "rating": 3,
-      "date": "2026-10-08T12:45:09+00:00",
-      "text": "I don't need to see my streak every time I open the app. the device is supposed to be always on, showing me the streak is meaningless and just add load time and extra clicks every time I open the app",
-      "subcategory_tags": [
-        "redesign_regression"
-      ]
     }
   ],
   "redesign_regression": [
+    {
+      "review_id": "d0cce53e-831d-4471-94e3-b0713ff20fc4",
+      "source": "google_play",
+      "rating": 2,
+      "date": "2026-12-13T09:46:42+00:00",
+      "text": "This app uses AI for working and these guys are saving to much on you regardless, that subscription costs over $300... After workout or sleep u usually wait 10+ minutes after report is ready. Moreover in most cases report just starts to generate only when you open the app. It makes it unusable. Chats in the app are unusable, only 1 lelel of zoom is available. Retrospective charts are also hardly reachable and not really informative. AI recommendations are trivial and absolutely not useful.",
+      "subcategory_tags": [
+        "price_value_perception",
+        "data_sync_delays",
+        "ai_reliability_bugs",
+        "redesign_regression",
+        "personalization_use_case_fit"
+      ]
+    },
     {
       "review_id": "14887985922",
       "source": "app_store",
@@ -12905,19 +12932,6 @@
       "text": "The layout of information is confusing. UX team needs to work with Epi team to discuss how to display health data so it is easier to interpret for users",
       "subcategory_tags": [
         "redesign_regression"
-      ]
-    },
-    {
-      "review_id": "1eebb76b-d4d3-44b1-9a98-d678a74f9ccd",
-      "source": "google_play",
-      "rating": 4,
-      "date": "2026-06-24T07:36:12",
-      "text": "The data depth is strong, but the UI is cumbersome with no way to personalize your view — surfacing what matters and hiding what doesn't. Product ads (clothing, hardware upgrades, bands) appear throughout the app, and the push toward their proprietary labs feature overshadows what would be more useful: importing or syncing physician-prescribed lab results.",
-      "subcategory_tags": [
-        "redesign_regression",
-        "upsell_pressure",
-        "third_party_integration",
-        "personalization_use_case_fit"
       ]
     }
   ],
@@ -15655,6 +15669,20 @@
   ],
   "feature_requests": [
     {
+      "review_id": "d0cce53e-831d-4471-94e3-b0713ff20fc4",
+      "source": "google_play",
+      "rating": 2,
+      "date": "2026-12-13T09:46:42+00:00",
+      "text": "This app uses AI for working and these guys are saving to much on you regardless, that subscription costs over $300... After workout or sleep u usually wait 10+ minutes after report is ready. Moreover in most cases report just starts to generate only when you open the app. It makes it unusable. Chats in the app are unusable, only 1 lelel of zoom is available. Retrospective charts are also hardly reachable and not really informative. AI recommendations are trivial and absolutely not useful.",
+      "subcategory_tags": [
+        "price_value_perception",
+        "data_sync_delays",
+        "ai_reliability_bugs",
+        "redesign_regression",
+        "personalization_use_case_fit"
+      ]
+    },
+    {
       "review_id": "5701c53d-90fd-43cb-a097-fa850d5bc61e",
       "source": "google_play",
       "rating": 2,
@@ -15963,17 +15991,6 @@
       "date": "2026-10-30T04:39:13-07:00",
       "text": "I’ve been using WHOOP for a total of one month now and overall I’ve gotten all the specs I needed and learned a lot about my body the sleep stuff a little annoying because it will ask me to get 10 hours of sleep sometimes and I can’t change my schedule for that but it’s brutally honest and I like it",
       "subcategory_tags": [
-        "personalization_use_case_fit"
-      ]
-    },
-    {
-      "review_id": "14728300407",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-10-29T21:59:47-07:00",
-      "text": "Stop the calorie counting, Whoop. Showing I burned my BMR daily despite exercising and moving, tracking strain, is dangerous!! Imagine I was a young impressionable mind or  someone with a bad relationship with food, you want them to eat 800 calories a day to lose weight?? Do better. Your algorithm isn't all that.",
-      "subcategory_tags": [
-        "metric_accuracy",
         "personalization_use_case_fit"
       ]
     }
@@ -16649,6 +16666,20 @@
   ],
   "personalization_use_case_fit": [
     {
+      "review_id": "d0cce53e-831d-4471-94e3-b0713ff20fc4",
+      "source": "google_play",
+      "rating": 2,
+      "date": "2026-12-13T09:46:42+00:00",
+      "text": "This app uses AI for working and these guys are saving to much on you regardless, that subscription costs over $300... After workout or sleep u usually wait 10+ minutes after report is ready. Moreover in most cases report just starts to generate only when you open the app. It makes it unusable. Chats in the app are unusable, only 1 lelel of zoom is available. Retrospective charts are also hardly reachable and not really informative. AI recommendations are trivial and absolutely not useful.",
+      "subcategory_tags": [
+        "price_value_perception",
+        "data_sync_delays",
+        "ai_reliability_bugs",
+        "redesign_regression",
+        "personalization_use_case_fit"
+      ]
+    },
+    {
       "review_id": "5701c53d-90fd-43cb-a097-fa850d5bc61e",
       "source": "google_play",
       "rating": 2,
@@ -16972,18 +17003,6 @@
         "personalization_use_case_fit",
         "missing_metrics",
         "feature_ui_friction"
-      ]
-    },
-    {
-      "review_id": "92e7e263-3ef5-4d26-91d8-9c5f7283a212",
-      "source": "google_play",
-      "rating": 3,
-      "date": "2026-09-04T20:03:32+00:00",
-      "text": "The software is very unrefined and often lags heavily. It either runs slowly or doesn't work at all. The AI leaves much to be desired: first, it makes mistakes, and second, it processes information very slowly. I am 60 years old with a specific medical history and health issues. Nevertheless, the app stubbornly requires me to reach a strain level of 18.6, even though I started using WHOOP only two weeks ago.",
-      "subcategory_tags": [
-        "crashes_freezes",
-        "ai_reliability_bugs",
-        "personalization_use_case_fit"
       ]
     }
   ],
