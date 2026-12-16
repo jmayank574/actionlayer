@@ -8079,6 +8079,18 @@
   ],
   "ai_coach": [
     {
+      "review_id": "14911562474",
+      "source": "app_store",
+      "rating": 4,
+      "date": "2026-12-14T03:39:04-07:00",
+      "text": "I absolutely love my Whoop as it has made an extraordinary difference in my life and especially in my health to the point that I’m considering recommending it to the parents who send their kids to my Boot Camp for troubled teenagers.\n\nI’m only giving four stars though because I hope someone reads this and improves the AI.  Different sections in the Whoop app ask me the same thing even after I’ve already answered it in another section.  If it could somehow be compatible w Google Gemini that would be amazing because I often find myself asking health questions on Gemini that I wish Whoop could help with since it already knows me so well. \n\nDespite this highly recommended to anyone, it is so worth the money!",
+      "subcategory_tags": [
+        "ai_reliability_bugs",
+        "third_party_integration",
+        "personalization_use_case_fit"
+      ]
+    },
+    {
       "review_id": "d0cce53e-831d-4471-94e3-b0713ff20fc4",
       "source": "google_play",
       "rating": 2,
@@ -8406,21 +8418,21 @@
       "subcategory_tags": [
         "ai_positive_reception"
       ]
-    },
-    {
-      "review_id": "6d935b03-5e38-4724-8d6b-c12af74d9c8f",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2026-10-14T11:18:20+00:00",
-      "text": "Mainly bought this to track gym workouts, but it completely fails. I lift 8,000 kg across machines in an hour, and it logs it as a run. I have to manually enter every machine, weight, and set into that entry. The built-in AI made a routine, but you can't even copy/paste from the chat. If you lift weights, stay away. My smartwatch already tracks everything else anyway. Totally overhyped.",
-      "subcategory_tags": [
-        "activity_detection",
-        "missing_activity_types",
-        "ai_reliability_bugs"
-      ]
     }
   ],
   "ai_reliability_bugs": [
+    {
+      "review_id": "14911562474",
+      "source": "app_store",
+      "rating": 4,
+      "date": "2026-12-14T03:39:04-07:00",
+      "text": "I absolutely love my Whoop as it has made an extraordinary difference in my life and especially in my health to the point that I’m considering recommending it to the parents who send their kids to my Boot Camp for troubled teenagers.\n\nI’m only giving four stars though because I hope someone reads this and improves the AI.  Different sections in the Whoop app ask me the same thing even after I’ve already answered it in another section.  If it could somehow be compatible w Google Gemini that would be amazing because I often find myself asking health questions on Gemini that I wish Whoop could help with since it already knows me so well. \n\nDespite this highly recommended to anyone, it is so worth the money!",
+      "subcategory_tags": [
+        "ai_reliability_bugs",
+        "third_party_integration",
+        "personalization_use_case_fit"
+      ]
+    },
     {
       "review_id": "d0cce53e-831d-4471-94e3-b0713ff20fc4",
       "source": "google_play",
@@ -8753,21 +8765,6 @@
         "crashes_freezes",
         "ai_reliability_bugs",
         "personalization_use_case_fit"
-      ]
-    },
-    {
-      "review_id": "14509772320",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-09-04T07:21:18-07:00",
-      "text": "Got this band plus 1 year membership with Chase Sapphire Reserve perk. Not even worth the tax I had to pay on this benefit. The most basic feature, counting steps, is wildly inaccurate. So how can I trust anything else coming from this device. The narrative content provided in app is just AI slop and worthless. Battery life is good and recharging while wearing device is cool. These features allow you to wear band almost 24/7 which is nice but the band starts to stink after wearing in the shower a few times (which defeats purpose of having strong battery and charging features). I canceled after giving this 5 months into a 1 year membership. Much happier with cheaper, more accurate fitness band with no subscription fees.",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "ai_reliability_bugs",
-        "battery_life",
-        "comfort_fit",
-        "billing_disputes",
-        "price_value_perception"
       ]
     }
   ],
@@ -11234,6 +11231,18 @@
   ],
   "app_stability": [
     {
+      "review_id": "14912758912",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-14T09:33:15-07:00",
+      "text": "Overall this app is good. But the strength trainer function is incredibly unstable and clunky. It will periodically crash if I try to move an exercise. Also it does not consistently recognize taps and will not open up exercises easily. Also why can’t I take two exercises in my workout and combine them into a superset without having to reselect them? Seems like an obvious tweak.",
+      "subcategory_tags": [
+        "crashes_freezes",
+        "feature_ui_friction",
+        "missing_activity_types"
+      ]
+    },
+    {
       "review_id": "14884982630",
       "source": "app_store",
       "rating": 3,
@@ -11559,20 +11568,21 @@
       "subcategory_tags": [
         "crashes_freezes"
       ]
-    },
-    {
-      "review_id": "14423531173",
-      "source": "app_store",
-      "rating": 2,
-      "date": "2026-08-13T10:25:48-07:00",
-      "text": "This app is great except that the strength trainer will frequently crash if you try to rearrange exercises during a workout. Then I lose half my workout.",
-      "subcategory_tags": [
-        "crashes_freezes",
-        "feature_ui_friction"
-      ]
     }
   ],
   "crashes_freezes": [
+    {
+      "review_id": "14912758912",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-14T09:33:15-07:00",
+      "text": "Overall this app is good. But the strength trainer function is incredibly unstable and clunky. It will periodically crash if I try to move an exercise. Also it does not consistently recognize taps and will not open up exercises easily. Also why can’t I take two exercises in my workout and combine them into a superset without having to reselect them? Seems like an obvious tweak.",
+      "subcategory_tags": [
+        "crashes_freezes",
+        "feature_ui_friction",
+        "missing_activity_types"
+      ]
+    },
     {
       "review_id": "14884982630",
       "source": "app_store",
@@ -11898,16 +11908,6 @@
         "feature_ui_friction",
         "crashes_freezes",
         "notification_community_issues"
-      ]
-    },
-    {
-      "review_id": "d01001bb-6d30-4c24-b169-1c7c5776e271",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-07-29T05:49:51",
-      "text": "could not get the app to work on several occasions very disappointing",
-      "subcategory_tags": [
-        "crashes_freezes"
       ]
     }
   ],
@@ -12259,6 +12259,18 @@
   ],
   "ui_ux": [
     {
+      "review_id": "14912758912",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-14T09:33:15-07:00",
+      "text": "Overall this app is good. But the strength trainer function is incredibly unstable and clunky. It will periodically crash if I try to move an exercise. Also it does not consistently recognize taps and will not open up exercises easily. Also why can’t I take two exercises in my workout and combine them into a superset without having to reselect them? Seems like an obvious tweak.",
+      "subcategory_tags": [
+        "crashes_freezes",
+        "feature_ui_friction",
+        "missing_activity_types"
+      ]
+    },
+    {
       "review_id": "d0cce53e-831d-4471-94e3-b0713ff20fc4",
       "source": "google_play",
       "rating": 2,
@@ -12580,17 +12592,6 @@
       "subcategory_tags": [
         "android_feature_gaps",
         "notification_community_issues"
-      ]
-    },
-    {
-      "review_id": "14645562870",
-      "source": "app_store",
-      "rating": 3,
-      "date": "2026-10-09T04:58:36-07:00",
-      "text": "All the information is great and all but simple things would make this app better.\nWhen starting an activity it clearly shows on your phones home screen, why not allow us to change activities within that feature vs having to manually open the app, end activity, and start a new activity. And allow us to have favorite activities. I have been stretching every morning and to this date it never comes up as a most recent. Makes no sense.",
-      "subcategory_tags": [
-        "feature_ui_friction",
-        "missing_activity_types"
       ]
     }
   ],
@@ -13257,6 +13258,18 @@
   ],
   "feature_ui_friction": [
     {
+      "review_id": "14912758912",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-14T09:33:15-07:00",
+      "text": "Overall this app is good. But the strength trainer function is incredibly unstable and clunky. It will periodically crash if I try to move an exercise. Also it does not consistently recognize taps and will not open up exercises easily. Also why can’t I take two exercises in my workout and combine them into a superset without having to reselect them? Seems like an obvious tweak.",
+      "subcategory_tags": [
+        "crashes_freezes",
+        "feature_ui_friction",
+        "missing_activity_types"
+      ]
+    },
+    {
       "review_id": "6dd50810-f9d8-43ac-8dba-e5ac581a68f3",
       "source": "google_play",
       "rating": 2,
@@ -13585,17 +13598,6 @@
       "text": "Slide bar diffucult to select times when trying to fill out journal. Please make slide bar easier to shift, times clear to read. Or allow manual time entry.",
       "subcategory_tags": [
         "feature_ui_friction"
-      ]
-    },
-    {
-      "review_id": "a3b5f066-ddc1-40f6-9f9f-4a15d705edc0",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-07-11T01:21:08",
-      "text": "when adding things to the journal, why is choosing a Time so damn difficult? for example, trying to use the slider to say when your last caffeine drink was or when you stopped working, the sliders do not function correctly. it's like it actively doesn't want you to choose the half past the hour options! then for starting an activity to be tracked in real time, why can't I search for the activity? why do I need to scroll and look it up manually?",
-      "subcategory_tags": [
-        "feature_ui_friction",
-        "missing_activity_types"
       ]
     }
   ],
@@ -15672,6 +15674,30 @@
   ],
   "feature_requests": [
     {
+      "review_id": "14912758912",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-14T09:33:15-07:00",
+      "text": "Overall this app is good. But the strength trainer function is incredibly unstable and clunky. It will periodically crash if I try to move an exercise. Also it does not consistently recognize taps and will not open up exercises easily. Also why can’t I take two exercises in my workout and combine them into a superset without having to reselect them? Seems like an obvious tweak.",
+      "subcategory_tags": [
+        "crashes_freezes",
+        "feature_ui_friction",
+        "missing_activity_types"
+      ]
+    },
+    {
+      "review_id": "14911562474",
+      "source": "app_store",
+      "rating": 4,
+      "date": "2026-12-14T03:39:04-07:00",
+      "text": "I absolutely love my Whoop as it has made an extraordinary difference in my life and especially in my health to the point that I’m considering recommending it to the parents who send their kids to my Boot Camp for troubled teenagers.\n\nI’m only giving four stars though because I hope someone reads this and improves the AI.  Different sections in the Whoop app ask me the same thing even after I’ve already answered it in another section.  If it could somehow be compatible w Google Gemini that would be amazing because I often find myself asking health questions on Gemini that I wish Whoop could help with since it already knows me so well. \n\nDespite this highly recommended to anyone, it is so worth the money!",
+      "subcategory_tags": [
+        "ai_reliability_bugs",
+        "third_party_integration",
+        "personalization_use_case_fit"
+      ]
+    },
+    {
       "review_id": "d0cce53e-831d-4471-94e3-b0713ff20fc4",
       "source": "google_play",
       "rating": 2,
@@ -15974,31 +16000,21 @@
       "subcategory_tags": [
         "missing_metrics"
       ]
-    },
-    {
-      "review_id": "14733590321",
-      "source": "app_store",
-      "rating": 5,
-      "date": "2026-10-31T06:01:17-07:00",
-      "text": "I love my Whoop. I love the data it provides and how it helps me approach my health. I love that it is one of the only health devices that takes into account women’s health and menstrual cycles as part of the picture. I have had my whoop for a year and a half. It is the best tool out there for those who are interested in overall health or increasing healthspan. When the renewal came up I admit I seriously debated. When you first get the whoop you get something physical with the cost—but at renewal you are dropping the same price and receive nothing physical in return, and that was a little difficult to wrap my mind around. I personally think if Whoop sent a new band out at renewal they would increase their renewal rate because it is a psychological thing. However, I do love all that my whoop provides. You get as much out of it as you put into it. I wish there was more option for custom behavior tracking",
-      "subcategory_tags": [
-        "price_value_perception",
-        "personalization_use_case_fit",
-        "missing_activity_types"
-      ]
-    },
-    {
-      "review_id": "14729255653",
-      "source": "app_store",
-      "rating": 4,
-      "date": "2026-10-30T04:39:13-07:00",
-      "text": "I’ve been using WHOOP for a total of one month now and overall I’ve gotten all the specs I needed and learned a lot about my body the sleep stuff a little annoying because it will ask me to get 10 hours of sleep sometimes and I can’t change my schedule for that but it’s brutally honest and I like it",
-      "subcategory_tags": [
-        "personalization_use_case_fit"
-      ]
     }
   ],
   "missing_activity_types": [
+    {
+      "review_id": "14912758912",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-14T09:33:15-07:00",
+      "text": "Overall this app is good. But the strength trainer function is incredibly unstable and clunky. It will periodically crash if I try to move an exercise. Also it does not consistently recognize taps and will not open up exercises easily. Also why can’t I take two exercises in my workout and combine them into a superset without having to reselect them? Seems like an obvious tweak.",
+      "subcategory_tags": [
+        "crashes_freezes",
+        "feature_ui_friction",
+        "missing_activity_types"
+      ]
+    },
     {
       "review_id": "14858501216",
       "source": "app_store",
@@ -16318,17 +16334,6 @@
       "date": "2026-04-17T12:18:00",
       "text": "4 stars because there is a significant amount of things that are common activities missing from the activities such as mowing the lawn, physical therapy, or doing the deed.",
       "subcategory_tags": [
-        "missing_activity_types"
-      ]
-    },
-    {
-      "review_id": "912369da-0a4c-4dd7-a48a-c0f6175aaae4",
-      "source": "google_play",
-      "rating": 5,
-      "date": "2026-03-21T13:00:25",
-      "text": "I have many rare and overlapping conditions. I'm not the elite athlete this device is built for, which can be frustrating. But the quality of the data and the focus on training/rest have been really helpful in getting me from an HRV in the teens to the high 30s, and to average strains in the 9s to the 13s. I could also compare the gains from 1 yr physical therapy (10x) to that from 1 yr LDN (for pain) with PT (1000x). If I could customize and track activities that suit me, it would be perfect.",
-      "subcategory_tags": [
-        "personalization_use_case_fit",
         "missing_activity_types"
       ]
     }
@@ -16669,6 +16674,18 @@
   ],
   "personalization_use_case_fit": [
     {
+      "review_id": "14911562474",
+      "source": "app_store",
+      "rating": 4,
+      "date": "2026-12-14T03:39:04-07:00",
+      "text": "I absolutely love my Whoop as it has made an extraordinary difference in my life and especially in my health to the point that I’m considering recommending it to the parents who send their kids to my Boot Camp for troubled teenagers.\n\nI’m only giving four stars though because I hope someone reads this and improves the AI.  Different sections in the Whoop app ask me the same thing even after I’ve already answered it in another section.  If it could somehow be compatible w Google Gemini that would be amazing because I often find myself asking health questions on Gemini that I wish Whoop could help with since it already knows me so well. \n\nDespite this highly recommended to anyone, it is so worth the money!",
+      "subcategory_tags": [
+        "ai_reliability_bugs",
+        "third_party_integration",
+        "personalization_use_case_fit"
+      ]
+    },
+    {
       "review_id": "d0cce53e-831d-4471-94e3-b0713ff20fc4",
       "source": "google_play",
       "rating": 2,
@@ -16995,21 +17012,21 @@
       "subcategory_tags": [
         "personalization_use_case_fit"
       ]
-    },
-    {
-      "review_id": "bcc09854-cb43-4abd-a580-1f829fcfac00",
-      "source": "google_play",
-      "rating": 3,
-      "date": "2026-09-06T18:18:27+00:00",
-      "text": "Neurodivergent here. App is not intuitive when adding behaviors and daily life activity to your journal. Data should be on a 5 pt scale for pain, mood, motivation etc. so that you can better track it. The Daylio app for tracking and journaling should be a model to use for improvement on this app, please integrate features from that app. Your list of behaviors is not in any order that makes sense, you can't personalize anything, menstrual cycle tracking is just clunky. It's all way too boring.",
-      "subcategory_tags": [
-        "personalization_use_case_fit",
-        "missing_metrics",
-        "feature_ui_friction"
-      ]
     }
   ],
   "third_party_integration": [
+    {
+      "review_id": "14911562474",
+      "source": "app_store",
+      "rating": 4,
+      "date": "2026-12-14T03:39:04-07:00",
+      "text": "I absolutely love my Whoop as it has made an extraordinary difference in my life and especially in my health to the point that I’m considering recommending it to the parents who send their kids to my Boot Camp for troubled teenagers.\n\nI’m only giving four stars though because I hope someone reads this and improves the AI.  Different sections in the Whoop app ask me the same thing even after I’ve already answered it in another section.  If it could somehow be compatible w Google Gemini that would be amazing because I often find myself asking health questions on Gemini that I wish Whoop could help with since it already knows me so well. \n\nDespite this highly recommended to anyone, it is so worth the money!",
+      "subcategory_tags": [
+        "ai_reliability_bugs",
+        "third_party_integration",
+        "personalization_use_case_fit"
+      ]
+    },
     {
       "review_id": "14896749547",
       "source": "app_store",
@@ -17330,16 +17347,6 @@
         "third_party_integration",
         "ai_reliability_bugs",
         "upsell_pressure"
-      ]
-    },
-    {
-      "review_id": "13997258799",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-04-25T17:52:05-07:00",
-      "text": "Annoying that it doesn’t properly connect to Apple health",
-      "subcategory_tags": [
-        "third_party_integration"
       ]
     }
   ]

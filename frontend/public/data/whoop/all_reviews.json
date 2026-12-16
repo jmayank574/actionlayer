@@ -1,5 +1,22 @@
 [
   {
+    "review_id": "14912758912",
+    "source": "app_store",
+    "rating": 3,
+    "date": "2026-12-14T09:33:15-07:00",
+    "text": "Overall this app is good. But the strength trainer function is incredibly unstable and clunky. It will periodically crash if I try to move an exercise. Also it does not consistently recognize taps and will not open up exercises easily. Also why can’t I take two exercises in my workout and combine them into a superset without having to reselect them? Seems like an obvious tweak.",
+    "parent_category_tags": [
+      "app_stability",
+      "ui_ux",
+      "feature_requests"
+    ],
+    "subcategory_tags": [
+      "crashes_freezes",
+      "feature_ui_friction",
+      "missing_activity_types"
+    ]
+  },
+  {
     "review_id": "c327cc83-c14f-4a53-8a9d-cb6625da49b6",
     "source": "google_play",
     "rating": 5,
@@ -10,6 +27,23 @@
     ],
     "subcategory_tags": [
       "nan"
+    ]
+  },
+  {
+    "review_id": "14911562474",
+    "source": "app_store",
+    "rating": 4,
+    "date": "2026-12-14T03:39:04-07:00",
+    "text": "I absolutely love my Whoop as it has made an extraordinary difference in my life and especially in my health to the point that I’m considering recommending it to the parents who send their kids to my Boot Camp for troubled teenagers.\n\nI’m only giving four stars though because I hope someone reads this and improves the AI.  Different sections in the Whoop app ask me the same thing even after I’ve already answered it in another section.  If it could somehow be compatible w Google Gemini that would be amazing because I often find myself asking health questions on Gemini that I wish Whoop could help with since it already knows me so well. \n\nDespite this highly recommended to anyone, it is so worth the money!",
+    "parent_category_tags": [
+      "ai_coach",
+      "feature_requests",
+      "feature_requests"
+    ],
+    "subcategory_tags": [
+      "ai_reliability_bugs",
+      "third_party_integration",
+      "personalization_use_case_fit"
     ]
   },
   {
