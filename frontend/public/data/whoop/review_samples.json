@@ -11,6 +11,17 @@
       ]
     },
     {
+      "review_id": "14909293840",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-13T12:47:37-07:00",
+      "text": "The accessories for Trial is different ( band is cheap and comes with wired charger ) and won’t get replaced with original quality material if you switch to paid subscription.",
+      "subcategory_tags": [
+        "plan_trial_structure",
+        "build_quality_perception"
+      ]
+    },
+    {
       "review_id": "734f9310-c909-4f52-a754-3b641af8fc9b",
       "source": "google_play",
       "rating": 5,
@@ -32,6 +43,18 @@
         "ai_reliability_bugs",
         "redesign_regression",
         "personalization_use_case_fit"
+      ]
+    },
+    {
+      "review_id": "14904677277",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-12T10:23:12-07:00",
+      "text": "I have had this app for 3 years and will definitely not be renewing membership. The lag time to load data is pathetic. Even with Bluetooth on all day I will open the app and it will be 5 hr behind. In the motor takes forever to process sleep. It feels like old clunky tech and wouldn’t be surprised if this brand fails in the next couple years.",
+      "subcategory_tags": [
+        "data_sync_delays",
+        "sleep_accuracy",
+        "price_value_perception"
       ]
     },
     {
@@ -319,30 +342,6 @@
       "subcategory_tags": [
         "billing_disputes"
       ]
-    },
-    {
-      "review_id": "58d2947d-8e9b-49c3-a160-5fa63bae50ea",
-      "source": "google_play",
-      "rating": 3,
-      "date": "2026-11-19T13:25:44+00:00",
-      "text": "the app is decent. the bands are about the same. I don't trust it all. doesn't record naps for me. I reached out to company and explained my concerns and they sent me out a different band even though that doesn't really seem like the next logical fix for my problem of recording sleep and naps. I love the analytics but the price is ridiculous for what you get. the AI is advanced. it has its pros and cons. I wish they would have replaced my whoop equipment or upgraded it given all the problems.",
-      "subcategory_tags": [
-        "sleep_accuracy",
-        "support_resolution_quality",
-        "price_value_perception",
-        "ai_positive_reception"
-      ]
-    },
-    {
-      "review_id": "14808709508",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-11-19T05:42:27-07:00",
-      "text": "No puedo desvincular a un miembro de mi plan familia a pesar que soy el administrador",
-      "subcategory_tags": [
-        "plan_trial_structure",
-        "billing_disputes"
-      ]
     }
   ],
   "price_value_perception": [
@@ -378,6 +377,18 @@
         "ai_reliability_bugs",
         "redesign_regression",
         "personalization_use_case_fit"
+      ]
+    },
+    {
+      "review_id": "14904677277",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-12T10:23:12-07:00",
+      "text": "I have had this app for 3 years and will definitely not be renewing membership. The lag time to load data is pathetic. Even with Bluetooth on all day I will open the app and it will be 5 hr behind. In the motor takes forever to process sleep. It feels like old clunky tech and wouldn’t be surprised if this brand fails in the next couple years.",
+      "subcategory_tags": [
+        "data_sync_delays",
+        "sleep_accuracy",
+        "price_value_perception"
       ]
     },
     {
@@ -682,17 +693,6 @@
       "subcategory_tags": [
         "device_rendering_bugs",
         "metric_accuracy",
-        "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "14740743663",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-11-01T23:07:48-07:00",
-      "text": "I have been using the wolf for about five years, and I upgraded last year to the newer one, and I will say I’m not as happy with it as I was with the previous model. Especially since I’m paying more money",
-      "subcategory_tags": [
-        "build_quality_perception",
         "price_value_perception"
       ]
     }
@@ -1047,6 +1047,17 @@
   ],
   "plan_trial_structure": [
     {
+      "review_id": "14909293840",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-13T12:47:37-07:00",
+      "text": "The accessories for Trial is different ( band is cheap and comes with wired charger ) and won’t get replaced with original quality material if you switch to paid subscription.",
+      "subcategory_tags": [
+        "plan_trial_structure",
+        "build_quality_perception"
+      ]
+    },
+    {
       "review_id": "14872733075",
       "source": "app_store",
       "rating": 5,
@@ -1377,17 +1388,6 @@
         "billing_disputes",
         "plan_trial_structure",
         "ai_autonomy"
-      ]
-    },
-    {
-      "review_id": "bf18e8f2-deef-438d-a9cf-5e84fdb808bb",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-01-12T06:00:50",
-      "text": "“Free” Trial That Isn’t Really Free (In My Experience) My experience with the “free” trial was not what I expected. When returning the device, there are shipping charges, and additional fees may apply that effectively offset the value of the free period. Also, if the return shipment is delayed, extra costs can be added, which in some cases may exceed $150. This is only my personal experience, but in my view the term “free” can be misleading for some users, as you may later discover costs",
-      "subcategory_tags": [
-        "plan_trial_structure",
-        "billing_disputes"
       ]
     }
   ],
@@ -1742,6 +1742,18 @@
   ],
   "sleep_tracking": [
     {
+      "review_id": "14904677277",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-12T10:23:12-07:00",
+      "text": "I have had this app for 3 years and will definitely not be renewing membership. The lag time to load data is pathetic. Even with Bluetooth on all day I will open the app and it will be 5 hr behind. In the motor takes forever to process sleep. It feels like old clunky tech and wouldn’t be surprised if this brand fails in the next couple years.",
+      "subcategory_tags": [
+        "data_sync_delays",
+        "sleep_accuracy",
+        "price_value_perception"
+      ]
+    },
+    {
       "review_id": "6a3628cc-5134-4885-b3fc-9933725a42ca",
       "source": "google_play",
       "rating": 3,
@@ -2067,22 +2079,21 @@
         "metric_accuracy",
         "data_sync_delays"
       ]
-    },
-    {
-      "review_id": "b977b702-19c0-4648-ac69-9800c548d47c",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2026-10-24T19:11:44+00:00",
-      "text": "★★☆☆☆ After nearly a year with WHOOP, I'm disappointed. Before CPAP, it frequently recorded only 1–2 hours of sleep or missed entire nights. Step counts were inaccurate compared with a pedometer and treadmill. Heart rate was 12 bpm above manual checks, and resting HR was often 10–15 bpm above my Sleep Number bed. Its recovery algorithm doesn't adequately account for sleep disorders or individual circumstances. For the subscription price, I expect more reliable measurements.",
-      "subcategory_tags": [
-        "sleep_accuracy",
-        "metric_accuracy",
-        "personalization_use_case_fit",
-        "price_value_perception"
-      ]
     }
   ],
   "sleep_accuracy": [
+    {
+      "review_id": "14904677277",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-12T10:23:12-07:00",
+      "text": "I have had this app for 3 years and will definitely not be renewing membership. The lag time to load data is pathetic. Even with Bluetooth on all day I will open the app and it will be 5 hr behind. In the motor takes forever to process sleep. It feels like old clunky tech and wouldn’t be surprised if this brand fails in the next couple years.",
+      "subcategory_tags": [
+        "data_sync_delays",
+        "sleep_accuracy",
+        "price_value_perception"
+      ]
+    },
     {
       "review_id": "6a3628cc-5134-4885-b3fc-9933725a42ca",
       "source": "google_play",
@@ -2423,17 +2434,6 @@
         "sleep_accuracy",
         "activity_detection",
         "build_quality_perception"
-      ]
-    },
-    {
-      "review_id": "14517581952",
-      "source": "app_store",
-      "rating": 4,
-      "date": "2026-09-06T06:30:42-07:00",
-      "text": "I have had my whoop for 4 years now.  I like it better than the Fit Bit.  I do wish it tracked my activities better though.  And when I take a nap, it does not automatically register, I have to manually add it. It used to adjust the time they suggest I go to sleep but the past 6 months now for some reason it is not changing the time after I have a nap 🤷🏼‍♀️",
-      "subcategory_tags": [
-        "activity_detection",
-        "sleep_accuracy"
       ]
     }
   ],
@@ -3105,6 +3105,17 @@
   ],
   "hardware_wearability": [
     {
+      "review_id": "14909293840",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-13T12:47:37-07:00",
+      "text": "The accessories for Trial is different ( band is cheap and comes with wired charger ) and won’t get replaced with original quality material if you switch to paid subscription.",
+      "subcategory_tags": [
+        "plan_trial_structure",
+        "build_quality_perception"
+      ]
+    },
+    {
       "review_id": "14887985922",
       "source": "app_store",
       "rating": 2,
@@ -3448,19 +3459,6 @@
       "subcategory_tags": [
         "battery_life",
         "ai_positive_reception"
-      ]
-    },
-    {
-      "review_id": "14473197727",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-08-25T23:51:59-07:00",
-      "text": "I was very satisfied except for the very frequent crashes when you try to move exercises around on a workout plan. After about 4 months, my whoop band stopped working after a short swim (it’s supposed to be waterproof). I asked for help and got AI help, when I told the AI agent what I had attempted to do, followed the new recommendations only to get another AI email giving more recommendations that clearly do not address the fact that its stopped working after going into the water.",
-      "subcategory_tags": [
-        "crashes_freezes",
-        "strap_clasp_durability",
-        "ai_only_support_channel",
-        "support_resolution_quality"
       ]
     }
   ],
@@ -4523,6 +4521,17 @@
   ],
   "build_quality_perception": [
     {
+      "review_id": "14909293840",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-13T12:47:37-07:00",
+      "text": "The accessories for Trial is different ( band is cheap and comes with wired charger ) and won’t get replaced with original quality material if you switch to paid subscription.",
+      "subcategory_tags": [
+        "plan_trial_structure",
+        "build_quality_perception"
+      ]
+    },
+    {
       "review_id": "14887985922",
       "source": "app_store",
       "rating": 2,
@@ -4871,17 +4880,6 @@
         "price_value_perception",
         "build_quality_perception"
       ]
-    },
-    {
-      "review_id": "fc21c7a5-10be-4ab4-aff1-2b17578a866e",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2025-11-23T01:29:40",
-      "text": "my Whoop 5 doesn't always read my vitals correctly. The Whoop 4 was better.",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "build_quality_perception"
-      ]
     }
   ],
   "sync_connectivity": [
@@ -4897,6 +4895,18 @@
         "ai_reliability_bugs",
         "redesign_regression",
         "personalization_use_case_fit"
+      ]
+    },
+    {
+      "review_id": "14904677277",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-12T10:23:12-07:00",
+      "text": "I have had this app for 3 years and will definitely not be renewing membership. The lag time to load data is pathetic. Even with Bluetooth on all day I will open the app and it will be 5 hr behind. In the motor takes forever to process sleep. It feels like old clunky tech and wouldn’t be surprised if this brand fails in the next couple years.",
+      "subcategory_tags": [
+        "data_sync_delays",
+        "sleep_accuracy",
+        "price_value_perception"
       ]
     },
     {
@@ -5219,17 +5229,6 @@
       "subcategory_tags": [
         "data_sync_delays",
         "support_resolution_quality"
-      ]
-    },
-    {
-      "review_id": "14452213935",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-08-20T13:36:37-07:00",
-      "text": "This app is trash. Purchased the Life membership. Signed into the app. It didn’t recognize my membership. Wouldn’t connect to Bluetooth. Literal trash. If I could give it no stars, I would. You know what was easy though? Giving them my CC info. They have that squared away. Zero stars. Refund requested.",
-      "subcategory_tags": [
-        "onboarding_pairing",
-        "billing_disputes"
       ]
     }
   ],
@@ -5920,6 +5919,18 @@
       ]
     },
     {
+      "review_id": "14904677277",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-12T10:23:12-07:00",
+      "text": "I have had this app for 3 years and will definitely not be renewing membership. The lag time to load data is pathetic. Even with Bluetooth on all day I will open the app and it will be 5 hr behind. In the motor takes forever to process sleep. It feels like old clunky tech and wouldn’t be surprised if this brand fails in the next couple years.",
+      "subcategory_tags": [
+        "data_sync_delays",
+        "sleep_accuracy",
+        "price_value_perception"
+      ]
+    },
+    {
       "review_id": "14894768646",
       "source": "app_store",
       "rating": 1,
@@ -6241,17 +6252,6 @@
       "text": "I generally like my whoop. I bought one of the leather bands so it looks a  lot cuter with everyday clothes, but it has a hard time staying connected. I take it off to shower and the occasional pool or beach days in the summer and even though I follow all the steps to make sure it’s connected it’s not. I’ve gotten a few incorrect or missing readings. Which isn’t the end of the world but begs the question why wear it?",
       "subcategory_tags": [
         "ongoing_disconnects",
-        "data_sync_delays"
-      ]
-    },
-    {
-      "review_id": "f92d0be2-d5b2-43dc-9fa9-9968e42d581d",
-      "source": "google_play",
-      "rating": 3,
-      "date": "2026-07-21T06:25:33",
-      "text": "frustrating seems to take more than 30 minutes to process sleep 2 or 3 times a week. WHOOP : invest in more server capacity !",
-      "subcategory_tags": [
-        "sleep_accuracy",
         "data_sync_delays"
       ]
     }
@@ -8093,6 +8093,18 @@
       ]
     },
     {
+      "review_id": "14905083340",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-12T12:34:59-07:00",
+      "text": "I’ve been a user for over a year now and the AI wa slowly getting better. I can screenshot workouts on the Ladder app and upload to whoop. Over the past year it has been getting better and better at reading the workouts. BUT in the last two months for some reason it can’t read them. It can take you 10 minutes to explain to whoop what they are. I’ve submitted two support tickets to customer support and only get back generic responses. There really is not customer support with whoop. You are on your own.",
+      "subcategory_tags": [
+        "ai_reliability_bugs",
+        "support_responsiveness",
+        "support_resolution_quality"
+      ]
+    },
+    {
       "review_id": "14887985922",
       "source": "app_store",
       "rating": 2,
@@ -8406,17 +8418,6 @@
         "missing_activity_types",
         "ai_reliability_bugs"
       ]
-    },
-    {
-      "review_id": "52bab830-5370-4096-bb7b-60c3f2402984",
-      "source": "google_play",
-      "rating": 5,
-      "date": "2026-10-13T13:21:29+00:00",
-      "text": "I love that it helps me hold myself accountable. It's pretty intuitive but sometimes loses track of what it should already know. If I ask, it finds it. I don't like that it just keeps asking questions until I just stop answering. It's like that convo you can't end without it being awkward. Just say, We have a plan. Have a great day. But I love being more aware of my health and choices every day. Especially sleep.",
-      "subcategory_tags": [
-        "ai_reliability_bugs",
-        "sleep_satisfaction"
-      ]
     }
   ],
   "ai_reliability_bugs": [
@@ -8432,6 +8433,18 @@
         "ai_reliability_bugs",
         "redesign_regression",
         "personalization_use_case_fit"
+      ]
+    },
+    {
+      "review_id": "14905083340",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-12T12:34:59-07:00",
+      "text": "I’ve been a user for over a year now and the AI wa slowly getting better. I can screenshot workouts on the Ladder app and upload to whoop. Over the past year it has been getting better and better at reading the workouts. BUT in the last two months for some reason it can’t read them. It can take you 10 minutes to explain to whoop what they are. I’ve submitted two support tickets to customer support and only get back generic responses. There really is not customer support with whoop. You are on your own.",
+      "subcategory_tags": [
+        "ai_reliability_bugs",
+        "support_responsiveness",
+        "support_resolution_quality"
       ]
     },
     {
@@ -8755,16 +8768,6 @@
         "comfort_fit",
         "billing_disputes",
         "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "14471190075",
-      "source": "app_store",
-      "rating": 4,
-      "date": "2026-08-25T10:39:00-07:00",
-      "text": "It’s great does a good job, but I wish the AI was a little more aware on my workouts and plans we discussed and executed together. Kind of just does its own unless I remind it. Other than that it’s good",
-      "subcategory_tags": [
-        "ai_reliability_bugs"
       ]
     }
   ],
@@ -9441,6 +9444,18 @@
   ],
   "customer_support": [
     {
+      "review_id": "14905083340",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-12T12:34:59-07:00",
+      "text": "I’ve been a user for over a year now and the AI wa slowly getting better. I can screenshot workouts on the Ladder app and upload to whoop. Over the past year it has been getting better and better at reading the workouts. BUT in the last two months for some reason it can’t read them. It can take you 10 minutes to explain to whoop what they are. I’ve submitted two support tickets to customer support and only get back generic responses. There really is not customer support with whoop. You are on your own.",
+      "subcategory_tags": [
+        "ai_reliability_bugs",
+        "support_responsiveness",
+        "support_resolution_quality"
+      ]
+    },
+    {
       "review_id": "c4464bbe-cb79-4525-9bc7-f64b06d2ba48",
       "source": "google_play",
       "rating": 1,
@@ -9787,23 +9802,21 @@
         "billing_disputes",
         "ai_only_support_channel"
       ]
-    },
-    {
-      "review_id": "2f4e903c-4631-4609-b7e5-c3c4add428ac",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-09-27T23:02:27+00:00",
-      "text": "problematic tracking, constant off body errors, have been back and forth with customer service for days on two occasions with no resolution found, they will not provide any further assistance and I am now paying another 8 months of subscription for nothing but a paper weight, extremely disappointed with this company especially how big they are.",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "data_sync_delays",
-        "support_responsiveness",
-        "support_resolution_quality",
-        "billing_disputes"
-      ]
     }
   ],
   "support_responsiveness": [
+    {
+      "review_id": "14905083340",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-12T12:34:59-07:00",
+      "text": "I’ve been a user for over a year now and the AI wa slowly getting better. I can screenshot workouts on the Ladder app and upload to whoop. Over the past year it has been getting better and better at reading the workouts. BUT in the last two months for some reason it can’t read them. It can take you 10 minutes to explain to whoop what they are. I’ve submitted two support tickets to customer support and only get back generic responses. There really is not customer support with whoop. You are on your own.",
+      "subcategory_tags": [
+        "ai_reliability_bugs",
+        "support_responsiveness",
+        "support_resolution_quality"
+      ]
+    },
     {
       "review_id": "14882679356",
       "source": "app_store",
@@ -10147,20 +10160,21 @@
         "support_resolution_quality",
         "missing_metrics"
       ]
-    },
-    {
-      "review_id": "14249360457",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-07-01T05:52:19-07:00",
-      "text": "Watch out if you need customer service help because your device doesn’t work correctly… as a life member I’d assume good support but nope.",
-      "subcategory_tags": [
-        "support_responsiveness",
-        "support_resolution_quality"
-      ]
     }
   ],
   "support_resolution_quality": [
+    {
+      "review_id": "14905083340",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-12T12:34:59-07:00",
+      "text": "I’ve been a user for over a year now and the AI wa slowly getting better. I can screenshot workouts on the Ladder app and upload to whoop. Over the past year it has been getting better and better at reading the workouts. BUT in the last two months for some reason it can’t read them. It can take you 10 minutes to explain to whoop what they are. I’ve submitted two support tickets to customer support and only get back generic responses. There really is not customer support with whoop. You are on your own.",
+      "subcategory_tags": [
+        "ai_reliability_bugs",
+        "support_responsiveness",
+        "support_resolution_quality"
+      ]
+    },
     {
       "review_id": "c4464bbe-cb79-4525-9bc7-f64b06d2ba48",
       "source": "google_play",
@@ -10513,17 +10527,6 @@
       "text": "It used to label activities correctly after detecting them. Now it doesn’t. Support staff doesn’t seem to care after going back and fourth in the issue.",
       "subcategory_tags": [
         "activity_detection",
-        "support_resolution_quality"
-      ]
-    },
-    {
-      "review_id": "14440734521",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-08-17T17:07:58-07:00",
-      "text": "I fought tooth and nail to get a replacement sensor. I uninstalled the app as instructed and reinstalled and now it’s working worse than before. Won’t save logged activities. My device has worked great, it’s THEIR APP and THEIR customer service, just ask to escalate up til you find someone who won’t put the accountability on you.",
-      "subcategory_tags": [
-        "crashes_freezes",
         "support_resolution_quality"
       ]
     }

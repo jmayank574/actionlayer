@@ -1,5 +1,18 @@
 [
   {
+    "review_id": "c327cc83-c14f-4a53-8a9d-cb6625da49b6",
+    "source": "google_play",
+    "rating": 5,
+    "date": "2026-12-14T13:35:44+00:00",
+    "text": "This app allows you to see and evaluate behaviors you may take as natural without realizing its impact on your body, rest and recovery processes. it's a wonderful tool to help you shape your future and modify your actions to achieve a better health. I definitely recommend it 100%. 😉",
+    "parent_category_tags": [
+      "nan"
+    ],
+    "subcategory_tags": [
+      "nan"
+    ]
+  },
+  {
     "review_id": "7f3331e7-2183-491f-abc7-e720c92f7931",
     "source": "google_play",
     "rating": 1,
@@ -10,6 +23,21 @@
     ],
     "subcategory_tags": [
       "price_value_perception"
+    ]
+  },
+  {
+    "review_id": "14909293840",
+    "source": "app_store",
+    "rating": 1,
+    "date": "2026-12-13T12:47:37-07:00",
+    "text": "The accessories for Trial is different ( band is cheap and comes with wired charger ) and won’t get replaced with original quality material if you switch to paid subscription.",
+    "parent_category_tags": [
+      "pricing_billing",
+      "hardware_wearability"
+    ],
+    "subcategory_tags": [
+      "plan_trial_structure",
+      "build_quality_perception"
     ]
   },
   {
@@ -57,6 +85,40 @@
       "ai_reliability_bugs",
       "redesign_regression",
       "personalization_use_case_fit"
+    ]
+  },
+  {
+    "review_id": "14905083340",
+    "source": "app_store",
+    "rating": 3,
+    "date": "2026-12-12T12:34:59-07:00",
+    "text": "I’ve been a user for over a year now and the AI wa slowly getting better. I can screenshot workouts on the Ladder app and upload to whoop. Over the past year it has been getting better and better at reading the workouts. BUT in the last two months for some reason it can’t read them. It can take you 10 minutes to explain to whoop what they are. I’ve submitted two support tickets to customer support and only get back generic responses. There really is not customer support with whoop. You are on your own.",
+    "parent_category_tags": [
+      "ai_coach",
+      "customer_support",
+      "customer_support"
+    ],
+    "subcategory_tags": [
+      "ai_reliability_bugs",
+      "support_responsiveness",
+      "support_resolution_quality"
+    ]
+  },
+  {
+    "review_id": "14904677277",
+    "source": "app_store",
+    "rating": 1,
+    "date": "2026-12-12T10:23:12-07:00",
+    "text": "I have had this app for 3 years and will definitely not be renewing membership. The lag time to load data is pathetic. Even with Bluetooth on all day I will open the app and it will be 5 hr behind. In the motor takes forever to process sleep. It feels like old clunky tech and wouldn’t be surprised if this brand fails in the next couple years.",
+    "parent_category_tags": [
+      "sync_connectivity",
+      "sleep_tracking",
+      "pricing_billing"
+    ],
+    "subcategory_tags": [
+      "data_sync_delays",
+      "sleep_accuracy",
+      "price_value_perception"
     ]
   },
   {
