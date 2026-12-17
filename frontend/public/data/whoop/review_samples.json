@@ -6258,6 +6258,16 @@
   ],
   "data_accuracy": [
     {
+      "review_id": "8ceba157-d60f-439a-a221-ef24052c4032",
+      "source": "google_play",
+      "rating": 2,
+      "date": "2026-12-16T07:49:54+00:00",
+      "text": "it bugs doesn't c9llect performance accurately",
+      "subcategory_tags": [
+        "metric_accuracy"
+      ]
+    },
+    {
       "review_id": "261696b1-97a2-4bd8-88ed-90330f3d2a0e",
       "source": "google_play",
       "rating": 4,
@@ -6601,21 +6611,19 @@
         "metric_accuracy",
         "sleep_satisfaction"
       ]
-    },
-    {
-      "review_id": "14733709530",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-10-31T06:34:08-07:00",
-      "text": "If you want a tracker for calorie counting, steps and overall activity, this is not the device for you. I have used a health tracker for years and this is the worst. The information is inaccurate on a regular basis. The only thing I find it is useful for is tracking sleep but the device is very expensive to be so inaccurate on everything else.",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "sleep_satisfaction",
-        "price_value_perception"
-      ]
     }
   ],
   "metric_accuracy": [
+    {
+      "review_id": "8ceba157-d60f-439a-a221-ef24052c4032",
+      "source": "google_play",
+      "rating": 2,
+      "date": "2026-12-16T07:49:54+00:00",
+      "text": "it bugs doesn't c9llect performance accurately",
+      "subcategory_tags": [
+        "metric_accuracy"
+      ]
+    },
     {
       "review_id": "261696b1-97a2-4bd8-88ed-90330f3d2a0e",
       "source": "google_play",
@@ -6954,19 +6962,6 @@
         "sleep_accuracy",
         "metric_accuracy",
         "data_sync_delays"
-      ]
-    },
-    {
-      "review_id": "b977b702-19c0-4648-ac69-9800c548d47c",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2026-10-24T19:11:44+00:00",
-      "text": "★★☆☆☆ After nearly a year with WHOOP, I'm disappointed. Before CPAP, it frequently recorded only 1–2 hours of sleep or missed entire nights. Step counts were inaccurate compared with a pedometer and treadmill. Heart rate was 12 bpm above manual checks, and resting HR was often 10–15 bpm above my Sleep Number bed. Its recovery algorithm doesn't adequately account for sleep disorders or individual circumstances. For the subscription price, I expect more reliable measurements.",
-      "subcategory_tags": [
-        "sleep_accuracy",
-        "metric_accuracy",
-        "personalization_use_case_fit",
-        "price_value_perception"
       ]
     }
   ],
@@ -8079,6 +8074,16 @@
   ],
   "ai_coach": [
     {
+      "review_id": "14915656845",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-12-15T03:53:19-07:00",
+      "text": "I love my app and whoop so much. It's reliable and the ai feature is great.",
+      "subcategory_tags": [
+        "ai_positive_reception"
+      ]
+    },
+    {
       "review_id": "14911562474",
       "source": "app_store",
       "rating": 4,
@@ -8407,16 +8412,6 @@
       "subcategory_tags": [
         "redesign_regression",
         "ai_reliability_bugs"
-      ]
-    },
-    {
-      "review_id": "14669595485",
-      "source": "app_store",
-      "rating": 5,
-      "date": "2026-10-15T06:47:38-07:00",
-      "text": "Love checking my stats, and my whoop coach helps a lot",
-      "subcategory_tags": [
-        "ai_positive_reception"
       ]
     }
   ],
@@ -9111,6 +9106,16 @@
   ],
   "ai_positive_reception": [
     {
+      "review_id": "14915656845",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-12-15T03:53:19-07:00",
+      "text": "I love my app and whoop so much. It's reliable and the ai feature is great.",
+      "subcategory_tags": [
+        "ai_positive_reception"
+      ]
+    },
+    {
       "review_id": "14876658700",
       "source": "app_store",
       "rating": 5,
@@ -9424,18 +9429,6 @@
       "subcategory_tags": [
         "third_party_integration",
         "ai_positive_reception"
-      ]
-    },
-    {
-      "review_id": "14310462269",
-      "source": "app_store",
-      "rating": 5,
-      "date": "2026-07-16T07:42:27-07:00",
-      "text": "I discovered WHOOP from Chris Williamson’s Modern Wisdom podcast. I had been wanting to get more serious and precise with my fitness. I played a general amount of basketball and ate a general amount of food and had a general idea of my sleep quality. However, ever since I purchased WHOOP, my Fitness and my Health at large has probably doubled. It allows me to be extremely precise in the amount of calories I’m burning which means that I can diet correctly. Its guidance in the realm of sleep is unparalleled, and I love the strength-trainer that it offers - where you can create or have it create you a custom workout according to your goals (and I work at lifetime fitness and I’ve had Personal trainers look over my program and they had no critiques). The AI on WHOOP is also super beneficial and it’s always there if you have questions about bedtime or eating certain things or what you should be doing throughout your day. GET THE WHOOP. The best part is I still have the 4.0! So trust me, I’ll be upgrading to the 5.0 soon.",
-      "subcategory_tags": [
-        "sleep_satisfaction",
-        "ai_positive_reception",
-        "feature_ui_friction"
       ]
     }
   ],

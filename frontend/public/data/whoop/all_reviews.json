@@ -1,5 +1,44 @@
 [
   {
+    "review_id": "14920073805",
+    "source": "app_store",
+    "rating": 5,
+    "date": "2026-12-16T05:05:42-07:00",
+    "text": "Really helped me organize my life. Track the things that are important to me. No guessing game",
+    "parent_category_tags": [
+      "nan"
+    ],
+    "subcategory_tags": [
+      "nan"
+    ]
+  },
+  {
+    "review_id": "8ceba157-d60f-439a-a221-ef24052c4032",
+    "source": "google_play",
+    "rating": 2,
+    "date": "2026-12-16T07:49:54+00:00",
+    "text": "it bugs doesn't c9llect performance accurately",
+    "parent_category_tags": [
+      "data_accuracy"
+    ],
+    "subcategory_tags": [
+      "metric_accuracy"
+    ]
+  },
+  {
+    "review_id": "14915656845",
+    "source": "app_store",
+    "rating": 5,
+    "date": "2026-12-15T03:53:19-07:00",
+    "text": "I love my app and whoop so much. It's reliable and the ai feature is great.",
+    "parent_category_tags": [
+      "ai_coach"
+    ],
+    "subcategory_tags": [
+      "ai_positive_reception"
+    ]
+  },
+  {
     "review_id": "14912758912",
     "source": "app_store",
     "rating": 3,
