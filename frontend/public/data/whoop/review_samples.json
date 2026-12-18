@@ -1,6 +1,18 @@
 {
   "pricing_billing": [
     {
+      "review_id": "da9d176f-256d-43fd-acad-3d6ce4201bef",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-16T19:33:07+00:00",
+      "text": "Such a waste of money if you don't sleep normal hours or take naps! not registering daytime sleep (like, today, when I went to sleep at 1pm and woke up at 9pm) it's literally saying \"No sleep registered for 24h....\" and when I try to enter manually it gives error and says \"try again later\" endlessly..... :///",
+      "subcategory_tags": [
+        "sleep_accuracy",
+        "price_value_perception",
+        "crashes_freezes"
+      ]
+    },
+    {
       "review_id": "7f3331e7-2183-491f-abc7-e720c92f7931",
       "source": "google_play",
       "rating": 1,
@@ -332,19 +344,21 @@
         "ai_autonomy",
         "feature_ui_friction"
       ]
-    },
-    {
-      "review_id": "8b42f78d-f4b8-47f0-82b8-7d3590175c5f",
-      "source": "google_play",
-      "rating": 5,
-      "date": "2026-11-19T13:53:55+00:00",
-      "text": "I tried a Garmin and the Hume band 2.0. whoop is the best one. hume band gave me a hard time. igniredme abd is not giving my money back.",
-      "subcategory_tags": [
-        "billing_disputes"
-      ]
     }
   ],
   "price_value_perception": [
+    {
+      "review_id": "da9d176f-256d-43fd-acad-3d6ce4201bef",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-16T19:33:07+00:00",
+      "text": "Such a waste of money if you don't sleep normal hours or take naps! not registering daytime sleep (like, today, when I went to sleep at 1pm and woke up at 9pm) it's literally saying \"No sleep registered for 24h....\" and when I try to enter manually it gives error and says \"try again later\" endlessly..... :///",
+      "subcategory_tags": [
+        "sleep_accuracy",
+        "price_value_perception",
+        "crashes_freezes"
+      ]
+    },
     {
       "review_id": "7f3331e7-2183-491f-abc7-e720c92f7931",
       "source": "google_play",
@@ -682,18 +696,6 @@
         "price_value_perception",
         "metric_accuracy",
         "build_quality_perception"
-      ]
-    },
-    {
-      "review_id": "6f1c869c-2017-4c25-b05c-cd4b00b3bc28",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2026-11-07T10:14:00+00:00",
-      "text": "Several display issues and highly inaccurate estimates. This is marketed as a high-end product, but it falls well short of expectations. Not worth the price.",
-      "subcategory_tags": [
-        "device_rendering_bugs",
-        "metric_accuracy",
-        "price_value_perception"
       ]
     }
   ],
@@ -1742,6 +1744,18 @@
   ],
   "sleep_tracking": [
     {
+      "review_id": "da9d176f-256d-43fd-acad-3d6ce4201bef",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-16T19:33:07+00:00",
+      "text": "Such a waste of money if you don't sleep normal hours or take naps! not registering daytime sleep (like, today, when I went to sleep at 1pm and woke up at 9pm) it's literally saying \"No sleep registered for 24h....\" and when I try to enter manually it gives error and says \"try again later\" endlessly..... :///",
+      "subcategory_tags": [
+        "sleep_accuracy",
+        "price_value_perception",
+        "crashes_freezes"
+      ]
+    },
+    {
       "review_id": "14904677277",
       "source": "app_store",
       "rating": 1,
@@ -2067,21 +2081,21 @@
       "subcategory_tags": [
         "sleep_satisfaction"
       ]
-    },
-    {
-      "review_id": "14722102564",
-      "source": "app_store",
-      "rating": 2,
-      "date": "2026-10-28T08:18:52-07:00",
-      "text": "Feedback seems to be on a roulette wheel. Days I have no sleep it tells me how great my recovery was. A relaxing day tells me I was the highest stress ever. Extra sleep and it shows me less. Regularly wear and tells me it’s off body.",
-      "subcategory_tags": [
-        "sleep_accuracy",
-        "metric_accuracy",
-        "data_sync_delays"
-      ]
     }
   ],
   "sleep_accuracy": [
+    {
+      "review_id": "da9d176f-256d-43fd-acad-3d6ce4201bef",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-16T19:33:07+00:00",
+      "text": "Such a waste of money if you don't sleep normal hours or take naps! not registering daytime sleep (like, today, when I went to sleep at 1pm and woke up at 9pm) it's literally saying \"No sleep registered for 24h....\" and when I try to enter manually it gives error and says \"try again later\" endlessly..... :///",
+      "subcategory_tags": [
+        "sleep_accuracy",
+        "price_value_perception",
+        "crashes_freezes"
+      ]
+    },
     {
       "review_id": "14904677277",
       "source": "app_store",
@@ -2420,20 +2434,6 @@
       "text": "Been wearing since the beginning of this year and time and time again the whoop will advise me of needing more sleep (length)",
       "subcategory_tags": [
         "sleep_accuracy"
-      ]
-    },
-    {
-      "review_id": "14519069277",
-      "source": "app_store",
-      "rating": 3,
-      "date": "2026-09-06T14:17:04-07:00",
-      "text": "I tried whoop for 6months. I found the actual hardware to be uncomfortable on my wrist. I found the sports band that was $50 to work, but it broke within the 6months. I initially like the tracking bout found that at least 20% of the time it was inaccurate - saying I only got 4hrs of sleep, then took a 3hr nap staring at 2am, or would cut off work outs. Then I would have to manually fix things. I ultimately think the app was pretty good, but combined with the cheap hardware I think this is 3 stars.",
-      "subcategory_tags": [
-        "comfort_fit",
-        "strap_clasp_durability",
-        "sleep_accuracy",
-        "activity_detection",
-        "build_quality_perception"
       ]
     }
   ],
@@ -6258,6 +6258,17 @@
   ],
   "data_accuracy": [
     {
+      "review_id": "d038ebec-fef5-4f60-9ab1-e19d334773d2",
+      "source": "google_play",
+      "rating": 3,
+      "date": "2026-12-17T03:14:13+00:00",
+      "text": "its a great app but has one glaring issue with the auto detect that I dont understand why the ai cant seem to solve. it keeps detecting my job as power lifting and no matter what I do I have to manually change every single one sometimes theres 10 in a day and I dont understand why you cant tell the ai to automatically change powerlifting to manual labor or to clock everything in a time window as x 5 stars if you can fix this",
+      "subcategory_tags": [
+        "activity_detection",
+        "ai_reliability_bugs"
+      ]
+    },
+    {
       "review_id": "8ceba157-d60f-439a-a221-ef24052c4032",
       "source": "google_play",
       "rating": 2,
@@ -6599,17 +6610,6 @@
         "activity_detection",
         "data_sync_delays",
         "support_resolution_quality"
-      ]
-    },
-    {
-      "review_id": "14749820230",
-      "source": "app_store",
-      "rating": 3,
-      "date": "2026-11-04T05:52:11-07:00",
-      "text": "I absolutely love it when it works. It’s very inconsistent with tracking heart rate during workouts. I can do a set of kettlebell swings and my heart rate will read in the 120s or 130s. I can increase the weight and perform the same amount of reps and it will read that my heart rate is in the 90s. The band is positioned in the exact same place so makes no sense. The sleep tracker seems to be consistent.",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "sleep_satisfaction"
       ]
     }
   ],
@@ -6967,6 +6967,17 @@
   ],
   "activity_detection": [
     {
+      "review_id": "d038ebec-fef5-4f60-9ab1-e19d334773d2",
+      "source": "google_play",
+      "rating": 3,
+      "date": "2026-12-17T03:14:13+00:00",
+      "text": "its a great app but has one glaring issue with the auto detect that I dont understand why the ai cant seem to solve. it keeps detecting my job as power lifting and no matter what I do I have to manually change every single one sometimes theres 10 in a day and I dont understand why you cant tell the ai to automatically change powerlifting to manual labor or to clock everything in a time window as x 5 stars if you can fix this",
+      "subcategory_tags": [
+        "activity_detection",
+        "ai_reliability_bugs"
+      ]
+    },
+    {
       "review_id": "14875342183",
       "source": "app_store",
       "rating": 3,
@@ -7313,17 +7324,6 @@
         "sleep_accuracy",
         "activity_detection",
         "metric_accuracy"
-      ]
-    },
-    {
-      "review_id": "4f9523d0-4d48-4251-bc81-9025f9ca8482",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-08-05T04:45:46",
-      "text": "useless. most of my activities don't show results because the sensor stops working. when it works, 1h intense runs shows less strain than 10 minute slow walk. uselss",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "activity_detection"
       ]
     }
   ],
@@ -8074,6 +8074,17 @@
   ],
   "ai_coach": [
     {
+      "review_id": "d038ebec-fef5-4f60-9ab1-e19d334773d2",
+      "source": "google_play",
+      "rating": 3,
+      "date": "2026-12-17T03:14:13+00:00",
+      "text": "its a great app but has one glaring issue with the auto detect that I dont understand why the ai cant seem to solve. it keeps detecting my job as power lifting and no matter what I do I have to manually change every single one sometimes theres 10 in a day and I dont understand why you cant tell the ai to automatically change powerlifting to manual labor or to clock everything in a time window as x 5 stars if you can fix this",
+      "subcategory_tags": [
+        "activity_detection",
+        "ai_reliability_bugs"
+      ]
+    },
+    {
       "review_id": "14915656845",
       "source": "app_store",
       "rating": 5,
@@ -8402,20 +8413,20 @@
       "subcategory_tags": [
         "ai_positive_reception"
       ]
-    },
-    {
-      "review_id": "14705718569",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-10-24T07:43:42-07:00",
-      "text": "Seems like there’s some good functionality in here somewhere, but the app is impossible to navigate and the AI can’t create anything that it’s supposed to. It says it will create workouts for you and then it never does and you’ll have to enter them manually. just really, really impossible to navigate",
-      "subcategory_tags": [
-        "redesign_regression",
-        "ai_reliability_bugs"
-      ]
     }
   ],
   "ai_reliability_bugs": [
+    {
+      "review_id": "d038ebec-fef5-4f60-9ab1-e19d334773d2",
+      "source": "google_play",
+      "rating": 3,
+      "date": "2026-12-17T03:14:13+00:00",
+      "text": "its a great app but has one glaring issue with the auto detect that I dont understand why the ai cant seem to solve. it keeps detecting my job as power lifting and no matter what I do I have to manually change every single one sometimes theres 10 in a day and I dont understand why you cant tell the ai to automatically change powerlifting to manual labor or to clock everything in a time window as x 5 stars if you can fix this",
+      "subcategory_tags": [
+        "activity_detection",
+        "ai_reliability_bugs"
+      ]
+    },
     {
       "review_id": "14911562474",
       "source": "app_store",
@@ -8748,18 +8759,6 @@
       "subcategory_tags": [
         "ai_reliability_bugs",
         "sleep_accuracy"
-      ]
-    },
-    {
-      "review_id": "92e7e263-3ef5-4d26-91d8-9c5f7283a212",
-      "source": "google_play",
-      "rating": 3,
-      "date": "2026-09-04T20:03:32+00:00",
-      "text": "The software is very unrefined and often lags heavily. It either runs slowly or doesn't work at all. The AI leaves much to be desired: first, it makes mistakes, and second, it processes information very slowly. I am 60 years old with a specific medical history and health issues. Nevertheless, the app stubbornly requires me to reach a strain level of 18.6, even though I started using WHOOP only two weeks ago.",
-      "subcategory_tags": [
-        "crashes_freezes",
-        "ai_reliability_bugs",
-        "personalization_use_case_fit"
       ]
     }
   ],
@@ -11224,6 +11223,18 @@
   ],
   "app_stability": [
     {
+      "review_id": "da9d176f-256d-43fd-acad-3d6ce4201bef",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-16T19:33:07+00:00",
+      "text": "Such a waste of money if you don't sleep normal hours or take naps! not registering daytime sleep (like, today, when I went to sleep at 1pm and woke up at 9pm) it's literally saying \"No sleep registered for 24h....\" and when I try to enter manually it gives error and says \"try again later\" endlessly..... :///",
+      "subcategory_tags": [
+        "sleep_accuracy",
+        "price_value_perception",
+        "crashes_freezes"
+      ]
+    },
+    {
       "review_id": "14912758912",
       "source": "app_store",
       "rating": 3,
@@ -11551,19 +11562,21 @@
         "crashes_freezes",
         "support_resolution_quality"
       ]
-    },
-    {
-      "review_id": "14423846196",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-08-13T12:09:52-07:00",
-      "text": "I started an activity on Whoop this morning. After finishing, as usual I was going to stop the activity. There was no activity on my app. However, I could see that at the top of my phone the timer was still on. I tried everything. In the end, I manually uploaded the activity. The timer was still running at the top of phone though. I ended shutting off my phone and restarting to try and get rid of it.",
-      "subcategory_tags": [
-        "crashes_freezes"
-      ]
     }
   ],
   "crashes_freezes": [
+    {
+      "review_id": "da9d176f-256d-43fd-acad-3d6ce4201bef",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-16T19:33:07+00:00",
+      "text": "Such a waste of money if you don't sleep normal hours or take naps! not registering daytime sleep (like, today, when I went to sleep at 1pm and woke up at 9pm) it's literally saying \"No sleep registered for 24h....\" and when I try to enter manually it gives error and says \"try again later\" endlessly..... :///",
+      "subcategory_tags": [
+        "sleep_accuracy",
+        "price_value_perception",
+        "crashes_freezes"
+      ]
+    },
     {
       "review_id": "14912758912",
       "source": "app_store",
@@ -11889,18 +11902,6 @@
         "activity_detection",
         "support_responsiveness",
         "crashes_freezes"
-      ]
-    },
-    {
-      "review_id": "45d54263-92f7-4249-aa6e-85d24be3cc50",
-      "source": "google_play",
-      "rating": 5,
-      "date": "2026-08-01T07:25:19",
-      "text": "Latest bug with Strength Trainer resetting current set when the app goes to background - awful. Also, the small convenient notification widget now disappeared and replaced with a useless \"Workout in progress\" notification when running in the background. Please fix this vibecode.",
-      "subcategory_tags": [
-        "feature_ui_friction",
-        "crashes_freezes",
-        "notification_community_issues"
       ]
     }
   ],

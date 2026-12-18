@@ -1,5 +1,37 @@
 [
   {
+    "review_id": "d038ebec-fef5-4f60-9ab1-e19d334773d2",
+    "source": "google_play",
+    "rating": 3,
+    "date": "2026-12-17T03:14:13+00:00",
+    "text": "its a great app but has one glaring issue with the auto detect that I dont understand why the ai cant seem to solve. it keeps detecting my job as power lifting and no matter what I do I have to manually change every single one sometimes theres 10 in a day and I dont understand why you cant tell the ai to automatically change powerlifting to manual labor or to clock everything in a time window as x 5 stars if you can fix this",
+    "parent_category_tags": [
+      "data_accuracy",
+      "ai_coach"
+    ],
+    "subcategory_tags": [
+      "activity_detection",
+      "ai_reliability_bugs"
+    ]
+  },
+  {
+    "review_id": "da9d176f-256d-43fd-acad-3d6ce4201bef",
+    "source": "google_play",
+    "rating": 1,
+    "date": "2026-12-16T19:33:07+00:00",
+    "text": "Such a waste of money if you don't sleep normal hours or take naps! not registering daytime sleep (like, today, when I went to sleep at 1pm and woke up at 9pm) it's literally saying \"No sleep registered for 24h....\" and when I try to enter manually it gives error and says \"try again later\" endlessly..... :///",
+    "parent_category_tags": [
+      "sleep_tracking",
+      "pricing_billing",
+      "app_stability"
+    ],
+    "subcategory_tags": [
+      "sleep_accuracy",
+      "price_value_perception",
+      "crashes_freezes"
+    ]
+  },
+  {
     "review_id": "14920073805",
     "source": "app_store",
     "rating": 5,
