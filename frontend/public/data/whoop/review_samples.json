@@ -4884,6 +4884,16 @@
   ],
   "sync_connectivity": [
     {
+      "review_id": "315d0398-b6e6-445a-98c4-7f8225fff3bd",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-18T08:12:16+00:00",
+      "text": "data syncing has been awful recently",
+      "subcategory_tags": [
+        "data_sync_delays"
+      ]
+    },
+    {
       "review_id": "d0cce53e-831d-4471-94e3-b0713ff20fc4",
       "source": "google_play",
       "rating": 2,
@@ -5218,17 +5228,6 @@
       "text": "Always disconnect when phone is flight mood off",
       "subcategory_tags": [
         "ongoing_disconnects"
-      ]
-    },
-    {
-      "review_id": "14485637035",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-08-29T04:38:07-07:00",
-      "text": "I’ve lost 2 sets of workout data in the last 3 weeks. It was certainly taking the data in and measuring while I was working out. And even registered strain. Whoop people can’t figure it out.  I’ve had one for over a year now, so I’m not new to it.  The whole point of this thing is to measure your workouts and it’s stopped being consistent. Caveat emptor",
-      "subcategory_tags": [
-        "data_sync_delays",
-        "support_resolution_quality"
       ]
     }
   ],
@@ -5905,6 +5904,16 @@
   ],
   "data_sync_delays": [
     {
+      "review_id": "315d0398-b6e6-445a-98c4-7f8225fff3bd",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-18T08:12:16+00:00",
+      "text": "data syncing has been awful recently",
+      "subcategory_tags": [
+        "data_sync_delays"
+      ]
+    },
+    {
       "review_id": "d0cce53e-831d-4471-94e3-b0713ff20fc4",
       "source": "google_play",
       "rating": 2,
@@ -6242,17 +6251,6 @@
         "ongoing_disconnects",
         "activity_detection",
         "feature_ui_friction"
-      ]
-    },
-    {
-      "review_id": "14346282073",
-      "source": "app_store",
-      "rating": 4,
-      "date": "2026-07-25T05:35:38-07:00",
-      "text": "I generally like my whoop. I bought one of the leather bands so it looks a  lot cuter with everyday clothes, but it has a hard time staying connected. I take it off to shower and the occasional pool or beach days in the summer and even though I follow all the steps to make sure it’s connected it’s not. I’ve gotten a few incorrect or missing readings. Which isn’t the end of the world but begs the question why wear it?",
-      "subcategory_tags": [
-        "ongoing_disconnects",
-        "data_sync_delays"
       ]
     }
   ],

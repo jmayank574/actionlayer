@@ -1,5 +1,31 @@
 [
   {
+    "review_id": "315d0398-b6e6-445a-98c4-7f8225fff3bd",
+    "source": "google_play",
+    "rating": 1,
+    "date": "2026-12-18T08:12:16+00:00",
+    "text": "data syncing has been awful recently",
+    "parent_category_tags": [
+      "sync_connectivity"
+    ],
+    "subcategory_tags": [
+      "data_sync_delays"
+    ]
+  },
+  {
+    "review_id": "14924027148",
+    "source": "app_store",
+    "rating": 5,
+    "date": "2026-12-17T04:17:20-07:00",
+    "text": "Whoop has changed almost everything about my sleep exercise, diet, and daily habits. The app is a place that you can get lost in your fitness and your health. I can’t at this moment imagine a more productive and effective way to spend on your health.",
+    "parent_category_tags": [
+      "nan"
+    ],
+    "subcategory_tags": [
+      "nan"
+    ]
+  },
+  {
     "review_id": "d038ebec-fef5-4f60-9ab1-e19d334773d2",
     "source": "google_play",
     "rating": 3,
