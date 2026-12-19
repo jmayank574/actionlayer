@@ -1,13 +1,13 @@
 # WHOOP review dataset
 
-Generated 2026-12-18T18:00:07.118123
+Generated 2026-12-19T17:29:31.649807
 
 Every row below came from a live Google Play or Apple App Store response — nothing in this dataset is model-generated, inferred, or backfilled. Counts reflect exactly what each source returned.
 
 ## Since last pull
 
 - New reviews: **2**
-- Edited since last seen: 0
+- Edited since last seen: 2
 - Returned again, unchanged: 3479
 - Carried over from a prior pull (not returned this time, e.g. aged out of Apple's ~500-review RSS window): 456
 
@@ -15,24 +15,24 @@ Every row below came from a live Google Play or Apple App Store response — not
 
 ### google_play
 
-- Total reviews: **3055**
-- Date range: 2017-08-25T20:34:31 to 2026-12-17T03:14:13
-- Rating distribution: 1★: 1141 | 2★: 383 | 3★: 347 | 4★: 287 | 5★: 897
-- Average review length: 37.7 words
+- Total reviews: **3056**
+- Date range: 2017-08-25T20:34:31 to 2026-12-18T14:00:47
+- Rating distribution: 1★: 1142 | 2★: 383 | 3★: 347 | 4★: 287 | 5★: 897
+- Average review length: 37.6 words
 
 ### app_store
 
-- Total reviews: **882**
-- Date range: 2025-11-17T19:06:49 to 2026-12-16T05:05:42
-- Rating distribution: 1★: 257 | 2★: 78 | 3★: 87 | 4★: 84 | 5★: 376
+- Total reviews: **883**
+- Date range: 2025-11-17T19:06:49 to 2026-12-17T04:17:20
+- Rating distribution: 1★: 257 | 2★: 78 | 3★: 87 | 4★: 83 | 5★: 378
 - Average review length: 52.4 words
 
 ## Combined
 
-- Total reviews: **3937**
-- Date range: 2017-08-25T20:34:31 to 2026-12-17T03:14:13
-- Rating distribution: 1★: 1398 | 2★: 461 | 3★: 434 | 4★: 371 | 5★: 1273
-- Average review length: 41.0 words
+- Total reviews: **3939**
+- Date range: 2017-08-25T20:34:31 to 2026-12-18T14:00:47
+- Rating distribution: 1★: 1399 | 2★: 461 | 3★: 434 | 4★: 370 | 5★: 1275
+- Average review length: 40.9 words
 
 ## Filtering applied
 
