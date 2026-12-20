@@ -1,6 +1,39 @@
 {
   "pricing_billing": [
     {
+      "review_id": "5854532b-5924-4e4a-909f-6d4189ba456e",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-19T09:00:59+00:00",
+      "text": "to expensive subscription to give you basic data",
+      "subcategory_tags": [
+        "price_value_perception"
+      ]
+    },
+    {
+      "review_id": "14930673631",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-18T18:13:44-07:00",
+      "text": "After WHOOP recorded incomplete sleep during a cruise (Dec 14–17), support rep #1 told me to manually edit and save my sleep entries. When rep #2 later offered to investigate the discrepancy, rep #3 informed me that editing the entries permanently erased the original unedited data and it couldn't be restored. On top of refusing a refund, the lack of coordination between agents completely broke my trust in the service. I’m sticking with Garmin and canceling my membership",
+      "subcategory_tags": [
+        "sleep_accuracy",
+        "support_resolution_quality",
+        "billing_disputes"
+      ]
+    },
+    {
+      "review_id": "14929888894",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-18T13:28:20-07:00",
+      "text": "I can’t scroll through the app without accidentally triggering another upsell. The app was _ok_ a few months back, but it’s clear I won’t renew after this subscription ends.",
+      "subcategory_tags": [
+        "upsell_pressure",
+        "price_value_perception"
+      ]
+    },
+    {
       "review_id": "da9d176f-256d-43fd-acad-3d6ce4201bef",
       "source": "google_play",
       "rating": 1,
@@ -311,42 +344,30 @@
       "subcategory_tags": [
         "price_value_perception"
       ]
-    },
-    {
-      "review_id": "14820468704",
-      "source": "app_store",
-      "rating": 4,
-      "date": "2026-11-22T04:50:08-07:00",
-      "text": "Love my whoop. It has helped me better understand my body. \n\nWhat I am struggling to understand is why it costs me $200 every year….seems expensive",
-      "subcategory_tags": [
-        "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "930b0b92-287b-4d49-8ed0-01922b7e8b02",
-      "source": "google_play",
-      "rating": 5,
-      "date": "2026-11-22T04:45:48+00:00",
-      "text": "this is very useful but only worth it for real athletes who are consistent and dedicated, if your not consistent, then you'll be wasting your money. but it works",
-      "subcategory_tags": [
-        "personalization_use_case_fit",
-        "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "14809340998",
-      "source": "app_store",
-      "rating": 3,
-      "date": "2026-11-19T08:53:30-07:00",
-      "text": "I don’t like the constant upselling all throughout the app. Many navigation items are pushed on you with no real way to configure them. For example, I don’t have any real need for Whoop Humans and yet there it is. AI button is front and center and yet it’s not really a center-worthy element. Finally, lacking many basic UX considerations like drag and dropping workout order in Strength Trainer. It doesn’t really behave like a premium tracker brand despite pretending to be one.",
-      "subcategory_tags": [
-        "upsell_pressure",
-        "ai_autonomy",
-        "feature_ui_friction"
-      ]
     }
   ],
   "price_value_perception": [
+    {
+      "review_id": "5854532b-5924-4e4a-909f-6d4189ba456e",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-19T09:00:59+00:00",
+      "text": "to expensive subscription to give you basic data",
+      "subcategory_tags": [
+        "price_value_perception"
+      ]
+    },
+    {
+      "review_id": "14929888894",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-18T13:28:20-07:00",
+      "text": "I can’t scroll through the app without accidentally triggering another upsell. The app was _ok_ a few months back, but it’s clear I won’t renew after this subscription ends.",
+      "subcategory_tags": [
+        "upsell_pressure",
+        "price_value_perception"
+      ]
+    },
     {
       "review_id": "da9d176f-256d-43fd-acad-3d6ce4201bef",
       "source": "google_play",
@@ -673,33 +694,21 @@
         "price_value_perception",
         "build_quality_perception"
       ]
-    },
-    {
-      "review_id": "da4579d4-0663-4d50-8ab3-818922b348e0",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-11-11T06:29:40+00:00",
-      "text": "I dont think it deserves this much expencive and then every yearly subscriptions not worth it the blood pressure and some other things I think i does from assumptions I would recommend those huwai ,samsung or app watches much better than this",
-      "subcategory_tags": [
-        "price_value_perception",
-        "ecg_bp_feature_reliability",
-        "metric_accuracy"
-      ]
-    },
-    {
-      "review_id": "14774927517",
-      "source": "app_store",
-      "rating": 3,
-      "date": "2026-11-10T13:09:29-07:00",
-      "text": "After three years as a WHOOP member and an impressive, 1200 day streak I finally decided to cancel my subscription\n\nFor a long time, I was a huge advocate of WHOOP. I genuinely believed in the product and the value it offered, however, over the past year, I’ve increasingly questioned whether it’s keeping pace with the competition, particularly when it comes to accuracy, consistency, and innovation. I recently switched to the Apple Watch Ultra 4 and the difference in both the readings and the depth of data available have been significant. It’s made me question just how much value I was getting from WHOOP.\n\nAt $52 a month it’s becoming increasingly difficult to justify the expense, especially for a device without a screen when competitors are offering considerably more functionality without the same ongoing subscript costs\n\nWhat disappoints me is the apparent shift in priorities WHOOP seems increasingly focused on celebrity, partnerships, endorsements, and marketing rather than delivering meaningful product from my perspective, the pace of improvement has slowed considerably while the cost of membership has continued to rise\n\nIt’s a real shame because I spent three years champion the brand building WHOOP into my daily routine walking away after 1200 consecutive days of tracking isn’t something I expected to do\n\nBut ultimately Brown loyalty only goes so far when the competition improves and the value proposition becomes harder to defend something has to give\n\nFor me, WHOOP has lost the competitive edge that made it so compelling in the first place",
-      "subcategory_tags": [
-        "price_value_perception",
-        "metric_accuracy",
-        "build_quality_perception"
-      ]
     }
   ],
   "billing_disputes": [
+    {
+      "review_id": "14930673631",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-18T18:13:44-07:00",
+      "text": "After WHOOP recorded incomplete sleep during a cruise (Dec 14–17), support rep #1 told me to manually edit and save my sleep entries. When rep #2 later offered to investigate the discrepancy, rep #3 informed me that editing the entries permanently erased the original unedited data and it couldn't be restored. On top of refusing a refund, the lack of coordination between agents completely broke my trust in the service. I’m sticking with Garmin and canceling my membership",
+      "subcategory_tags": [
+        "sleep_accuracy",
+        "support_resolution_quality",
+        "billing_disputes"
+      ]
+    },
     {
       "review_id": "beb35808-f86c-43ef-b334-a5c6606a485d",
       "source": "google_play",
@@ -1034,16 +1043,6 @@
         "billing_disputes",
         "price_value_perception",
         "support_responsiveness"
-      ]
-    },
-    {
-      "review_id": "14522441204",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-09-07T11:36:57-07:00",
-      "text": "Scam! Make it impossible to cancel.",
-      "subcategory_tags": [
-        "billing_disputes"
       ]
     }
   ],
@@ -1395,6 +1394,17 @@
   ],
   "upsell_pressure": [
     {
+      "review_id": "14929888894",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-18T13:28:20-07:00",
+      "text": "I can’t scroll through the app without accidentally triggering another upsell. The app was _ok_ a few months back, but it’s clear I won’t renew after this subscription ends.",
+      "subcategory_tags": [
+        "upsell_pressure",
+        "price_value_perception"
+      ]
+    },
+    {
       "review_id": "d53fc9ac-330c-4066-84be-493367162253",
       "source": "google_play",
       "rating": 1,
@@ -1728,21 +1738,21 @@
         "price_value_perception",
         "upsell_pressure"
       ]
-    },
-    {
-      "review_id": "14036716187",
-      "source": "app_store",
-      "rating": 3,
-      "date": "2026-05-06T20:41:21-07:00",
-      "text": "I’ve been using whoop on and off for 3+ years now. The data and insights that you get from consistently wearing the band are fantastic.\n\nThat being said, I recently upgraded to the Whoop life which ended up costing me way more than I thought it would when it was time to upgrade (I thought it was supposed to be free upgrade, not “wait until your subscription renews and then triple it”??). \n\nFine, I’ve upgraded, but now I’m still bombarded daily by the banner ads to buy the screening panels or a new band, etc. etc.\n\nI feel like half of my app experience is just trying to get me to buy more after I’ve already spent a ton of money. \n\nAgain, I’m a huge fan of what Whoop has been able to do with the fitness band and data. But wow this app experience has quickly become very poor.",
-      "subcategory_tags": [
-        "billing_disputes",
-        "upsell_pressure",
-        "price_value_perception"
-      ]
     }
   ],
   "sleep_tracking": [
+    {
+      "review_id": "14930673631",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-18T18:13:44-07:00",
+      "text": "After WHOOP recorded incomplete sleep during a cruise (Dec 14–17), support rep #1 told me to manually edit and save my sleep entries. When rep #2 later offered to investigate the discrepancy, rep #3 informed me that editing the entries permanently erased the original unedited data and it couldn't be restored. On top of refusing a refund, the lack of coordination between agents completely broke my trust in the service. I’m sticking with Garmin and canceling my membership",
+      "subcategory_tags": [
+        "sleep_accuracy",
+        "support_resolution_quality",
+        "billing_disputes"
+      ]
+    },
     {
       "review_id": "da9d176f-256d-43fd-acad-3d6ce4201bef",
       "source": "google_play",
@@ -2071,19 +2081,21 @@
         "sleep_accuracy",
         "activity_detection"
       ]
-    },
-    {
-      "review_id": "b42f18e5-e4bd-44f2-bf8a-4752b8394951",
-      "source": "google_play",
-      "rating": 5,
-      "date": "2026-10-30T12:41:26+00:00",
-      "text": "Whoop helps improve my health in so many ways. Quality and quantity of sleep, what affects recovery, activity strain, heart health, how my body handles different foods and timing of eating, stress management, I absolutely love it.",
-      "subcategory_tags": [
-        "sleep_satisfaction"
-      ]
     }
   ],
   "sleep_accuracy": [
+    {
+      "review_id": "14930673631",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-18T18:13:44-07:00",
+      "text": "After WHOOP recorded incomplete sleep during a cruise (Dec 14–17), support rep #1 told me to manually edit and save my sleep entries. When rep #2 later offered to investigate the discrepancy, rep #3 informed me that editing the entries permanently erased the original unedited data and it couldn't be restored. On top of refusing a refund, the lack of coordination between agents completely broke my trust in the service. I’m sticking with Garmin and canceling my membership",
+      "subcategory_tags": [
+        "sleep_accuracy",
+        "support_resolution_quality",
+        "billing_disputes"
+      ]
+    },
     {
       "review_id": "da9d176f-256d-43fd-acad-3d6ce4201bef",
       "source": "google_play",
@@ -2423,16 +2435,6 @@
       "text": "used to work really well but now stops tracking randomly while im still wearing it, especially in my sleep",
       "subcategory_tags": [
         "data_sync_delays",
-        "sleep_accuracy"
-      ]
-    },
-    {
-      "review_id": "14530315996",
-      "source": "app_store",
-      "rating": 2,
-      "date": "2026-09-09T12:11:51-07:00",
-      "text": "Been wearing since the beginning of this year and time and time again the whoop will advise me of needing more sleep (length)",
-      "subcategory_tags": [
         "sleep_accuracy"
       ]
     }
@@ -9431,6 +9433,18 @@
   ],
   "customer_support": [
     {
+      "review_id": "14930673631",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-18T18:13:44-07:00",
+      "text": "After WHOOP recorded incomplete sleep during a cruise (Dec 14–17), support rep #1 told me to manually edit and save my sleep entries. When rep #2 later offered to investigate the discrepancy, rep #3 informed me that editing the entries permanently erased the original unedited data and it couldn't be restored. On top of refusing a refund, the lack of coordination between agents completely broke my trust in the service. I’m sticking with Garmin and canceling my membership",
+      "subcategory_tags": [
+        "sleep_accuracy",
+        "support_resolution_quality",
+        "billing_disputes"
+      ]
+    },
+    {
       "review_id": "14905083340",
       "source": "app_store",
       "rating": 3,
@@ -9777,17 +9791,6 @@
       "subcategory_tags": [
         "strap_clasp_durability",
         "support_satisfaction"
-      ]
-    },
-    {
-      "review_id": "d28bf235-3345-4c9d-bd28-c1aac9702384",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-10-02T13:13:58+00:00",
-      "text": "I need real human support to cancel my subscription. Its insane I barely used my whoop last year and I forgot to cancel the subscription they automatically debitted me and I am not even entitled for a refund (17 days after getting automatically debitted). I expected more from such a respected app.",
-      "subcategory_tags": [
-        "billing_disputes",
-        "ai_only_support_channel"
       ]
     }
   ],
@@ -10151,6 +10154,18 @@
   ],
   "support_resolution_quality": [
     {
+      "review_id": "14930673631",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-18T18:13:44-07:00",
+      "text": "After WHOOP recorded incomplete sleep during a cruise (Dec 14–17), support rep #1 told me to manually edit and save my sleep entries. When rep #2 later offered to investigate the discrepancy, rep #3 informed me that editing the entries permanently erased the original unedited data and it couldn't be restored. On top of refusing a refund, the lack of coordination between agents completely broke my trust in the service. I’m sticking with Garmin and canceling my membership",
+      "subcategory_tags": [
+        "sleep_accuracy",
+        "support_resolution_quality",
+        "billing_disputes"
+      ]
+    },
+    {
       "review_id": "14905083340",
       "source": "app_store",
       "rating": 3,
@@ -10503,17 +10518,6 @@
       "subcategory_tags": [
         "billing_disputes",
         "support_responsiveness",
-        "support_resolution_quality"
-      ]
-    },
-    {
-      "review_id": "14441034641",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-08-17T19:00:54-07:00",
-      "text": "It used to label activities correctly after detecting them. Now it doesn’t. Support staff doesn’t seem to care after going back and fourth in the issue.",
-      "subcategory_tags": [
-        "activity_detection",
         "support_resolution_quality"
       ]
     }

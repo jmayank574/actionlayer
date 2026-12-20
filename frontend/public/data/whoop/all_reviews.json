@@ -1,5 +1,63 @@
 [
   {
+    "review_id": "5854532b-5924-4e4a-909f-6d4189ba456e",
+    "source": "google_play",
+    "rating": 1,
+    "date": "2026-12-19T09:00:59+00:00",
+    "text": "to expensive subscription to give you basic data",
+    "parent_category_tags": [
+      "pricing_billing"
+    ],
+    "subcategory_tags": [
+      "price_value_perception"
+    ]
+  },
+  {
+    "review_id": "14930673631",
+    "source": "app_store",
+    "rating": 1,
+    "date": "2026-12-18T18:13:44-07:00",
+    "text": "After WHOOP recorded incomplete sleep during a cruise (Dec 14–17), support rep #1 told me to manually edit and save my sleep entries. When rep #2 later offered to investigate the discrepancy, rep #3 informed me that editing the entries permanently erased the original unedited data and it couldn't be restored. On top of refusing a refund, the lack of coordination between agents completely broke my trust in the service. I’m sticking with Garmin and canceling my membership",
+    "parent_category_tags": [
+      "sleep_tracking",
+      "customer_support",
+      "pricing_billing"
+    ],
+    "subcategory_tags": [
+      "sleep_accuracy",
+      "support_resolution_quality",
+      "billing_disputes"
+    ]
+  },
+  {
+    "review_id": "14930581704",
+    "source": "app_store",
+    "rating": 5,
+    "date": "2026-12-18T17:40:30-07:00",
+    "text": "I love it I think you smart like me",
+    "parent_category_tags": [
+      "nan"
+    ],
+    "subcategory_tags": [
+      "nan"
+    ]
+  },
+  {
+    "review_id": "14929888894",
+    "source": "app_store",
+    "rating": 1,
+    "date": "2026-12-18T13:28:20-07:00",
+    "text": "I can’t scroll through the app without accidentally triggering another upsell. The app was _ok_ a few months back, but it’s clear I won’t renew after this subscription ends.",
+    "parent_category_tags": [
+      "pricing_billing",
+      "pricing_billing"
+    ],
+    "subcategory_tags": [
+      "upsell_pressure",
+      "price_value_perception"
+    ]
+  },
+  {
     "review_id": "315d0398-b6e6-445a-98c4-7f8225fff3bd",
     "source": "google_play",
     "rating": 1,
