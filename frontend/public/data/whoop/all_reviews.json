@@ -1,5 +1,100 @@
 [
   {
+    "review_id": "ab4fa2ee-3492-4478-af31-64202abe080d",
+    "source": "google_play",
+    "rating": 3,
+    "date": "2026-12-20T17:33:11+00:00",
+    "text": "please bring back always on. app goes dark during the workout now. love the app but going dark is not good when I'm tracking heart rate and zone.",
+    "parent_category_tags": [
+      "ui_ux"
+    ],
+    "subcategory_tags": [
+      "feature_ui_friction"
+    ]
+  },
+  {
+    "review_id": "c4e13ce5-d11d-4cda-8ec6-b32e9eeac8c7",
+    "source": "google_play",
+    "rating": 2,
+    "date": "2026-12-20T11:01:34+00:00",
+    "text": "the latest update is just terrible. The app no longer remains in foreground during an activity and the phone would just go to sleep after a few seconds from starting an activity. I no longer can see my heart rate while training... Please do some basic testing before such major UI rewrite....",
+    "parent_category_tags": [
+      "app_stability",
+      "ui_ux"
+    ],
+    "subcategory_tags": [
+      "update_failures",
+      "feature_ui_friction"
+    ]
+  },
+  {
+    "review_id": "14936106108",
+    "source": "app_store",
+    "rating": 2,
+    "date": "2026-12-20T02:09:15-07:00",
+    "text": "No entiendo muchas de las funciones , me gustaría sacarle más provecho a la aplicación",
+    "parent_category_tags": [
+      "localization"
+    ],
+    "subcategory_tags": [
+      "english_jargon_complexity"
+    ]
+  },
+  {
+    "review_id": "14935122849",
+    "source": "app_store",
+    "rating": 5,
+    "date": "2026-12-19T19:31:44-07:00",
+    "text": "I've had a genuinely excellent experience.\nThe customer support team is incredibly fast, responsive and efficient, and the overall experience has exceeded my expectations.\nWhat I particularly appreciate is the positive impact it has had on my lifestyle.\nIt has encouraged me to pay much more attention to my health and wellbeing, understand my body better and become more mindful of the everyday habits that make a difference. I've started exercising more consistently, paying closer attention to my nutrition, prioritising sleep and generally taking a much more proactive approach to looking after myself.\nIt's made me rethink my daily routine in the best possible way. I would highly recommend it to anyone looking to become more informed, engaged and proactive about the palth.",
+    "parent_category_tags": [
+      "customer_support"
+    ],
+    "subcategory_tags": [
+      "support_satisfaction"
+    ]
+  },
+  {
+    "review_id": "3e99162a-e303-4703-b48d-8984a7db59d2",
+    "source": "google_play",
+    "rating": 4,
+    "date": "2026-12-19T21:10:12+00:00",
+    "text": "UX is a bit cumbersome, somehow hard to find info. Also I'd really appreciate it if breathing exercises would be connected to the band through vibration, this way I would be able to concentrate on a breathing and now watching the app",
+    "parent_category_tags": [
+      "ui_ux",
+      "feature_requests"
+    ],
+    "subcategory_tags": [
+      "redesign_regression",
+      "missing_activity_types"
+    ]
+  },
+  {
+    "review_id": "14933197311",
+    "source": "app_store",
+    "rating": 5,
+    "date": "2026-12-19T08:39:56-07:00",
+    "text": "Zumba and BollyX activities should be added.",
+    "parent_category_tags": [
+      "feature_requests"
+    ],
+    "subcategory_tags": [
+      "missing_activity_types"
+    ]
+  },
+  {
+    "review_id": "14932031313",
+    "source": "app_store",
+    "rating": 5,
+    "date": "2026-12-19T03:06:24-07:00",
+    "text": "I’ve had my whoop for 5 years.  It keeps me on track for better sleep habits, moving as my body as capacity and love that it tracks steps and strain.  Better than any other wearable out there . In my opinion:)",
+    "parent_category_tags": [
+      "sleep_tracking"
+    ],
+    "subcategory_tags": [
+      "sleep_satisfaction"
+    ]
+  },
+  {
     "review_id": "5854532b-5924-4e4a-909f-6d4189ba456e",
     "source": "google_play",
     "rating": 1,

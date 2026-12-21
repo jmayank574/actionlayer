@@ -1742,6 +1742,16 @@
   ],
   "sleep_tracking": [
     {
+      "review_id": "14932031313",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-12-19T03:06:24-07:00",
+      "text": "I’ve had my whoop for 5 years.  It keeps me on track for better sleep habits, moving as my body as capacity and love that it tracks steps and strain.  Better than any other wearable out there . In my opinion:)",
+      "subcategory_tags": [
+        "sleep_satisfaction"
+      ]
+    },
+    {
       "review_id": "14930673631",
       "source": "app_store",
       "rating": 1,
@@ -2069,17 +2079,6 @@
         "metric_accuracy",
         "sleep_satisfaction",
         "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "14732390346",
-      "source": "app_store",
-      "rating": 4,
-      "date": "2026-10-30T22:26:30-07:00",
-      "text": "I noticed whoop is very generous with sleep evaluations.. I get up 2-3 times and I feel bad in the morning and still I get fabulous report about recovery and catching up on my sleep. Many times I noticed whoop concluding my yoga and walking sessions  falsely while I am sitting on the couch",
-      "subcategory_tags": [
-        "sleep_accuracy",
-        "activity_detection"
       ]
     }
   ],
@@ -2441,6 +2440,16 @@
   ],
   "sleep_satisfaction": [
     {
+      "review_id": "14932031313",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-12-19T03:06:24-07:00",
+      "text": "I’ve had my whoop for 5 years.  It keeps me on track for better sleep habits, moving as my body as capacity and love that it tracks steps and strain.  Better than any other wearable out there . In my opinion:)",
+      "subcategory_tags": [
+        "sleep_satisfaction"
+      ]
+    },
+    {
       "review_id": "14903973654",
       "source": "app_store",
       "rating": 5,
@@ -2742,16 +2751,6 @@
       "rating": 5,
       "date": "2026-09-10T03:27:40-07:00",
       "text": "Whoop has helped me recover better. I didn’t realize I was over training. I have also been able to dial in my sleep schedule after years of poor sleep. Data guides change and shows the results of the changes",
-      "subcategory_tags": [
-        "sleep_satisfaction"
-      ]
-    },
-    {
-      "review_id": "14528644288",
-      "source": "app_store",
-      "rating": 5,
-      "date": "2026-09-09T03:39:02-07:00",
-      "text": "The whoop is just a great tool to have if your an athlete but even if you just use it to track your sleep! I’d recommend it to anyone!",
       "subcategory_tags": [
         "sleep_satisfaction"
       ]
@@ -9433,6 +9432,16 @@
   ],
   "customer_support": [
     {
+      "review_id": "14935122849",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-12-19T19:31:44-07:00",
+      "text": "I've had a genuinely excellent experience.\nThe customer support team is incredibly fast, responsive and efficient, and the overall experience has exceeded my expectations.\nWhat I particularly appreciate is the positive impact it has had on my lifestyle.\nIt has encouraged me to pay much more attention to my health and wellbeing, understand my body better and become more mindful of the everyday habits that make a difference. I've started exercising more consistently, paying closer attention to my nutrition, prioritising sleep and generally taking a much more proactive approach to looking after myself.\nIt's made me rethink my daily routine in the best possible way. I would highly recommend it to anyone looking to become more informed, engaged and proactive about the palth.",
+      "subcategory_tags": [
+        "support_satisfaction"
+      ]
+    },
+    {
       "review_id": "14930673631",
       "source": "app_store",
       "rating": 1,
@@ -9780,17 +9789,6 @@
         "ai_only_support_channel",
         "support_resolution_quality",
         "upsell_pressure"
-      ]
-    },
-    {
-      "review_id": "14626078911",
-      "source": "app_store",
-      "rating": 5,
-      "date": "2026-10-04T02:37:33-07:00",
-      "text": "I love my whoop and have been a member for a number of years- recently i got a new band and the whole works fell off while i was out shopping- a lovely person in customer service sent me a whole new device setup and really made me feel like a valued customer. It was a wonderful experience. 100/10!!!",
-      "subcategory_tags": [
-        "strap_clasp_durability",
-        "support_satisfaction"
       ]
     }
   ],
@@ -10900,6 +10898,16 @@
   ],
   "support_satisfaction": [
     {
+      "review_id": "14935122849",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-12-19T19:31:44-07:00",
+      "text": "I've had a genuinely excellent experience.\nThe customer support team is incredibly fast, responsive and efficient, and the overall experience has exceeded my expectations.\nWhat I particularly appreciate is the positive impact it has had on my lifestyle.\nIt has encouraged me to pay much more attention to my health and wellbeing, understand my body better and become more mindful of the everyday habits that make a difference. I've started exercising more consistently, paying closer attention to my nutrition, prioritising sleep and generally taking a much more proactive approach to looking after myself.\nIt's made me rethink my daily routine in the best possible way. I would highly recommend it to anyone looking to become more informed, engaged and proactive about the palth.",
+      "subcategory_tags": [
+        "support_satisfaction"
+      ]
+    },
+    {
       "review_id": "14688049140",
       "source": "app_store",
       "rating": 5,
@@ -11211,19 +11219,20 @@
         "support_satisfaction",
         "sleep_satisfaction"
       ]
-    },
-    {
-      "review_id": "457e3037-3856-4f79-a77c-94ddda194fbf",
-      "source": "google_play",
-      "rating": 4,
-      "date": "2021-04-13T01:09:34",
-      "text": "App is pretty good.... Customer service has been extremely good.",
-      "subcategory_tags": [
-        "support_satisfaction"
-      ]
     }
   ],
   "app_stability": [
+    {
+      "review_id": "c4e13ce5-d11d-4cda-8ec6-b32e9eeac8c7",
+      "source": "google_play",
+      "rating": 2,
+      "date": "2026-12-20T11:01:34+00:00",
+      "text": "the latest update is just terrible. The app no longer remains in foreground during an activity and the phone would just go to sleep after a few seconds from starting an activity. I no longer can see my heart rate while training... Please do some basic testing before such major UI rewrite....",
+      "subcategory_tags": [
+        "update_failures",
+        "feature_ui_friction"
+      ]
+    },
     {
       "review_id": "da9d176f-256d-43fd-acad-3d6ce4201bef",
       "source": "google_play",
@@ -11552,17 +11561,6 @@
       "text": "Overall a great App for tracking vitals and for deep dive. However, the App needs a lot of work in a few deep dives. Whenever i open the deepdive on Sleep, my App crashes. I need to close the App and open again. Almost no incentive to open deep dives on the App, which defeats the purpose of all the tracking. Product team needs to take a closer look at this and fix it",
       "subcategory_tags": [
         "crashes_freezes"
-      ]
-    },
-    {
-      "review_id": "14440734521",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-08-17T17:07:58-07:00",
-      "text": "I fought tooth and nail to get a replacement sensor. I uninstalled the app as instructed and reinstalled and now it’s working worse than before. Won’t save logged activities. My device has worked great, it’s THEIR APP and THEIR customer service, just ask to escalate up til you find someone who won’t put the accountability on you.",
-      "subcategory_tags": [
-        "crashes_freezes",
-        "support_resolution_quality"
       ]
     }
   ],
@@ -11909,6 +11907,17 @@
   ],
   "update_failures": [
     {
+      "review_id": "c4e13ce5-d11d-4cda-8ec6-b32e9eeac8c7",
+      "source": "google_play",
+      "rating": 2,
+      "date": "2026-12-20T11:01:34+00:00",
+      "text": "the latest update is just terrible. The app no longer remains in foreground during an activity and the phone would just go to sleep after a few seconds from starting an activity. I no longer can see my heart rate while training... Please do some basic testing before such major UI rewrite....",
+      "subcategory_tags": [
+        "update_failures",
+        "feature_ui_friction"
+      ]
+    },
+    {
       "review_id": "14762901161",
       "source": "app_store",
       "rating": 1,
@@ -12240,20 +12249,41 @@
         "update_failures",
         "price_value_perception"
       ]
-    },
-    {
-      "review_id": "5ffb4fbf-8772-420a-997e-53a5df6b415c",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-02-23T08:48:28",
-      "text": "I'm not sure what update it started with, but I regularly have to force close and delete the data and cache for the app after it repeatedly stops and refuses to open.",
-      "subcategory_tags": [
-        "crashes_freezes",
-        "update_failures"
-      ]
     }
   ],
   "ui_ux": [
+    {
+      "review_id": "ab4fa2ee-3492-4478-af31-64202abe080d",
+      "source": "google_play",
+      "rating": 3,
+      "date": "2026-12-20T17:33:11+00:00",
+      "text": "please bring back always on. app goes dark during the workout now. love the app but going dark is not good when I'm tracking heart rate and zone.",
+      "subcategory_tags": [
+        "feature_ui_friction"
+      ]
+    },
+    {
+      "review_id": "c4e13ce5-d11d-4cda-8ec6-b32e9eeac8c7",
+      "source": "google_play",
+      "rating": 2,
+      "date": "2026-12-20T11:01:34+00:00",
+      "text": "the latest update is just terrible. The app no longer remains in foreground during an activity and the phone would just go to sleep after a few seconds from starting an activity. I no longer can see my heart rate while training... Please do some basic testing before such major UI rewrite....",
+      "subcategory_tags": [
+        "update_failures",
+        "feature_ui_friction"
+      ]
+    },
+    {
+      "review_id": "3e99162a-e303-4703-b48d-8984a7db59d2",
+      "source": "google_play",
+      "rating": 4,
+      "date": "2026-12-19T21:10:12+00:00",
+      "text": "UX is a bit cumbersome, somehow hard to find info. Also I'd really appreciate it if breathing exercises would be connected to the band through vibration, this way I would be able to concentrate on a breathing and now watching the app",
+      "subcategory_tags": [
+        "redesign_regression",
+        "missing_activity_types"
+      ]
+    },
     {
       "review_id": "14912758912",
       "source": "app_store",
@@ -12555,43 +12585,20 @@
         "feature_ui_friction",
         "missing_metrics"
       ]
-    },
-    {
-      "review_id": "1ea9686c-fb6e-44a6-9911-f5581bbbb3fc",
-      "source": "google_play",
-      "rating": 5,
-      "date": "2026-10-17T16:11:23+00:00",
-      "text": "Love everything being in one place and being able to track my fitness plan. For future updates it would be nice to have macro tracking built in. I understand you integrate with other apps for this purpose but having multiple subscriptions is getting dull in 2026. Also please add a way to manually reorder journal items so I can arrange them from morning to night and log behaviors as I go through my day. Otherwise great app!",
-      "subcategory_tags": [
-        "missing_metrics",
-        "third_party_integration",
-        "feature_ui_friction"
-      ]
-    },
-    {
-      "review_id": "5c51884b-66c1-4a15-89f6-bd69e3ab56e0",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-10-14T02:48:34+00:00",
-      "text": "important notifications stopped working... opened case and support is really really bad and insult customer intelligence",
-      "subcategory_tags": [
-        "notification_community_issues",
-        "support_resolution_quality"
-      ]
-    },
-    {
-      "review_id": "171bd3b0-9080-4129-9e64-95eb1f8302ab",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2026-10-13T03:46:13+00:00",
-      "text": "needs to be more compatible with Android. app could be more user friendly and need teams and chats to work",
-      "subcategory_tags": [
-        "android_feature_gaps",
-        "notification_community_issues"
-      ]
     }
   ],
   "redesign_regression": [
+    {
+      "review_id": "3e99162a-e303-4703-b48d-8984a7db59d2",
+      "source": "google_play",
+      "rating": 4,
+      "date": "2026-12-19T21:10:12+00:00",
+      "text": "UX is a bit cumbersome, somehow hard to find info. Also I'd really appreciate it if breathing exercises would be connected to the band through vibration, this way I would be able to concentrate on a breathing and now watching the app",
+      "subcategory_tags": [
+        "redesign_regression",
+        "missing_activity_types"
+      ]
+    },
     {
       "review_id": "d0cce53e-831d-4471-94e3-b0713ff20fc4",
       "source": "google_play",
@@ -12923,16 +12930,6 @@
         "redesign_regression",
         "comfort_fit"
       ]
-    },
-    {
-      "review_id": "1f320a54-80eb-4d24-a2ea-27f508dbfcd8",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2026-06-26T08:08:18",
-      "text": "The layout of information is confusing. UX team needs to work with Epi team to discuss how to display health data so it is easier to interpret for users",
-      "subcategory_tags": [
-        "redesign_regression"
-      ]
     }
   ],
   "device_rendering_bugs": [
@@ -13254,6 +13251,27 @@
   ],
   "feature_ui_friction": [
     {
+      "review_id": "ab4fa2ee-3492-4478-af31-64202abe080d",
+      "source": "google_play",
+      "rating": 3,
+      "date": "2026-12-20T17:33:11+00:00",
+      "text": "please bring back always on. app goes dark during the workout now. love the app but going dark is not good when I'm tracking heart rate and zone.",
+      "subcategory_tags": [
+        "feature_ui_friction"
+      ]
+    },
+    {
+      "review_id": "c4e13ce5-d11d-4cda-8ec6-b32e9eeac8c7",
+      "source": "google_play",
+      "rating": 2,
+      "date": "2026-12-20T11:01:34+00:00",
+      "text": "the latest update is just terrible. The app no longer remains in foreground during an activity and the phone would just go to sleep after a few seconds from starting an activity. I no longer can see my heart rate while training... Please do some basic testing before such major UI rewrite....",
+      "subcategory_tags": [
+        "update_failures",
+        "feature_ui_friction"
+      ]
+    },
+    {
       "review_id": "14912758912",
       "source": "app_store",
       "rating": 3,
@@ -13570,28 +13588,6 @@
       "rating": 4,
       "date": "2026-07-21T10:09:47-07:00",
       "text": "Genuinely incredible. But please improve the strength trainer UI!! It really needs some work, and the exercise catalog there",
-      "subcategory_tags": [
-        "feature_ui_friction"
-      ]
-    },
-    {
-      "review_id": "14310462269",
-      "source": "app_store",
-      "rating": 5,
-      "date": "2026-07-16T07:42:27-07:00",
-      "text": "I discovered WHOOP from Chris Williamson’s Modern Wisdom podcast. I had been wanting to get more serious and precise with my fitness. I played a general amount of basketball and ate a general amount of food and had a general idea of my sleep quality. However, ever since I purchased WHOOP, my Fitness and my Health at large has probably doubled. It allows me to be extremely precise in the amount of calories I’m burning which means that I can diet correctly. Its guidance in the realm of sleep is unparalleled, and I love the strength-trainer that it offers - where you can create or have it create you a custom workout according to your goals (and I work at lifetime fitness and I’ve had Personal trainers look over my program and they had no critiques). The AI on WHOOP is also super beneficial and it’s always there if you have questions about bedtime or eating certain things or what you should be doing throughout your day. GET THE WHOOP. The best part is I still have the 4.0! So trust me, I’ll be upgrading to the 5.0 soon.",
-      "subcategory_tags": [
-        "sleep_satisfaction",
-        "ai_positive_reception",
-        "feature_ui_friction"
-      ]
-    },
-    {
-      "review_id": "5ff6d519-0938-4c51-aed7-d38a0c3f1f94",
-      "source": "google_play",
-      "rating": 3,
-      "date": "2026-07-14T17:48:45",
-      "text": "Slide bar diffucult to select times when trying to fill out journal. Please make slide bar easier to shift, times clear to read. Or allow manual time entry.",
       "subcategory_tags": [
         "feature_ui_friction"
       ]
@@ -14960,6 +14956,16 @@
   ],
   "localization": [
     {
+      "review_id": "14936106108",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-20T02:09:15-07:00",
+      "text": "No entiendo muchas de las funciones , me gustaría sacarle más provecho a la aplicación",
+      "subcategory_tags": [
+        "english_jargon_complexity"
+      ]
+    },
+    {
       "review_id": "ec04ea7b-4191-455c-91fe-c599f9016d16",
       "source": "google_play",
       "rating": 1,
@@ -15252,16 +15258,6 @@
       "rating": 5,
       "date": "2026-06-02T19:18:54-07:00",
       "text": "Arabic language support would be a wonderful addition to the whoop app . It would help make this exceptional platform more accessible to millions of Arabic-speaking users worldwide .\n\nLooking forward to seeing it in future updates.",
-      "subcategory_tags": [
-        "missing_language_support"
-      ]
-    },
-    {
-      "review_id": "14027622017",
-      "source": "app_store",
-      "rating": 3,
-      "date": "2026-05-04T07:44:51-07:00",
-      "text": "I hope the Chinese version will be available as soon as possible.",
       "subcategory_tags": [
         "missing_language_support"
       ]
@@ -15577,6 +15573,16 @@
   ],
   "english_jargon_complexity": [
     {
+      "review_id": "14936106108",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-20T02:09:15-07:00",
+      "text": "No entiendo muchas de las funciones , me gustaría sacarle más provecho a la aplicación",
+      "subcategory_tags": [
+        "english_jargon_complexity"
+      ]
+    },
+    {
       "review_id": "5c4f93b5-1afa-4313-aac7-3334ca7ab9bc",
       "source": "google_play",
       "rating": 4,
@@ -15669,6 +15675,27 @@
     }
   ],
   "feature_requests": [
+    {
+      "review_id": "3e99162a-e303-4703-b48d-8984a7db59d2",
+      "source": "google_play",
+      "rating": 4,
+      "date": "2026-12-19T21:10:12+00:00",
+      "text": "UX is a bit cumbersome, somehow hard to find info. Also I'd really appreciate it if breathing exercises would be connected to the band through vibration, this way I would be able to concentrate on a breathing and now watching the app",
+      "subcategory_tags": [
+        "redesign_regression",
+        "missing_activity_types"
+      ]
+    },
+    {
+      "review_id": "14933197311",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-12-19T08:39:56-07:00",
+      "text": "Zumba and BollyX activities should be added.",
+      "subcategory_tags": [
+        "missing_activity_types"
+      ]
+    },
     {
       "review_id": "14912758912",
       "source": "app_store",
@@ -15975,30 +16002,30 @@
       "subcategory_tags": [
         "personalization_use_case_fit"
       ]
-    },
-    {
-      "review_id": "aed1a744-96d5-4ff6-a93e-23e0eb97b020",
-      "source": "google_play",
-      "rating": 3,
-      "date": "2026-11-04T00:05:45+00:00",
-      "text": "Mostly good. Near useless for night-shift. Just a short while ago I'd have given this Whoop 5 stars. The app and sensor are mostly very reliable, with lots of great features. However, I've recently started working night-shifts - meaning I sleep during day. The app doesn't know what to do with that. Despite having set my new sleep window/alarm, and even talking to the built in AI - Whoop nearly consistently fails at properly capturing and displaying my new sleep cycle.",
-      "subcategory_tags": [
-        "sleep_accuracy",
-        "personalization_use_case_fit"
-      ]
-    },
-    {
-      "review_id": "14738915260",
-      "source": "app_store",
-      "rating": 4,
-      "date": "2026-11-01T11:09:22-07:00",
-      "text": "I love my whoop, I love all the health tracking insights and advice it gives only thing that could make it better is a screen or ignited gps tracking",
-      "subcategory_tags": [
-        "missing_metrics"
-      ]
     }
   ],
   "missing_activity_types": [
+    {
+      "review_id": "3e99162a-e303-4703-b48d-8984a7db59d2",
+      "source": "google_play",
+      "rating": 4,
+      "date": "2026-12-19T21:10:12+00:00",
+      "text": "UX is a bit cumbersome, somehow hard to find info. Also I'd really appreciate it if breathing exercises would be connected to the band through vibration, this way I would be able to concentrate on a breathing and now watching the app",
+      "subcategory_tags": [
+        "redesign_regression",
+        "missing_activity_types"
+      ]
+    },
+    {
+      "review_id": "14933197311",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-12-19T08:39:56-07:00",
+      "text": "Zumba and BollyX activities should be added.",
+      "subcategory_tags": [
+        "missing_activity_types"
+      ]
+    },
     {
       "review_id": "14912758912",
       "source": "app_store",
@@ -16311,26 +16338,6 @@
       "subcategory_tags": [
         "missing_activity_types",
         "missing_metrics"
-      ]
-    },
-    {
-      "review_id": "75a6be21-2aad-4257-8007-1ef4cc986829",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-04-20T04:18:11",
-      "text": "why in activity section DJ indefined and identified as an activity but no option for speed skating? or simple roller skating???",
-      "subcategory_tags": [
-        "missing_activity_types"
-      ]
-    },
-    {
-      "review_id": "f4fede63-8e23-4b8f-a307-339e6c6b5d55",
-      "source": "google_play",
-      "rating": 4,
-      "date": "2026-04-17T12:18:00",
-      "text": "4 stars because there is a significant amount of things that are common activities missing from the activities such as mowing the lawn, physical therapy, or doing the deed.",
-      "subcategory_tags": [
-        "missing_activity_types"
       ]
     }
   ],
