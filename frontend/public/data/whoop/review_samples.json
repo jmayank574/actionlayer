@@ -3106,6 +3106,16 @@
   ],
   "hardware_wearability": [
     {
+      "review_id": "14939980952",
+      "source": "app_store",
+      "rating": 4,
+      "date": "2026-12-21T00:32:17-07:00",
+      "text": "Everything is great, just the band’s quality it’s not great, I’ve had to buy one every like 6 months ish, because they keep breaking",
+      "subcategory_tags": [
+        "strap_clasp_durability"
+      ]
+    },
+    {
       "review_id": "14909293840",
       "source": "app_store",
       "rating": 1,
@@ -3450,20 +3460,19 @@
         "ongoing_disconnects",
         "missing_metrics"
       ]
-    },
-    {
-      "review_id": "14486435203",
-      "source": "app_store",
-      "rating": 5,
-      "date": "2026-08-29T08:34:58-07:00",
-      "text": "Whoop was recommended to me by a friend, I did the trial & it’s been a wrap ever since. There are so many benefits wrapped into one band, the long lasting battery is great, the insights and tracking, and the AI feature does a wonderful job giving recommendations and adjustments",
-      "subcategory_tags": [
-        "battery_life",
-        "ai_positive_reception"
-      ]
     }
   ],
   "strap_clasp_durability": [
+    {
+      "review_id": "14939980952",
+      "source": "app_store",
+      "rating": 4,
+      "date": "2026-12-21T00:32:17-07:00",
+      "text": "Everything is great, just the band’s quality it’s not great, I’ve had to buy one every like 6 months ish, because they keep breaking",
+      "subcategory_tags": [
+        "strap_clasp_durability"
+      ]
+    },
     {
       "review_id": "38b21424-9b67-474e-803b-39c8c5433e70",
       "source": "google_play",
@@ -3807,18 +3816,6 @@
         "battery_life",
         "strap_clasp_durability",
         "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "bc03cfa4-8816-40ec-b885-978ae473e59f",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2022-02-25T06:47:08",
-      "text": "Whoop 4.0 is terrible! No previously purchased accessories fit on it and the free strap is garbage. 4.0 is so bad I am considering ending my subscription after over 3 years. Update 2-25-22: I'm now on my 3rd 4.0 sensor with no answers for why it still doesn't work. This has been a horrible product and support from Whoop. The only decent thing is they send the sensor for free.",
-      "subcategory_tags": [
-        "strap_clasp_durability",
-        "build_quality_perception",
-        "support_resolution_quality"
       ]
     }
   ],
@@ -6257,6 +6254,16 @@
   ],
   "data_accuracy": [
     {
+      "review_id": "14938887649",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-20T16:58:46-07:00",
+      "text": "I hate how the heart rate tracker (and thus ALL of the associated data) is wildly inaccurate…..like 20 bps+ off. Other than that, the app is great.",
+      "subcategory_tags": [
+        "metric_accuracy"
+      ]
+    },
+    {
       "review_id": "d038ebec-fef5-4f60-9ab1-e19d334773d2",
       "source": "google_play",
       "rating": 3,
@@ -6597,22 +6604,19 @@
         "metric_accuracy",
         "price_value_perception"
       ]
-    },
-    {
-      "review_id": "f6109929-88c7-4a57-ad88-f0b63fbbaf35",
-      "source": "google_play",
-      "rating": 3,
-      "date": "2026-11-06T20:37:10+00:00",
-      "text": "good, but lacks auto nap logging most of times i log it manually and have few issues with auto walking sessions (latest ones not showing in my home although recorded and support told me to update app)",
-      "subcategory_tags": [
-        "sleep_accuracy",
-        "activity_detection",
-        "data_sync_delays",
-        "support_resolution_quality"
-      ]
     }
   ],
   "metric_accuracy": [
+    {
+      "review_id": "14938887649",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-20T16:58:46-07:00",
+      "text": "I hate how the heart rate tracker (and thus ALL of the associated data) is wildly inaccurate…..like 20 bps+ off. Other than that, the app is great.",
+      "subcategory_tags": [
+        "metric_accuracy"
+      ]
+    },
     {
       "review_id": "8ceba157-d60f-439a-a221-ef24052c4032",
       "source": "google_play",
@@ -6949,18 +6953,6 @@
       "subcategory_tags": [
         "metric_accuracy",
         "personalization_use_case_fit"
-      ]
-    },
-    {
-      "review_id": "14722102564",
-      "source": "app_store",
-      "rating": 2,
-      "date": "2026-10-28T08:18:52-07:00",
-      "text": "Feedback seems to be on a roulette wheel. Days I have no sleep it tells me how great my recovery was. A relaxing day tells me I was the highest stress ever. Extra sleep and it shows me less. Regularly wear and tells me it’s off body.",
-      "subcategory_tags": [
-        "sleep_accuracy",
-        "metric_accuracy",
-        "data_sync_delays"
       ]
     }
   ],
@@ -12253,6 +12245,17 @@
   ],
   "ui_ux": [
     {
+      "review_id": "14938302699",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-20T13:22:33-07:00",
+      "text": "The redesigned workout screen is not working for me. I grew accustomed to having all of the critical information on one screen. The redesigned screen splits certain information into two separate screens and leaves off information such as calorie burn all together.",
+      "subcategory_tags": [
+        "redesign_regression",
+        "missing_metrics"
+      ]
+    },
+    {
       "review_id": "ab4fa2ee-3492-4478-af31-64202abe080d",
       "source": "google_play",
       "rating": 3,
@@ -12573,21 +12576,20 @@
       "subcategory_tags": [
         "device_rendering_bugs"
       ]
-    },
-    {
-      "review_id": "14684980596",
-      "source": "app_store",
-      "rating": 4,
-      "date": "2026-10-19T03:44:25-07:00",
-      "text": "I love this app and I recommend to everyone all the time! The only downsides are the price, like send me some free stuff or something because your margins are probably huge considering what I pay. The strength training tracker is awkward so I don’t use it but would really love to. I’d also like to add my own habits to track even if it can’t give me biofeedback on it I just want the capabilities.",
-      "subcategory_tags": [
-        "price_value_perception",
-        "feature_ui_friction",
-        "missing_metrics"
-      ]
     }
   ],
   "redesign_regression": [
+    {
+      "review_id": "14938302699",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-20T13:22:33-07:00",
+      "text": "The redesigned workout screen is not working for me. I grew accustomed to having all of the critical information on one screen. The redesigned screen splits certain information into two separate screens and leaves off information such as calorie burn all together.",
+      "subcategory_tags": [
+        "redesign_regression",
+        "missing_metrics"
+      ]
+    },
     {
       "review_id": "3e99162a-e303-4703-b48d-8984a7db59d2",
       "source": "google_play",
@@ -12918,17 +12920,6 @@
       "subcategory_tags": [
         "redesign_regression",
         "feature_ui_friction"
-      ]
-    },
-    {
-      "review_id": "14228294012",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-06-26T04:43:56-07:00",
-      "text": "App design is horrible, just a data dump with no logic / guidance. sleeping in the band is very uncomfortable.",
-      "subcategory_tags": [
-        "redesign_regression",
-        "comfort_fit"
       ]
     }
   ],
@@ -15676,6 +15667,17 @@
   ],
   "feature_requests": [
     {
+      "review_id": "14938302699",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-20T13:22:33-07:00",
+      "text": "The redesigned workout screen is not working for me. I grew accustomed to having all of the critical information on one screen. The redesigned screen splits certain information into two separate screens and leaves off information such as calorie burn all together.",
+      "subcategory_tags": [
+        "redesign_regression",
+        "missing_metrics"
+      ]
+    },
+    {
       "review_id": "3e99162a-e303-4703-b48d-8984a7db59d2",
       "source": "google_play",
       "rating": 4,
@@ -15991,16 +15993,6 @@
       "text": "I think this would be a better app if we had the capability to log our calories. It would be very simple. Use the camera so that I can scan the SKU of the food you’re going to eat you should have all the information needed",
       "subcategory_tags": [
         "missing_metrics"
-      ]
-    },
-    {
-      "review_id": "14753099940",
-      "source": "app_store",
-      "rating": 5,
-      "date": "2026-11-05T02:14:15-07:00",
-      "text": "It’s a tool I use daily. I like to know how I’m doing because I have a tendency to always push through. It has taught me how to be kind to myself & not alway push hard. When it tells me I’m in the green I love to push myself.",
-      "subcategory_tags": [
-        "personalization_use_case_fit"
       ]
     }
   ],
@@ -16343,6 +16335,17 @@
   ],
   "missing_metrics": [
     {
+      "review_id": "14938302699",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-20T13:22:33-07:00",
+      "text": "The redesigned workout screen is not working for me. I grew accustomed to having all of the critical information on one screen. The redesigned screen splits certain information into two separate screens and leaves off information such as calorie burn all together.",
+      "subcategory_tags": [
+        "redesign_regression",
+        "missing_metrics"
+      ]
+    },
+    {
       "review_id": "14870294572",
       "source": "app_store",
       "rating": 5,
@@ -16659,18 +16662,6 @@
       "date": "2026-08-04T03:51:00",
       "text": "did the new update remove stress bar?",
       "subcategory_tags": [
-        "missing_metrics"
-      ]
-    },
-    {
-      "review_id": "8fd13b4b-f9bb-4d94-813e-8725f36c1871",
-      "source": "google_play",
-      "rating": 5,
-      "date": "2026-08-01T14:58:13",
-      "text": "I've never heard of this product. I was gifted this device for my birthday and I absolutely love it. The battery life is amazing and I love how it tracks my sleep, recovery, strain, stress and body temp, it helps keep me accountable and informed of whats happening withIN me. The more I use this the more I believe it can benefit from improvement. 1) It would be nice to have access to our dashboard while still recording our activity. I cant list anymore bc ive ran out of characters for this review",
-      "subcategory_tags": [
-        "battery_life",
-        "sleep_satisfaction",
         "missing_metrics"
       ]
     }

@@ -1,5 +1,46 @@
 [
   {
+    "review_id": "14939980952",
+    "source": "app_store",
+    "rating": 4,
+    "date": "2026-12-21T00:32:17-07:00",
+    "text": "Everything is great, just the band’s quality it’s not great, I’ve had to buy one every like 6 months ish, because they keep breaking",
+    "parent_category_tags": [
+      "hardware_wearability"
+    ],
+    "subcategory_tags": [
+      "strap_clasp_durability"
+    ]
+  },
+  {
+    "review_id": "14938887649",
+    "source": "app_store",
+    "rating": 2,
+    "date": "2026-12-20T16:58:46-07:00",
+    "text": "I hate how the heart rate tracker (and thus ALL of the associated data) is wildly inaccurate…..like 20 bps+ off. Other than that, the app is great.",
+    "parent_category_tags": [
+      "data_accuracy"
+    ],
+    "subcategory_tags": [
+      "metric_accuracy"
+    ]
+  },
+  {
+    "review_id": "14938302699",
+    "source": "app_store",
+    "rating": 3,
+    "date": "2026-12-20T13:22:33-07:00",
+    "text": "The redesigned workout screen is not working for me. I grew accustomed to having all of the critical information on one screen. The redesigned screen splits certain information into two separate screens and leaves off information such as calorie burn all together.",
+    "parent_category_tags": [
+      "ui_ux",
+      "feature_requests"
+    ],
+    "subcategory_tags": [
+      "redesign_regression",
+      "missing_metrics"
+    ]
+  },
+  {
     "review_id": "ab4fa2ee-3492-4478-af31-64202abe080d",
     "source": "google_play",
     "rating": 3,
