@@ -1,5 +1,61 @@
 [
   {
+    "review_id": "ed7a786e-7f4e-4508-9b07-ee88f53cf6ab",
+    "source": "google_play",
+    "rating": 3,
+    "date": "2026-12-22T17:19:42+00:00",
+    "text": "so I've been a whooper for over 2300 days. love the product but I have to say the new app is awful so instead of 5 stars I give 3 with the hope someone sees this and rethinks the decision to make the screen timeout during activities. also the new activity ui is also no good. can't understand what you were \"fixing\". can live with the busy clunky new ui but the screen timing out is just so frustrating.",
+    "parent_category_tags": [
+      "ui_ux",
+      "ui_ux"
+    ],
+    "subcategory_tags": [
+      "redesign_regression",
+      "feature_ui_friction"
+    ]
+  },
+  {
+    "review_id": "bcb086d9-5de2-440a-923b-3be5fa0c2b43",
+    "source": "google_play",
+    "rating": 5,
+    "date": "2026-12-21T22:11:56+00:00",
+    "text": "Great coaching and 24/7 tracking.",
+    "parent_category_tags": [
+      "nan"
+    ],
+    "subcategory_tags": [
+      "nan"
+    ]
+  },
+  {
+    "review_id": "14941791703",
+    "source": "app_store",
+    "rating": 5,
+    "date": "2026-12-21T10:03:46-07:00",
+    "text": "I have used my Whoop for a little less than 1 year and have loved wearing it!",
+    "parent_category_tags": [
+      "nan"
+    ],
+    "subcategory_tags": [
+      "nan"
+    ]
+  },
+  {
+    "review_id": "14941545073",
+    "source": "app_store",
+    "rating": 4,
+    "date": "2026-12-21T08:52:41-07:00",
+    "text": "Pretty good App! One problem I have is it will notify me when it’s time to wind down at night and sometimes I’m already sleeping and it wakes me up. I tried to find a way to turn that off in settings, but that is not possible. I tried to tell the AI on it to stop notifications after 8:30 PM and that doesn’t help either.",
+    "parent_category_tags": [
+      "ui_ux",
+      "ai_coach"
+    ],
+    "subcategory_tags": [
+      "notification_community_issues",
+      "ai_reliability_bugs"
+    ]
+  },
+  {
     "review_id": "14939980952",
     "source": "app_store",
     "rating": 4,

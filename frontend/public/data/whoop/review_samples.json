@@ -8065,6 +8065,17 @@
   ],
   "ai_coach": [
     {
+      "review_id": "14941545073",
+      "source": "app_store",
+      "rating": 4,
+      "date": "2026-12-21T08:52:41-07:00",
+      "text": "Pretty good App! One problem I have is it will notify me when it’s time to wind down at night and sometimes I’m already sleeping and it wakes me up. I tried to find a way to turn that off in settings, but that is not possible. I tried to tell the AI on it to stop notifications after 8:30 PM and that doesn’t help either.",
+      "subcategory_tags": [
+        "notification_community_issues",
+        "ai_reliability_bugs"
+      ]
+    },
+    {
       "review_id": "d038ebec-fef5-4f60-9ab1-e19d334773d2",
       "source": "google_play",
       "rating": 3,
@@ -8394,19 +8405,20 @@
       "subcategory_tags": [
         "ai_autonomy"
       ]
-    },
-    {
-      "review_id": "14711993111",
-      "source": "app_store",
-      "rating": 5,
-      "date": "2026-10-25T19:19:18-07:00",
-      "text": "Excelente monitor de actividades, salud y ejercicios. Su IA te permite ir más allá de monitoreo tradicional, día a día vas alimentando con información detallada a tu historial, permitiendo a Whoop producir soluciones más precisas para tu salud integral.",
-      "subcategory_tags": [
-        "ai_positive_reception"
-      ]
     }
   ],
   "ai_reliability_bugs": [
+    {
+      "review_id": "14941545073",
+      "source": "app_store",
+      "rating": 4,
+      "date": "2026-12-21T08:52:41-07:00",
+      "text": "Pretty good App! One problem I have is it will notify me when it’s time to wind down at night and sometimes I’m already sleeping and it wakes me up. I tried to find a way to turn that off in settings, but that is not possible. I tried to tell the AI on it to stop notifications after 8:30 PM and that doesn’t help either.",
+      "subcategory_tags": [
+        "notification_community_issues",
+        "ai_reliability_bugs"
+      ]
+    },
     {
       "review_id": "d038ebec-fef5-4f60-9ab1-e19d334773d2",
       "source": "google_play",
@@ -8739,17 +8751,6 @@
       "text": "AI stopped working this morning. not sure what the problem is. I've restarted the app and my phone and the app and firmware are up to date. Anyone else experiencing issues?",
       "subcategory_tags": [
         "ai_reliability_bugs"
-      ]
-    },
-    {
-      "review_id": "14515985475",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-09-05T20:08:06-07:00",
-      "text": "The AI in whoop absolutely sucks. It will repeatedly ask questions for which you already provided detailed answers. It’s sleep tracker will miss large blocks of sleep time which throws of all recovery stats and which the app/AI use for guidance/coaching. It’s to the point where if I have a basic question google can answer it way better than the whoop AI can. Useless product. Going in the trash.",
-      "subcategory_tags": [
-        "ai_reliability_bugs",
-        "sleep_accuracy"
       ]
     }
   ],
@@ -12245,6 +12246,28 @@
   ],
   "ui_ux": [
     {
+      "review_id": "ed7a786e-7f4e-4508-9b07-ee88f53cf6ab",
+      "source": "google_play",
+      "rating": 3,
+      "date": "2026-12-22T17:19:42+00:00",
+      "text": "so I've been a whooper for over 2300 days. love the product but I have to say the new app is awful so instead of 5 stars I give 3 with the hope someone sees this and rethinks the decision to make the screen timeout during activities. also the new activity ui is also no good. can't understand what you were \"fixing\". can live with the busy clunky new ui but the screen timing out is just so frustrating.",
+      "subcategory_tags": [
+        "redesign_regression",
+        "feature_ui_friction"
+      ]
+    },
+    {
+      "review_id": "14941545073",
+      "source": "app_store",
+      "rating": 4,
+      "date": "2026-12-21T08:52:41-07:00",
+      "text": "Pretty good App! One problem I have is it will notify me when it’s time to wind down at night and sometimes I’m already sleeping and it wakes me up. I tried to find a way to turn that off in settings, but that is not possible. I tried to tell the AI on it to stop notifications after 8:30 PM and that doesn’t help either.",
+      "subcategory_tags": [
+        "notification_community_issues",
+        "ai_reliability_bugs"
+      ]
+    },
+    {
       "review_id": "14938302699",
       "source": "app_store",
       "rating": 3,
@@ -12556,29 +12579,20 @@
         "upsell_pressure",
         "billing_disputes"
       ]
-    },
-    {
-      "review_id": "14702086943",
-      "source": "app_store",
-      "rating": 4,
-      "date": "2026-10-23T10:29:33-07:00",
-      "text": "We all want the weekly community stats posted, which you took down a few months ago in August 2026.",
-      "subcategory_tags": [
-        "notification_community_issues"
-      ]
-    },
-    {
-      "review_id": "14700849548",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-10-23T04:34:36-07:00",
-      "text": "Layout completely messed up and unusable on iPhone dop",
-      "subcategory_tags": [
-        "device_rendering_bugs"
-      ]
     }
   ],
   "redesign_regression": [
+    {
+      "review_id": "ed7a786e-7f4e-4508-9b07-ee88f53cf6ab",
+      "source": "google_play",
+      "rating": 3,
+      "date": "2026-12-22T17:19:42+00:00",
+      "text": "so I've been a whooper for over 2300 days. love the product but I have to say the new app is awful so instead of 5 stars I give 3 with the hope someone sees this and rethinks the decision to make the screen timeout during activities. also the new activity ui is also no good. can't understand what you were \"fixing\". can live with the busy clunky new ui but the screen timing out is just so frustrating.",
+      "subcategory_tags": [
+        "redesign_regression",
+        "feature_ui_friction"
+      ]
+    },
     {
       "review_id": "14938302699",
       "source": "app_store",
@@ -12910,17 +12924,6 @@
       "subcategory_tags": [
         "redesign_regression"
       ]
-    },
-    {
-      "review_id": "14233516292",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-06-27T09:55:18-07:00",
-      "text": "When trying to review a previous days activities, the app is hard to go back a day or more. Then when you get there and review an activity and back out to review another on that same previous day it kicks you back to today. So you must struggle to get back to the previous day and review the next activity. The app seems to have touch sensitive areas that are smaller than the button appears to be. Needs to be less of a pain to use this app with all the layers of menus within each other.",
-      "subcategory_tags": [
-        "redesign_regression",
-        "feature_ui_friction"
-      ]
     }
   ],
   "device_rendering_bugs": [
@@ -13241,6 +13244,17 @@
     }
   ],
   "feature_ui_friction": [
+    {
+      "review_id": "ed7a786e-7f4e-4508-9b07-ee88f53cf6ab",
+      "source": "google_play",
+      "rating": 3,
+      "date": "2026-12-22T17:19:42+00:00",
+      "text": "so I've been a whooper for over 2300 days. love the product but I have to say the new app is awful so instead of 5 stars I give 3 with the hope someone sees this and rethinks the decision to make the screen timeout during activities. also the new activity ui is also no good. can't understand what you were \"fixing\". can live with the busy clunky new ui but the screen timing out is just so frustrating.",
+      "subcategory_tags": [
+        "redesign_regression",
+        "feature_ui_friction"
+      ]
+    },
     {
       "review_id": "ab4fa2ee-3492-4478-af31-64202abe080d",
       "source": "google_play",
@@ -13572,19 +13586,20 @@
         "activity_detection",
         "feature_ui_friction"
       ]
-    },
-    {
-      "review_id": "14331113883",
-      "source": "app_store",
-      "rating": 4,
-      "date": "2026-07-21T10:09:47-07:00",
-      "text": "Genuinely incredible. But please improve the strength trainer UI!! It really needs some work, and the exercise catalog there",
-      "subcategory_tags": [
-        "feature_ui_friction"
-      ]
     }
   ],
   "notification_community_issues": [
+    {
+      "review_id": "14941545073",
+      "source": "app_store",
+      "rating": 4,
+      "date": "2026-12-21T08:52:41-07:00",
+      "text": "Pretty good App! One problem I have is it will notify me when it’s time to wind down at night and sometimes I’m already sleeping and it wakes me up. I tried to find a way to turn that off in settings, but that is not possible. I tried to tell the AI on it to stop notifications after 8:30 PM and that doesn’t help either.",
+      "subcategory_tags": [
+        "notification_community_issues",
+        "ai_reliability_bugs"
+      ]
+    },
     {
       "review_id": "14872871505",
       "source": "app_store",
@@ -13915,16 +13930,6 @@
       "text": "I have journaling off in the app and every day I’m constantly receiving notifications to start journaling. Of course there are no options to just disable this.",
       "subcategory_tags": [
         "ai_autonomy",
-        "notification_community_issues"
-      ]
-    },
-    {
-      "review_id": "22fcd3aa-b0db-458e-b27a-3e858968c7b1",
-      "source": "google_play",
-      "rating": 4,
-      "date": "2026-04-11T04:16:14",
-      "text": "Great functions, good software, just the community feature has a bug that didn't get fixed for me yet so I can't see the chat.",
-      "subcategory_tags": [
         "notification_community_issues"
       ]
     }
