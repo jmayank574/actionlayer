@@ -1,5 +1,33 @@
 [
   {
+    "review_id": "e8365d87-bf97-4457-9b62-6ca0e28e0a33",
+    "source": "google_play",
+    "rating": 5,
+    "date": "2026-12-23T13:43:28+00:00",
+    "text": "Simply the best 👌 No notes. Im a solid customer!",
+    "parent_category_tags": [
+      "nan"
+    ],
+    "subcategory_tags": [
+      "nan"
+    ]
+  },
+  {
+    "review_id": "5fa849c2-5493-4266-93ea-d2c2d9a8dd2a",
+    "source": "google_play",
+    "rating": 4,
+    "date": "2026-12-23T13:21:49+00:00",
+    "text": "the app is great I love it, its just a bit pricey, other then that I would love if they add a widget that showed your streak. I think it would be a great idea to see your streak when you turn on your phone(on your wallpaper) with out opening the app.",
+    "parent_category_tags": [
+      "pricing_billing",
+      "feature_requests"
+    ],
+    "subcategory_tags": [
+      "price_value_perception",
+      "missing_metrics"
+    ]
+  },
+  {
     "review_id": "ed7a786e-7f4e-4508-9b07-ee88f53cf6ab",
     "source": "google_play",
     "rating": 3,
@@ -12,6 +40,49 @@
     "subcategory_tags": [
       "redesign_regression",
       "feature_ui_friction"
+    ]
+  },
+  {
+    "review_id": "14945459844",
+    "source": "app_store",
+    "rating": 3,
+    "date": "2026-12-22T07:57:49-07:00",
+    "text": "If the app has more language. Should be better.",
+    "parent_category_tags": [
+      "localization"
+    ],
+    "subcategory_tags": [
+      "missing_language_support"
+    ]
+  },
+  {
+    "review_id": "14945365919",
+    "source": "app_store",
+    "rating": 1,
+    "date": "2026-12-22T07:31:14-07:00",
+    "text": "The newest update does not work. Did an elliptical exercise. with a max effort and it registered everything as a zone zero. Today, I did a treadmill exercise, 15% incline, 3 mph, 20 minutes, average heart rate according to Whoop was 110, abbs was running in the background while I was watching a movie. As soon as I turned the movie off and pulled up the Whoop app in order to end my workout, it shot up to 165. Been wearing this for almost 2 years never seen issues like this.",
+    "parent_category_tags": [
+      "app_stability",
+      "data_accuracy",
+      "data_accuracy"
+    ],
+    "subcategory_tags": [
+      "update_failures",
+      "metric_accuracy",
+      "activity_detection"
+    ]
+  },
+  {
+    "review_id": "14944930790",
+    "source": "app_store",
+    "rating": 5,
+    "date": "2026-12-22T05:28:12-07:00",
+    "text": "Changed my life for great awareness",
+    "parent_category_tags": [
+      "nan"
+    ],
+    "subcategory_tags": [
+      "nan"
     ]
   },
   {

@@ -1,6 +1,17 @@
 {
   "pricing_billing": [
     {
+      "review_id": "5fa849c2-5493-4266-93ea-d2c2d9a8dd2a",
+      "source": "google_play",
+      "rating": 4,
+      "date": "2026-12-23T13:21:49+00:00",
+      "text": "the app is great I love it, its just a bit pricey, other then that I would love if they add a widget that showed your streak. I think it would be a great idea to see your streak when you turn on your phone(on your wallpaper) with out opening the app.",
+      "subcategory_tags": [
+        "price_value_perception",
+        "missing_metrics"
+      ]
+    },
+    {
       "review_id": "5854532b-5924-4e4a-909f-6d4189ba456e",
       "source": "google_play",
       "rating": 1,
@@ -334,19 +345,20 @@
         "billing_disputes",
         "plan_trial_structure"
       ]
-    },
-    {
-      "review_id": "14820911139",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-11-22T07:00:04-07:00",
-      "text": "Whoop is all HRV…if it’s high you’re in the green…low, yellow or red. I’ve had Whoop for over 4 years. Switching to Hume band!",
-      "subcategory_tags": [
-        "price_value_perception"
-      ]
     }
   ],
   "price_value_perception": [
+    {
+      "review_id": "5fa849c2-5493-4266-93ea-d2c2d9a8dd2a",
+      "source": "google_play",
+      "rating": 4,
+      "date": "2026-12-23T13:21:49+00:00",
+      "text": "the app is great I love it, its just a bit pricey, other then that I would love if they add a widget that showed your streak. I think it would be a great idea to see your streak when you turn on your phone(on your wallpaper) with out opening the app.",
+      "subcategory_tags": [
+        "price_value_perception",
+        "missing_metrics"
+      ]
+    },
     {
       "review_id": "5854532b-5924-4e4a-909f-6d4189ba456e",
       "source": "google_play",
@@ -682,17 +694,6 @@
         "support_resolution_quality",
         "price_value_perception",
         "personalization_use_case_fit"
-      ]
-    },
-    {
-      "review_id": "b56caffe-67a9-48af-a987-9e0d36e8750f",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-11-13T00:16:17+00:00",
-      "text": "So many fake reviews glorifying this terrible item... It isn't finished like fitbit. Expensive and the app is just terrible. You literally waste money on their advertising, not research and quality.",
-      "subcategory_tags": [
-        "price_value_perception",
-        "build_quality_perception"
       ]
     }
   ],
@@ -6254,6 +6255,18 @@
   ],
   "data_accuracy": [
     {
+      "review_id": "14945365919",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-22T07:31:14-07:00",
+      "text": "The newest update does not work. Did an elliptical exercise. with a max effort and it registered everything as a zone zero. Today, I did a treadmill exercise, 15% incline, 3 mph, 20 minutes, average heart rate according to Whoop was 110, abbs was running in the background while I was watching a movie. As soon as I turned the movie off and pulled up the Whoop app in order to end my workout, it shot up to 165. Been wearing this for almost 2 years never seen issues like this.",
+      "subcategory_tags": [
+        "update_failures",
+        "metric_accuracy",
+        "activity_detection"
+      ]
+    },
+    {
       "review_id": "14938887649",
       "source": "app_store",
       "rating": 2,
@@ -6592,21 +6605,21 @@
         "ai_reliability_bugs",
         "support_resolution_quality"
       ]
-    },
-    {
-      "review_id": "6f1c869c-2017-4c25-b05c-cd4b00b3bc28",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2026-11-07T10:14:00+00:00",
-      "text": "Several display issues and highly inaccurate estimates. This is marketed as a high-end product, but it falls well short of expectations. Not worth the price.",
-      "subcategory_tags": [
-        "device_rendering_bugs",
-        "metric_accuracy",
-        "price_value_perception"
-      ]
     }
   ],
   "metric_accuracy": [
+    {
+      "review_id": "14945365919",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-22T07:31:14-07:00",
+      "text": "The newest update does not work. Did an elliptical exercise. with a max effort and it registered everything as a zone zero. Today, I did a treadmill exercise, 15% incline, 3 mph, 20 minutes, average heart rate according to Whoop was 110, abbs was running in the background while I was watching a movie. As soon as I turned the movie off and pulled up the Whoop app in order to end my workout, it shot up to 165. Been wearing this for almost 2 years never seen issues like this.",
+      "subcategory_tags": [
+        "update_failures",
+        "metric_accuracy",
+        "activity_detection"
+      ]
+    },
     {
       "review_id": "14938887649",
       "source": "app_store",
@@ -6943,20 +6956,21 @@
         "support_resolution_quality",
         "price_value_perception"
       ]
-    },
-    {
-      "review_id": "14728300407",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-10-29T21:59:47-07:00",
-      "text": "Stop the calorie counting, Whoop. Showing I burned my BMR daily despite exercising and moving, tracking strain, is dangerous!! Imagine I was a young impressionable mind or  someone with a bad relationship with food, you want them to eat 800 calories a day to lose weight?? Do better. Your algorithm isn't all that.",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "personalization_use_case_fit"
-      ]
     }
   ],
   "activity_detection": [
+    {
+      "review_id": "14945365919",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-22T07:31:14-07:00",
+      "text": "The newest update does not work. Did an elliptical exercise. with a max effort and it registered everything as a zone zero. Today, I did a treadmill exercise, 15% incline, 3 mph, 20 minutes, average heart rate according to Whoop was 110, abbs was running in the background while I was watching a movie. As soon as I turned the movie off and pulled up the Whoop app in order to end my workout, it shot up to 165. Been wearing this for almost 2 years never seen issues like this.",
+      "subcategory_tags": [
+        "update_failures",
+        "metric_accuracy",
+        "activity_detection"
+      ]
+    },
     {
       "review_id": "d038ebec-fef5-4f60-9ab1-e19d334773d2",
       "source": "google_play",
@@ -7303,18 +7317,6 @@
         "activity_detection",
         "metric_accuracy",
         "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "14405269913",
-      "source": "app_store",
-      "rating": 3,
-      "date": "2026-08-08T21:16:51-07:00",
-      "text": "Somtimes the app dosent recognize the nap ,timing your workout and counting steps",
-      "subcategory_tags": [
-        "sleep_accuracy",
-        "activity_detection",
-        "metric_accuracy"
       ]
     }
   ],
@@ -11216,6 +11218,18 @@
   ],
   "app_stability": [
     {
+      "review_id": "14945365919",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-22T07:31:14-07:00",
+      "text": "The newest update does not work. Did an elliptical exercise. with a max effort and it registered everything as a zone zero. Today, I did a treadmill exercise, 15% incline, 3 mph, 20 minutes, average heart rate according to Whoop was 110, abbs was running in the background while I was watching a movie. As soon as I turned the movie off and pulled up the Whoop app in order to end my workout, it shot up to 165. Been wearing this for almost 2 years never seen issues like this.",
+      "subcategory_tags": [
+        "update_failures",
+        "metric_accuracy",
+        "activity_detection"
+      ]
+    },
+    {
       "review_id": "c4e13ce5-d11d-4cda-8ec6-b32e9eeac8c7",
       "source": "google_play",
       "rating": 2,
@@ -11542,16 +11556,6 @@
       "rating": 1,
       "date": "2026-08-23T20:39:55-07:00",
       "text": "Journal entry feature continues to pop up for the same day",
-      "subcategory_tags": [
-        "crashes_freezes"
-      ]
-    },
-    {
-      "review_id": "14447297787",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-08-19T08:42:05-07:00",
-      "text": "Overall a great App for tracking vitals and for deep dive. However, the App needs a lot of work in a few deep dives. Whenever i open the deepdive on Sleep, my App crashes. I need to close the App and open again. Almost no incentive to open deep dives on the App, which defeats the purpose of all the tracking. Product team needs to take a closer look at this and fix it",
       "subcategory_tags": [
         "crashes_freezes"
       ]
@@ -11900,6 +11904,18 @@
   ],
   "update_failures": [
     {
+      "review_id": "14945365919",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-22T07:31:14-07:00",
+      "text": "The newest update does not work. Did an elliptical exercise. with a max effort and it registered everything as a zone zero. Today, I did a treadmill exercise, 15% incline, 3 mph, 20 minutes, average heart rate according to Whoop was 110, abbs was running in the background while I was watching a movie. As soon as I turned the movie off and pulled up the Whoop app in order to end my workout, it shot up to 165. Been wearing this for almost 2 years never seen issues like this.",
+      "subcategory_tags": [
+        "update_failures",
+        "metric_accuracy",
+        "activity_detection"
+      ]
+    },
+    {
       "review_id": "c4e13ce5-d11d-4cda-8ec6-b32e9eeac8c7",
       "source": "google_play",
       "rating": 2,
@@ -12229,18 +12245,6 @@
         "activity_detection",
         "crashes_freezes",
         "update_failures"
-      ]
-    },
-    {
-      "review_id": "e966a2fd-cc32-478a-aabe-88a38baf3921",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-03-03T03:18:19",
-      "text": "app crashing during strenght training after the new update. FIX THE APP. Charges $300 for subscription and app keeps crashing. waste",
-      "subcategory_tags": [
-        "crashes_freezes",
-        "update_failures",
-        "price_value_perception"
       ]
     }
   ],
@@ -14952,6 +14956,16 @@
   ],
   "localization": [
     {
+      "review_id": "14945459844",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-22T07:57:49-07:00",
+      "text": "If the app has more language. Should be better.",
+      "subcategory_tags": [
+        "missing_language_support"
+      ]
+    },
+    {
       "review_id": "14936106108",
       "source": "app_store",
       "rating": 2,
@@ -15247,19 +15261,19 @@
         "sleep_satisfaction",
         "missing_language_support"
       ]
-    },
-    {
-      "review_id": "14137460561",
-      "source": "app_store",
-      "rating": 5,
-      "date": "2026-06-02T19:18:54-07:00",
-      "text": "Arabic language support would be a wonderful addition to the whoop app . It would help make this exceptional platform more accessible to millions of Arabic-speaking users worldwide .\n\nLooking forward to seeing it in future updates.",
-      "subcategory_tags": [
-        "missing_language_support"
-      ]
     }
   ],
   "missing_language_support": [
+    {
+      "review_id": "14945459844",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-22T07:57:49-07:00",
+      "text": "If the app has more language. Should be better.",
+      "subcategory_tags": [
+        "missing_language_support"
+      ]
+    },
     {
       "review_id": "ec04ea7b-4191-455c-91fe-c599f9016d16",
       "source": "google_play",
@@ -15554,17 +15568,6 @@
       "subcategory_tags": [
         "missing_language_support"
       ]
-    },
-    {
-      "review_id": "13971403091",
-      "source": "app_store",
-      "rating": 4,
-      "date": "2026-04-18T08:17:25-07:00",
-      "text": "Allow us to select language of the App please, too much English terms hard to understand.",
-      "subcategory_tags": [
-        "english_jargon_complexity",
-        "missing_language_support"
-      ]
     }
   ],
   "english_jargon_complexity": [
@@ -15671,6 +15674,17 @@
     }
   ],
   "feature_requests": [
+    {
+      "review_id": "5fa849c2-5493-4266-93ea-d2c2d9a8dd2a",
+      "source": "google_play",
+      "rating": 4,
+      "date": "2026-12-23T13:21:49+00:00",
+      "text": "the app is great I love it, its just a bit pricey, other then that I would love if they add a widget that showed your streak. I think it would be a great idea to see your streak when you turn on your phone(on your wallpaper) with out opening the app.",
+      "subcategory_tags": [
+        "price_value_perception",
+        "missing_metrics"
+      ]
+    },
     {
       "review_id": "14938302699",
       "source": "app_store",
@@ -15988,16 +16002,6 @@
       "text": "I’m 5 days in and enjoying the information so far, but I’m noticing that journal items designated to auto import from Apple health are not importing properly no matter what I do. It’s missing a lot of that information. There’s other variances I’m noticing compared to my Apple Watch (opposite wrist), but I’m chocking those up to the expected differences in calculation methods.\n\nImportant: I have verified multiple times per day that the permissions are there for whoop to import data from Apple health to the whoop journal, the only thing left to try is to completely disconnect Apple health from whoop and reconnect it.\n\nEdit: turned off all Apple sync and reenabled. That seems to have done the trick with getting the journal to properly sync.",
       "subcategory_tags": [
         "third_party_integration"
-      ]
-    },
-    {
-      "review_id": "14761595744",
-      "source": "app_store",
-      "rating": 3,
-      "date": "2026-11-07T05:30:46-07:00",
-      "text": "I think this would be a better app if we had the capability to log our calories. It would be very simple. Use the camera so that I can scan the SKU of the food you’re going to eat you should have all the information needed",
-      "subcategory_tags": [
-        "missing_metrics"
       ]
     }
   ],
@@ -16340,6 +16344,17 @@
   ],
   "missing_metrics": [
     {
+      "review_id": "5fa849c2-5493-4266-93ea-d2c2d9a8dd2a",
+      "source": "google_play",
+      "rating": 4,
+      "date": "2026-12-23T13:21:49+00:00",
+      "text": "the app is great I love it, its just a bit pricey, other then that I would love if they add a widget that showed your streak. I think it would be a great idea to see your streak when you turn on your phone(on your wallpaper) with out opening the app.",
+      "subcategory_tags": [
+        "price_value_perception",
+        "missing_metrics"
+      ]
+    },
+    {
       "review_id": "14938302699",
       "source": "app_store",
       "rating": 3,
@@ -16658,16 +16673,6 @@
       "subcategory_tags": [
         "missing_metrics",
         "personalization_use_case_fit"
-      ]
-    },
-    {
-      "review_id": "db1c381f-7c2a-495c-b015-a22688a21913",
-      "source": "google_play",
-      "rating": 5,
-      "date": "2026-08-04T03:51:00",
-      "text": "did the new update remove stress bar?",
-      "subcategory_tags": [
-        "missing_metrics"
       ]
     }
   ],
