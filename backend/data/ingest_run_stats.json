@@ -1,62 +1,64 @@
 {
-  "generated_at": "2026-12-23T19:29:57.542072",
+  "generated_at": "2026-12-24T19:26:38.207399",
   "product": "WHOOP",
   "sources": {
     "google_play": {
-      "total": 3062,
+      "total": 3064,
       "date_range": [
         "2017-08-25T20:34:31",
-        "2026-12-22T17:19:42"
+        "2026-12-23T13:43:28"
       ],
       "rating_distribution": {
         "1": 1144,
         "2": 383,
         "3": 349,
-        "4": 288,
-        "5": 898
+        "4": 289,
+        "5": 899
       },
       "avg_length_words": 37.6
     },
     "app_store": {
-      "total": 895,
+      "total": 898,
       "date_range": [
         "2025-11-17T19:06:49",
-        "2026-12-21T10:03:46"
+        "2026-12-22T07:57:49"
       ],
       "rating_distribution": {
-        "1": 259,
+        "1": 260,
         "2": 80,
-        "3": 88,
+        "3": 89,
         "4": 84,
-        "5": 384
+        "5": 385
       },
       "avg_length_words": 52.2
     }
   },
   "combined": {
-    "total": 3957,
+    "total": 3962,
     "date_range": [
       "2017-08-25T20:34:31",
-      "2026-12-22T17:19:42"
+      "2026-12-23T13:43:28"
     ],
     "rating_distribution": {
-      "1": 1403,
+      "1": 1404,
       "2": 463,
-      "3": 437,
-      "4": 372,
-      "5": 1282
+      "3": 438,
+      "4": 373,
+      "5": 1284
     },
     "avg_length_words": 40.9
   },
   "drop_counts": {
-    "dropped_empty_or_short": 492,
+    "dropped_empty_or_short": 527,
     "dropped_duplicate": 0
   },
-  "issues": [],
+  "issues": [
+    "App Store: hit Apple's 10-page RSS cap (~500 reviews) \u2014 this is a limit of Apple's public feed, not a failure of the pull. Apple does not expose full review history through any public endpoint."
+  ],
   "merge_counts": {
-    "new": 4,
+    "new": 5,
     "updated": 0,
-    "unchanged": 3267,
-    "carried_over": 686
+    "unchanged": 3484,
+    "carried_over": 473
   }
 }
