@@ -1,5 +1,48 @@
 [
   {
+    "review_id": "e1d21f44-837c-463e-8529-9f890fb4e540",
+    "source": "google_play",
+    "rating": 1,
+    "date": "2026-12-24T11:22:29+00:00",
+    "text": "I was charged a shipping fee when I cancelled my free trial even though I was not shipped a device as part of the trial as I already had one.",
+    "parent_category_tags": [
+      "pricing_billing"
+    ],
+    "subcategory_tags": [
+      "billing_disputes"
+    ]
+  },
+  {
+    "review_id": "14951564881",
+    "source": "app_store",
+    "rating": 5,
+    "date": "2026-12-23T19:55:19-07:00",
+    "text": "Whoop has helped me so much, if I could I would kiss the owner",
+    "parent_category_tags": [
+      "nan"
+    ],
+    "subcategory_tags": [
+      "nan"
+    ]
+  },
+  {
+    "review_id": "14949890214",
+    "source": "app_store",
+    "rating": 2,
+    "date": "2026-12-23T09:47:08-07:00",
+    "text": "Love the product, but wish the customer service was better. Multiple ai bots and tickets submitted just to get a replacement for a defective band. Took 9 emails and over 30 days before I got a human. Wrong band was sent and then they sent me 10% off to get a new one. Love the stats and what it’s done for my health but put a few more humans on the customer service side.",
+    "parent_category_tags": [
+      "customer_support",
+      "customer_support",
+      "customer_support"
+    ],
+    "subcategory_tags": [
+      "ai_only_support_channel",
+      "support_responsiveness",
+      "support_resolution_quality"
+    ]
+  },
+  {
     "review_id": "e8365d87-bf97-4457-9b62-6ca0e28e0a33",
     "source": "google_play",
     "rating": 5,

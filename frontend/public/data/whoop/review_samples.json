@@ -1,6 +1,16 @@
 {
   "pricing_billing": [
     {
+      "review_id": "e1d21f44-837c-463e-8529-9f890fb4e540",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-24T11:22:29+00:00",
+      "text": "I was charged a shipping fee when I cancelled my free trial even though I was not shipped a device as part of the trial as I already had one.",
+      "subcategory_tags": [
+        "billing_disputes"
+      ]
+    },
+    {
       "review_id": "5fa849c2-5493-4266-93ea-d2c2d9a8dd2a",
       "source": "google_play",
       "rating": 4,
@@ -329,21 +339,6 @@
         "billing_disputes",
         "support_responsiveness",
         "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "14828376724",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-11-24T04:28:15-07:00",
-      "text": "I actually think WHOOP can be a very useful product when it works properly. The concept is good, the data can be helpful, and I understand why people like it.\n\nUnfortunately, my experience has been ruined by unreliable tracking and some of the worst customer service I have dealt with.\n\nMy WHOOP has repeatedly failed to properly detect sleep and activities. I explained multiple times that the band was worn tightly and exactly as instructed, yet support kept falling back on the same excuses about placement instead of seriously considering that the device itself might be the problem.\n\nAt one point, their solution was to tell me to manually start a sleep activity for several nights.\n\nThat is ridiculous.\n\nI am paying for a wearable because it is supposed to automatically track my sleep and activity. If I have to manually tell it when I go to sleep just to make it work properly, then the product is failing at one of its most basic functions.\n\nThe bigger problem, though, is the customer service.\n\nInstead of taking ownership of the issue, I have been passed from representative to representative, asked to repeat troubleshooting, given workarounds, and repeatedly pushed back toward strap placement even after clearly explaining that the device is being worn correctly.\n\nProducts malfunction. That happens. What separates a good company from a bad one is how they handle it.\n\nWHOOP has handled it terribly.\n\nI asked for a replacement or to be allowed to cancel because the product is not functioning reliably for me. Instead, they continue pointing to the 12-month commitment and expect me to keep paying for a device I am actively telling them is not working properly.\n\nAnd yes, the membership may be billed monthly, but it is still a 12-month commitment. That is something people should understand very clearly before signing up.\n\nThe most frustrating part is that I do not even think WHOOP is a bad idea. I think it could be a great product.\n\nBut if something goes wrong, good luck.\n\nMy experience has been endless emails, repetitive troubleshooting, excuses, and a complete unwillingness to take responsibility for the possibility that the device itself may be defective.\n\nWHOOP desperately needs to improve its customer service and stand behind its product.\n\nAt this point, the support experience has been so bad that I would not recommend WHOOP to anyone unless they are comfortable gambling on the device working perfectly — because if it doesn’t, you may be stuck arguing with customer service while they keep charging you anyway.",
-      "subcategory_tags": [
-        "sleep_accuracy",
-        "activity_detection",
-        "support_resolution_quality",
-        "support_responsiveness",
-        "billing_disputes",
-        "plan_trial_structure"
       ]
     }
   ],
@@ -699,6 +694,16 @@
   ],
   "billing_disputes": [
     {
+      "review_id": "e1d21f44-837c-463e-8529-9f890fb4e540",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-24T11:22:29+00:00",
+      "text": "I was charged a shipping fee when I cancelled my free trial even though I was not shipped a device as part of the trial as I already had one.",
+      "subcategory_tags": [
+        "billing_disputes"
+      ]
+    },
+    {
       "review_id": "14930673631",
       "source": "app_store",
       "rating": 1,
@@ -1032,18 +1037,6 @@
       "text": "The instructions to stop auto renew are inaccurate. I haven't found a way to cancel",
       "subcategory_tags": [
         "billing_disputes"
-      ]
-    },
-    {
-      "review_id": "14529226115",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-09-09T06:40:53-07:00",
-      "text": "Beware of subscription scam. Cool product if you love pissing away money. Customer service sucks.",
-      "subcategory_tags": [
-        "billing_disputes",
-        "price_value_perception",
-        "support_responsiveness"
       ]
     }
   ],
@@ -9427,6 +9420,18 @@
   ],
   "customer_support": [
     {
+      "review_id": "14949890214",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-23T09:47:08-07:00",
+      "text": "Love the product, but wish the customer service was better. Multiple ai bots and tickets submitted just to get a replacement for a defective band. Took 9 emails and over 30 days before I got a human. Wrong band was sent and then they sent me 10% off to get a new one. Love the stats and what it’s done for my health but put a few more humans on the customer service side.",
+      "subcategory_tags": [
+        "ai_only_support_channel",
+        "support_responsiveness",
+        "support_resolution_quality"
+      ]
+    },
+    {
       "review_id": "14935122849",
       "source": "app_store",
       "rating": 5,
@@ -9772,22 +9777,21 @@
         "support_resolution_quality",
         "ai_only_support_channel"
       ]
-    },
-    {
-      "review_id": "14635632736",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-10-06T13:10:16-07:00",
-      "text": "Terrible app and terrible service. I tried to sign up for a free blood test, but I was charged $69. When I contacted support, they asked me to return a device I don't even have. There are no real people available in support, and I can't get a clear answer from the AI; it just keeps telling me to cancel the subscription in the app (which I had to download specifically for this), but those options aren't even there for me! Now I have to cancel everything through my bank and get a new card to prevent any further charges. I’m shocked by this kind of service.",
-      "subcategory_tags": [
-        "billing_disputes",
-        "ai_only_support_channel",
-        "support_resolution_quality",
-        "upsell_pressure"
-      ]
     }
   ],
   "support_responsiveness": [
+    {
+      "review_id": "14949890214",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-23T09:47:08-07:00",
+      "text": "Love the product, but wish the customer service was better. Multiple ai bots and tickets submitted just to get a replacement for a defective band. Took 9 emails and over 30 days before I got a human. Wrong band was sent and then they sent me 10% off to get a new one. Love the stats and what it’s done for my health but put a few more humans on the customer service side.",
+      "subcategory_tags": [
+        "ai_only_support_channel",
+        "support_responsiveness",
+        "support_resolution_quality"
+      ]
+    },
     {
       "review_id": "14905083340",
       "source": "app_store",
@@ -10131,21 +10135,21 @@
         "support_resolution_quality",
         "ongoing_disconnects"
       ]
-    },
-    {
-      "review_id": "14267468364",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-07-05T14:03:09-07:00",
-      "text": "I have been a loyal WHOOP member for over six years and have recommended the product to countless friends, family members, athletes, and business colleagues. Unfortunately, my experience with their customer support has completely destroyed the trust I had in the company.\n\nMy account was deleted, resulting in the loss of approximately six years of health, recovery, training, and biometric data. For a company whose entire value proposition revolves around collecting and analyzing long-term personal health data, this is an unacceptable failure.\n\nWhat made the situation even worse was the customer support experience. It took nearly two months of repeated emails and messages just to get meaningful responses and traction on the issue. The support process felt fragmented, slow, and heavily outsourced, with little ownership of the problem and no sense of urgency despite the severity of losing years of irreplaceable data.\n\nAfter months of frustration, the resolution offered was two free months of service. To be clear, six years of personal health history cannot be replaced by two months of membership credit.\n\nThe most disappointing part is that I wasn’t a casual customer. I genuinely believed in WHOOP, paid for the service for years, and actively promoted it to others. Losing my data was devastating. Feeling ignored for two months while trying to get help was even worse.\n\nThe hardware and insights may be good when everything works, but a company’s true character is revealed when something goes wrong. Based on my experience, WHOOP’s customer support and account recovery processes fell far short of what customers should expect from a premium subscription service.\n\nI sincerely hope WHOOP improves its support systems, data protection practices, and escalation procedures so that no other long-term member has to go through what I experienced.",
-      "subcategory_tags": [
-        "support_responsiveness",
-        "support_resolution_quality",
-        "missing_metrics"
-      ]
     }
   ],
   "support_resolution_quality": [
+    {
+      "review_id": "14949890214",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-23T09:47:08-07:00",
+      "text": "Love the product, but wish the customer service was better. Multiple ai bots and tickets submitted just to get a replacement for a defective band. Took 9 emails and over 30 days before I got a human. Wrong band was sent and then they sent me 10% off to get a new one. Love the stats and what it’s done for my health but put a few more humans on the customer service side.",
+      "subcategory_tags": [
+        "ai_only_support_channel",
+        "support_responsiveness",
+        "support_resolution_quality"
+      ]
+    },
     {
       "review_id": "14930673631",
       "source": "app_store",
@@ -10501,21 +10505,21 @@
         "ai_only_support_channel",
         "support_resolution_quality"
       ]
-    },
-    {
-      "review_id": "14467695272",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-08-24T13:06:06-07:00",
-      "text": "Very disappointing customer service experience with WHOOP. I purchased a subscription as a gift for my girlfriend, and she only used it for one year. When I tried to cancel the subscription, I contacted customer service on two different occasions, but they were not able to help me.\n\nBoth times, I was simply referred to send an email instead of having the issue resolved directly. I expected much better customer service, especially when trying to cancel a subscription.\n\nI would not recommend this company based on my experience with their customer service.",
-      "subcategory_tags": [
-        "billing_disputes",
-        "support_responsiveness",
-        "support_resolution_quality"
-      ]
     }
   ],
   "ai_only_support_channel": [
+    {
+      "review_id": "14949890214",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-23T09:47:08-07:00",
+      "text": "Love the product, but wish the customer service was better. Multiple ai bots and tickets submitted just to get a replacement for a defective band. Took 9 emails and over 30 days before I got a human. Wrong band was sent and then they sent me 10% off to get a new one. Love the stats and what it’s done for my health but put a few more humans on the customer service side.",
+      "subcategory_tags": [
+        "ai_only_support_channel",
+        "support_responsiveness",
+        "support_resolution_quality"
+      ]
+    },
     {
       "review_id": "14882679356",
       "source": "app_store",
@@ -10877,17 +10881,6 @@
       "subcategory_tags": [
         "data_sync_delays",
         "ai_only_support_channel"
-      ]
-    },
-    {
-      "review_id": "13827114967",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-03-08T08:25:22-07:00",
-      "text": "As long as OAI - the ai-driven murder for hire company - is a required-to-use part of this platform, I won’t use it. I asked whoop support about it and I got a reply on how to cancel my membership. It was written by AI.  \n\nThis company has gone wildly off the tracks.",
-      "subcategory_tags": [
-        "ai_only_support_channel",
-        "ai_autonomy"
       ]
     }
   ],
