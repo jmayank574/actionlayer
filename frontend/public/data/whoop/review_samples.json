@@ -1736,6 +1736,16 @@
   ],
   "sleep_tracking": [
     {
+      "review_id": "14952983606",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-12-24T05:25:58-07:00",
+      "text": "I’ve been using the whoop for over a year and it has been life changing. It has motivated me to push harder in workouts, get up early to not waste my day away, and to get to sleep early so my sleep score is good. 10/10 i can see myself wearing this into my grave",
+      "subcategory_tags": [
+        "sleep_satisfaction"
+      ]
+    },
+    {
       "review_id": "14932031313",
       "source": "app_store",
       "rating": 5,
@@ -2061,18 +2071,6 @@
         "sleep_alarm_ui",
         "ai_autonomy",
         "crashes_freezes"
-      ]
-    },
-    {
-      "review_id": "14733709530",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-10-31T06:34:08-07:00",
-      "text": "If you want a tracker for calorie counting, steps and overall activity, this is not the device for you. I have used a health tracker for years and this is the worst. The information is inaccurate on a regular basis. The only thing I find it is useful for is tracking sleep but the device is very expensive to be so inaccurate on everything else.",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "sleep_satisfaction",
-        "price_value_perception"
       ]
     }
   ],
@@ -2434,6 +2432,16 @@
   ],
   "sleep_satisfaction": [
     {
+      "review_id": "14952983606",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-12-24T05:25:58-07:00",
+      "text": "I’ve been using the whoop for over a year and it has been life changing. It has motivated me to push harder in workouts, get up early to not waste my day away, and to get to sleep early so my sleep score is good. 10/10 i can see myself wearing this into my grave",
+      "subcategory_tags": [
+        "sleep_satisfaction"
+      ]
+    },
+    {
       "review_id": "14932031313",
       "source": "app_store",
       "rating": 5,
@@ -2735,16 +2743,6 @@
       "rating": 5,
       "date": "2026-09-16T06:34:32-07:00",
       "text": "I love this for tracking my sleep! My sleep score went from 2-3 hours of restorative rest to 4-6hours after adding an air scrubber to my bedroom. Love being able to track my sleep and recovery using my whoop!",
-      "subcategory_tags": [
-        "sleep_satisfaction"
-      ]
-    },
-    {
-      "review_id": "14532558182",
-      "source": "app_store",
-      "rating": 5,
-      "date": "2026-09-10T03:27:40-07:00",
-      "text": "Whoop has helped me recover better. I didn’t realize I was over training. I have also been able to dial in my sleep schedule after years of poor sleep. Data guides change and shows the results of the changes",
       "subcategory_tags": [
         "sleep_satisfaction"
       ]
@@ -9420,6 +9418,17 @@
   ],
   "customer_support": [
     {
+      "review_id": "14953617394",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-24T08:30:38-07:00",
+      "text": "I like Whoop app, it is intuitive and easy to use. However, there is a persistent screen bleed issue that is very annoying and makes certain screens difficult to read. On some screens, I can’t see the first digit of the data, e.g. I can only see the last digit of the heart beats. I did contact customer support and they were unable to help. I am using iPhone 18 Pro with the latest OS and the up-to-date Whoop app. This is something they can easily fix but haven’t.",
+      "subcategory_tags": [
+        "device_rendering_bugs",
+        "support_resolution_quality"
+      ]
+    },
+    {
       "review_id": "14949890214",
       "source": "app_store",
       "rating": 2,
@@ -9764,18 +9773,6 @@
         "strap_clasp_durability",
         "support_resolution_quality",
         "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "c5f8b354-07af-4c8d-a981-b55e9b311d66",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-10-07T10:45:08+00:00",
-      "text": "Terrible customer service. I requested cancellation before my membership renewed, but I was told to cancel through the app—yet the app only allowed me to change my membership, not cancel it. I spent 7 months and more than 20 requests trying to get this resolved. The membership was eventually cancelled, but WHOOP refuses to refund me for a membership I never used. One representative even promised me a refund, but every new representative refuses to honor it. Extremely frustrating and unacceptable",
-      "subcategory_tags": [
-        "billing_disputes",
-        "support_resolution_quality",
-        "ai_only_support_channel"
       ]
     }
   ],
@@ -10139,6 +10136,17 @@
   ],
   "support_resolution_quality": [
     {
+      "review_id": "14953617394",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-24T08:30:38-07:00",
+      "text": "I like Whoop app, it is intuitive and easy to use. However, there is a persistent screen bleed issue that is very annoying and makes certain screens difficult to read. On some screens, I can’t see the first digit of the data, e.g. I can only see the last digit of the heart beats. I did contact customer support and they were unable to help. I am using iPhone 18 Pro with the latest OS and the up-to-date Whoop app. This is something they can easily fix but haven’t.",
+      "subcategory_tags": [
+        "device_rendering_bugs",
+        "support_resolution_quality"
+      ]
+    },
+    {
       "review_id": "14949890214",
       "source": "app_store",
       "rating": 2,
@@ -10490,19 +10498,6 @@
       "text": "I’ve lost 2 sets of workout data in the last 3 weeks. It was certainly taking the data in and measuring while I was working out. And even registered strain. Whoop people can’t figure it out.  I’ve had one for over a year now, so I’m not new to it.  The whole point of this thing is to measure your workouts and it’s stopped being consistent. Caveat emptor",
       "subcategory_tags": [
         "data_sync_delays",
-        "support_resolution_quality"
-      ]
-    },
-    {
-      "review_id": "14473197727",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-08-25T23:51:59-07:00",
-      "text": "I was very satisfied except for the very frequent crashes when you try to move exercises around on a workout plan. After about 4 months, my whoop band stopped working after a short swim (it’s supposed to be waterproof). I asked for help and got AI help, when I told the AI agent what I had attempted to do, followed the new recommendations only to get another AI email giving more recommendations that clearly do not address the fact that its stopped working after going into the water.",
-      "subcategory_tags": [
-        "crashes_freezes",
-        "strap_clasp_durability",
-        "ai_only_support_channel",
         "support_resolution_quality"
       ]
     }
@@ -11211,6 +11206,17 @@
   ],
   "app_stability": [
     {
+      "review_id": "14954778391",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-24T15:19:21-07:00",
+      "text": "I like whoop and had it for a while, but I now get a big black screen after moving to duo and can no longer use my whoop. Tried a bunch of things resetting the phone, removing and disconnecting, etc",
+      "subcategory_tags": [
+        "device_rendering_bugs",
+        "crashes_freezes"
+      ]
+    },
+    {
       "review_id": "14945365919",
       "source": "app_store",
       "rating": 1,
@@ -11542,19 +11548,20 @@
         "ai_only_support_channel",
         "support_resolution_quality"
       ]
-    },
-    {
-      "review_id": "14464977000",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-08-23T20:39:55-07:00",
-      "text": "Journal entry feature continues to pop up for the same day",
-      "subcategory_tags": [
-        "crashes_freezes"
-      ]
     }
   ],
   "crashes_freezes": [
+    {
+      "review_id": "14954778391",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-24T15:19:21-07:00",
+      "text": "I like whoop and had it for a while, but I now get a big black screen after moving to duo and can no longer use my whoop. Tried a bunch of things resetting the phone, removing and disconnecting, etc",
+      "subcategory_tags": [
+        "device_rendering_bugs",
+        "crashes_freezes"
+      ]
+    },
     {
       "review_id": "da9d176f-256d-43fd-acad-3d6ce4201bef",
       "source": "google_play",
@@ -11876,21 +11883,6 @@
       "text": "Since uploading and installing the most recent update, my “sleep” activities have been screwing up in the app. I start the sleep activity like I have for years, but in the morning when I wake and go to end the activity, the blue screen is gone and I am back to the main app and I have to hit “end sleep” 3-4 more times and then shut the app down  in order for it to properly turn off sleep mode.",
       "subcategory_tags": [
         "update_failures",
-        "crashes_freezes"
-      ]
-    },
-    {
-      "review_id": "abc20aac-c89c-4824-9d67-43c978fcbc3e",
-      "source": "google_play",
-      "rating": 4,
-      "date": "2026-08-02T16:08:49",
-      "text": "Monitoring of sleep and recovery ,HRV ,are very good. But many rooms of improvement for the expensive cost of memberships. Ai advice are mainly push you to more exercise and sleep. And data collections , diary are time consuming. It cannot detect activities uncless you log in. customer service are slow. Multiple lag time and hang of app requiring forced close and restore. Ai advice of activities are not medical advice , but its act like one. So I use it just baseline daily monitor.",
-      "subcategory_tags": [
-        "sleep_satisfaction",
-        "price_value_perception",
-        "ai_reliability_bugs",
-        "activity_detection",
-        "support_responsiveness",
         "crashes_freezes"
       ]
     }
@@ -12243,6 +12235,39 @@
   ],
   "ui_ux": [
     {
+      "review_id": "1954f762-c5df-42e7-a390-e10f765dd583",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-25T16:02:55+00:00",
+      "text": "The Whoop app seems excessively complicated, and does not give upfront vitals and other health information. What does recovery mean? Recovery from what? I think it's pseudoscience.",
+      "subcategory_tags": [
+        "redesign_regression",
+        "personalization_use_case_fit"
+      ]
+    },
+    {
+      "review_id": "14954778391",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-24T15:19:21-07:00",
+      "text": "I like whoop and had it for a while, but I now get a big black screen after moving to duo and can no longer use my whoop. Tried a bunch of things resetting the phone, removing and disconnecting, etc",
+      "subcategory_tags": [
+        "device_rendering_bugs",
+        "crashes_freezes"
+      ]
+    },
+    {
+      "review_id": "14953617394",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-24T08:30:38-07:00",
+      "text": "I like Whoop app, it is intuitive and easy to use. However, there is a persistent screen bleed issue that is very annoying and makes certain screens difficult to read. On some screens, I can’t see the first digit of the data, e.g. I can only see the last digit of the heart beats. I did contact customer support and they were unable to help. I am using iPhone 18 Pro with the latest OS and the up-to-date Whoop app. This is something they can easily fix but haven’t.",
+      "subcategory_tags": [
+        "device_rendering_bugs",
+        "support_resolution_quality"
+      ]
+    },
+    {
       "review_id": "ed7a786e-7f4e-4508-9b07-ee88f53cf6ab",
       "source": "google_play",
       "rating": 3,
@@ -12543,42 +12568,20 @@
       "subcategory_tags": [
         "redesign_regression"
       ]
-    },
-    {
-      "review_id": "14714878991",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-10-26T12:41:39-07:00",
-      "text": "Layout messed up in iPhone duo",
-      "subcategory_tags": [
-        "device_rendering_bugs"
-      ]
-    },
-    {
-      "review_id": "14705718569",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-10-24T07:43:42-07:00",
-      "text": "Seems like there’s some good functionality in here somewhere, but the app is impossible to navigate and the AI can’t create anything that it’s supposed to. It says it will create workouts for you and then it never does and you’ll have to enter them manually. just really, really impossible to navigate",
-      "subcategory_tags": [
-        "redesign_regression",
-        "ai_reliability_bugs"
-      ]
-    },
-    {
-      "review_id": "14703363192",
-      "source": "app_store",
-      "rating": 2,
-      "date": "2026-10-23T17:42:41-07:00",
-      "text": "Love the features, loves the tracking and historical data mapping. \n\nNow the bad stuff…. When accessing the iOS app a lot of the text is cut off and you can’t scroll over to see it or flip to landscape mode. Then there’s the constant marketing notifications. Needs work on the dynamic text as I need my iPhone set to enlarge text and it affects my Whoop app display. At this point either fix the issue or issue a full refund.",
-      "subcategory_tags": [
-        "device_rendering_bugs",
-        "upsell_pressure",
-        "billing_disputes"
-      ]
     }
   ],
   "redesign_regression": [
+    {
+      "review_id": "1954f762-c5df-42e7-a390-e10f765dd583",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-25T16:02:55+00:00",
+      "text": "The Whoop app seems excessively complicated, and does not give upfront vitals and other health information. What does recovery mean? Recovery from what? I think it's pseudoscience.",
+      "subcategory_tags": [
+        "redesign_regression",
+        "personalization_use_case_fit"
+      ]
+    },
     {
       "review_id": "ed7a786e-7f4e-4508-9b07-ee88f53cf6ab",
       "source": "google_play",
@@ -12911,19 +12914,31 @@
         "sleep_accuracy",
         "notification_community_issues"
       ]
-    },
-    {
-      "review_id": "f4ace7b9-8404-474d-be30-19a8fcaf54c2",
-      "source": "google_play",
-      "rating": 4,
-      "date": "2026-06-29T05:57:00",
-      "text": "still trying to understand all the capabilities and maneuver around the app",
-      "subcategory_tags": [
-        "redesign_regression"
-      ]
     }
   ],
   "device_rendering_bugs": [
+    {
+      "review_id": "14954778391",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-24T15:19:21-07:00",
+      "text": "I like whoop and had it for a while, but I now get a big black screen after moving to duo and can no longer use my whoop. Tried a bunch of things resetting the phone, removing and disconnecting, etc",
+      "subcategory_tags": [
+        "device_rendering_bugs",
+        "crashes_freezes"
+      ]
+    },
+    {
+      "review_id": "14953617394",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-24T08:30:38-07:00",
+      "text": "I like Whoop app, it is intuitive and easy to use. However, there is a persistent screen bleed issue that is very annoying and makes certain screens difficult to read. On some screens, I can’t see the first digit of the data, e.g. I can only see the last digit of the heart beats. I did contact customer support and they were unable to help. I am using iPhone 18 Pro with the latest OS and the up-to-date Whoop app. This is something they can easily fix but haven’t.",
+      "subcategory_tags": [
+        "device_rendering_bugs",
+        "support_resolution_quality"
+      ]
+    },
     {
       "review_id": "14887299969",
       "source": "app_store",
@@ -13213,29 +13228,6 @@
       "text": "like the app but it takes a long time to sync and update results. also buggy when using an XL phone. does not render properly and some buttons are inaccessible because they are hidden behind the phone buttons or menus.",
       "subcategory_tags": [
         "data_sync_delays",
-        "device_rendering_bugs"
-      ]
-    },
-    {
-      "review_id": "ac6e30ba-648a-4555-85e2-2a3bc677cbd3",
-      "source": "google_play",
-      "rating": 3,
-      "date": "2025-11-02T19:00:09",
-      "text": "latest update broke it. pixel 10 fold, app won't open, constant notifications of app closing on phone. please review. woke up today with it non functional. edit: no support from here, and of course app wouldn't open so couldn't get app support through app. not great support. cleared cache and then cleared storage, finally able to open the app and repair device. I do like the device better than any of my other smart devices (Garmin, Google, fit) but support can be a little light.",
-      "subcategory_tags": [
-        "update_failures",
-        "support_resolution_quality",
-        "device_rendering_bugs"
-      ]
-    },
-    {
-      "review_id": "fa5db173-eb68-4716-8b3a-619a0942501d",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2025-11-02T08:51:28",
-      "text": "Recently the UI has changed and I can't edit certain fields like sleep or naps because the button is too close to the top of the screen",
-      "subcategory_tags": [
-        "sleep_alarm_ui",
         "device_rendering_bugs"
       ]
     }
@@ -15668,6 +15660,17 @@
   ],
   "feature_requests": [
     {
+      "review_id": "1954f762-c5df-42e7-a390-e10f765dd583",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-25T16:02:55+00:00",
+      "text": "The Whoop app seems excessively complicated, and does not give upfront vitals and other health information. What does recovery mean? Recovery from what? I think it's pseudoscience.",
+      "subcategory_tags": [
+        "redesign_regression",
+        "personalization_use_case_fit"
+      ]
+    },
+    {
       "review_id": "5fa849c2-5493-4266-93ea-d2c2d9a8dd2a",
       "source": "google_play",
       "rating": 4,
@@ -15985,16 +15988,6 @@
       "subcategory_tags": [
         "personalization_use_case_fit",
         "ai_reliability_bugs"
-      ]
-    },
-    {
-      "review_id": "14768325643",
-      "source": "app_store",
-      "rating": 5,
-      "date": "2026-11-08T20:23:08-07:00",
-      "text": "I’m 5 days in and enjoying the information so far, but I’m noticing that journal items designated to auto import from Apple health are not importing properly no matter what I do. It’s missing a lot of that information. There’s other variances I’m noticing compared to my Apple Watch (opposite wrist), but I’m chocking those up to the expected differences in calculation methods.\n\nImportant: I have verified multiple times per day that the permissions are there for whoop to import data from Apple health to the whoop journal, the only thing left to try is to completely disconnect Apple health from whoop and reconnect it.\n\nEdit: turned off all Apple sync and reenabled. That seems to have done the trick with getting the journal to properly sync.",
-      "subcategory_tags": [
-        "third_party_integration"
       ]
     }
   ],
@@ -16671,6 +16664,17 @@
   ],
   "personalization_use_case_fit": [
     {
+      "review_id": "1954f762-c5df-42e7-a390-e10f765dd583",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-25T16:02:55+00:00",
+      "text": "The Whoop app seems excessively complicated, and does not give upfront vitals and other health information. What does recovery mean? Recovery from what? I think it's pseudoscience.",
+      "subcategory_tags": [
+        "redesign_regression",
+        "personalization_use_case_fit"
+      ]
+    },
+    {
       "review_id": "14911562474",
       "source": "app_store",
       "rating": 4,
@@ -16997,16 +17001,6 @@
       "text": "Whoop is so great in so many ways. From telling me that my body needs more rest, to telling me my body is fighting off a sickness because my recovery is low and I have had adequate and not overstrained myself, but to sleep and to take it easy. \n\nIt lows my regular menstrual cycles and will start telling me up to five days ahead that it is coming and usually in day two before it arrives, it tells me that my body’s symptoms and they are usually perfectly on point. \n\nI love that it tells me what I my strain should be and if I surpass what the goal was for the day, it tells me keep pushing to hit a certain number to give it an all out day.",
       "subcategory_tags": [
         "sleep_satisfaction",
-        "personalization_use_case_fit"
-      ]
-    },
-    {
-      "review_id": "14521116556",
-      "source": "app_store",
-      "rating": 3,
-      "date": "2026-09-07T05:02:42-07:00",
-      "text": "This is a wonderful idea and product. It offers great feedback, however, it is not designed for people over 60. There is a lot of room for improvement in that department. If I were 35 it would be five stars!",
-      "subcategory_tags": [
         "personalization_use_case_fit"
       ]
     }

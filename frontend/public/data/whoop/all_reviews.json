@@ -1,5 +1,76 @@
 [
   {
+    "review_id": "1954f762-c5df-42e7-a390-e10f765dd583",
+    "source": "google_play",
+    "rating": 1,
+    "date": "2026-12-25T16:02:55+00:00",
+    "text": "The Whoop app seems excessively complicated, and does not give upfront vitals and other health information. What does recovery mean? Recovery from what? I think it's pseudoscience.",
+    "parent_category_tags": [
+      "ui_ux",
+      "feature_requests"
+    ],
+    "subcategory_tags": [
+      "redesign_regression",
+      "personalization_use_case_fit"
+    ]
+  },
+  {
+    "review_id": "14954778391",
+    "source": "app_store",
+    "rating": 1,
+    "date": "2026-12-24T15:19:21-07:00",
+    "text": "I like whoop and had it for a while, but I now get a big black screen after moving to duo and can no longer use my whoop. Tried a bunch of things resetting the phone, removing and disconnecting, etc",
+    "parent_category_tags": [
+      "ui_ux",
+      "app_stability"
+    ],
+    "subcategory_tags": [
+      "device_rendering_bugs",
+      "crashes_freezes"
+    ]
+  },
+  {
+    "review_id": "14953617394",
+    "source": "app_store",
+    "rating": 2,
+    "date": "2026-12-24T08:30:38-07:00",
+    "text": "I like Whoop app, it is intuitive and easy to use. However, there is a persistent screen bleed issue that is very annoying and makes certain screens difficult to read. On some screens, I can’t see the first digit of the data, e.g. I can only see the last digit of the heart beats. I did contact customer support and they were unable to help. I am using iPhone 18 Pro with the latest OS and the up-to-date Whoop app. This is something they can easily fix but haven’t.",
+    "parent_category_tags": [
+      "ui_ux",
+      "customer_support"
+    ],
+    "subcategory_tags": [
+      "device_rendering_bugs",
+      "support_resolution_quality"
+    ]
+  },
+  {
+    "review_id": "14952983606",
+    "source": "app_store",
+    "rating": 5,
+    "date": "2026-12-24T05:25:58-07:00",
+    "text": "I’ve been using the whoop for over a year and it has been life changing. It has motivated me to push harder in workouts, get up early to not waste my day away, and to get to sleep early so my sleep score is good. 10/10 i can see myself wearing this into my grave",
+    "parent_category_tags": [
+      "sleep_tracking"
+    ],
+    "subcategory_tags": [
+      "sleep_satisfaction"
+    ]
+  },
+  {
+    "review_id": "14952846177",
+    "source": "app_store",
+    "rating": 5,
+    "date": "2026-12-24T04:43:15-07:00",
+    "text": "I’ve exercised all\nmy life, this has been life changing on understanding recovery, and making informed decisions for proactive planning.  Highly recommended.",
+    "parent_category_tags": [
+      "nan"
+    ],
+    "subcategory_tags": [
+      "nan"
+    ]
+  },
+  {
     "review_id": "e1d21f44-837c-463e-8529-9f890fb4e540",
     "source": "google_play",
     "rating": 1,
