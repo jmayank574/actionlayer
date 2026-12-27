@@ -1,5 +1,31 @@
 [
   {
+    "review_id": "14958563703",
+    "source": "app_store",
+    "rating": 1,
+    "date": "2026-12-25T15:30:47-07:00",
+    "text": "Very shady way to cancel the membership",
+    "parent_category_tags": [
+      "pricing_billing"
+    ],
+    "subcategory_tags": [
+      "billing_disputes"
+    ]
+  },
+  {
+    "review_id": "14957821322",
+    "source": "app_store",
+    "rating": 5,
+    "date": "2026-12-25T10:59:28-07:00",
+    "text": "Whoop has been the single most impact health and wellness investment I’ve made. The data, tracking, and insights are crucially valuable. Member Since July 2024",
+    "parent_category_tags": [
+      "nan"
+    ],
+    "subcategory_tags": [
+      "nan"
+    ]
+  },
+  {
     "review_id": "1954f762-c5df-42e7-a390-e10f765dd583",
     "source": "google_play",
     "rating": 1,
@@ -12,6 +38,23 @@
     "subcategory_tags": [
       "redesign_regression",
       "personalization_use_case_fit"
+    ]
+  },
+  {
+    "review_id": "14957065667",
+    "source": "app_store",
+    "rating": 1,
+    "date": "2026-12-25T07:02:18-07:00",
+    "text": "The analysis and feedback changes from day to day and makes assumptions that it then corrects in chat but doesn’t change any data. \nAnalysis not based on your personal progress but more how your progress fits into the norms and norms feel skewed towards men. \nI’ve already committed to the year but won’t renew",
+    "parent_category_tags": [
+      "ai_coach",
+      "feature_requests",
+      "pricing_billing"
+    ],
+    "subcategory_tags": [
+      "ai_reliability_bugs",
+      "personalization_use_case_fit",
+      "price_value_perception"
     ]
   },
   {

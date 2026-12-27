@@ -1,6 +1,28 @@
 {
   "pricing_billing": [
     {
+      "review_id": "14958563703",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-25T15:30:47-07:00",
+      "text": "Very shady way to cancel the membership",
+      "subcategory_tags": [
+        "billing_disputes"
+      ]
+    },
+    {
+      "review_id": "14957065667",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-25T07:02:18-07:00",
+      "text": "The analysis and feedback changes from day to day and makes assumptions that it then corrects in chat but doesn’t change any data. \nAnalysis not based on your personal progress but more how your progress fits into the norms and norms feel skewed towards men. \nI’ve already committed to the year but won’t renew",
+      "subcategory_tags": [
+        "ai_reliability_bugs",
+        "personalization_use_case_fit",
+        "price_value_perception"
+      ]
+    },
+    {
       "review_id": "e1d21f44-837c-463e-8529-9f890fb4e540",
       "source": "google_play",
       "rating": 1,
@@ -316,33 +338,21 @@
         "build_quality_perception",
         "price_value_perception"
       ]
-    },
-    {
-      "review_id": "90370378-7b0c-4e7c-b2f0-119ba4b79c64",
-      "source": "google_play",
-      "rating": 3,
-      "date": "2026-11-26T01:39:42+00:00",
-      "text": "great app but missing robust widgets. not as good as the widgets on the idevices. this is disappointing given the expensive annual subscription required to take advantage of the all the insights on my workouts at a glance. I hope the devs level this up for android phones.",
-      "subcategory_tags": [
-        "android_feature_gaps",
-        "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "f3164b47-7817-4058-904c-63e91e1b9879",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-11-25T06:44:31+00:00",
-      "text": "Very disappointed with WHOOP! The strap becomes extremely smelly whenever it gets wet, even while washing hands. I paid over AED 32 for the return shipment through EMX, but received only one missed call and no pickup or tracking information. No proper support from WHOOP. They are quick to charge membership fees but provide poor customer service. I would not recommend WHOOP to anyone! ill change the star if someone contact me as soon as possible i m tired of finding out the solution please assist",
-      "subcategory_tags": [
-        "comfort_fit",
-        "billing_disputes",
-        "support_responsiveness",
-        "price_value_perception"
-      ]
     }
   ],
   "price_value_perception": [
+    {
+      "review_id": "14957065667",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-25T07:02:18-07:00",
+      "text": "The analysis and feedback changes from day to day and makes assumptions that it then corrects in chat but doesn’t change any data. \nAnalysis not based on your personal progress but more how your progress fits into the norms and norms feel skewed towards men. \nI’ve already committed to the year but won’t renew",
+      "subcategory_tags": [
+        "ai_reliability_bugs",
+        "personalization_use_case_fit",
+        "price_value_perception"
+      ]
+    },
     {
       "review_id": "5fa849c2-5493-4266-93ea-d2c2d9a8dd2a",
       "source": "google_play",
@@ -677,22 +687,19 @@
         "metric_accuracy",
         "price_value_perception"
       ]
-    },
-    {
-      "review_id": "14785561870",
-      "source": "app_store",
-      "rating": 2,
-      "date": "2026-11-13T06:24:47-07:00",
-      "text": "As a professional pianist, I spend hours seated playing music, yet WHOOP repeatedly counts thousands of steps from my hand movements.\n\nI reported this issue several times and warned that replacing the tracker wouldn’t fix an algorithm problem. WHOOP sent a replacement anyway, and the problem continues.\n\nIronically, WHOOP just awarded me a “Steady Stepper” achievement for supposedly exceeding 10,000 steps on 25 days!\n\nMy concern goes beyond steps. How can I trust personalized health recommendations based on questionable activity data?\n\nWHOOP offered two months of membership credit, but the underlying issue remains unresolved.\n\nUnlike my Apple Watch, WHOOP requires an expensive annual subscription. I expected better accuracy and technical support.\n\nPremium subscription prices should come with premium reliability—not misleading statistics and congratulatory badges.",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "support_resolution_quality",
-        "price_value_perception",
-        "personalization_use_case_fit"
-      ]
     }
   ],
   "billing_disputes": [
+    {
+      "review_id": "14958563703",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-25T15:30:47-07:00",
+      "text": "Very shady way to cancel the membership",
+      "subcategory_tags": [
+        "billing_disputes"
+      ]
+    },
     {
       "review_id": "e1d21f44-837c-463e-8529-9f890fb4e540",
       "source": "google_play",
@@ -1027,16 +1034,6 @@
       "subcategory_tags": [
         "billing_disputes",
         "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "14537812702",
-      "source": "app_store",
-      "rating": 3,
-      "date": "2026-09-11T10:16:11-07:00",
-      "text": "The instructions to stop auto renew are inaccurate. I haven't found a way to cancel",
-      "subcategory_tags": [
-        "billing_disputes"
       ]
     }
   ],
@@ -8058,6 +8055,18 @@
   ],
   "ai_coach": [
     {
+      "review_id": "14957065667",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-25T07:02:18-07:00",
+      "text": "The analysis and feedback changes from day to day and makes assumptions that it then corrects in chat but doesn’t change any data. \nAnalysis not based on your personal progress but more how your progress fits into the norms and norms feel skewed towards men. \nI’ve already committed to the year but won’t renew",
+      "subcategory_tags": [
+        "ai_reliability_bugs",
+        "personalization_use_case_fit",
+        "price_value_perception"
+      ]
+    },
+    {
       "review_id": "14941545073",
       "source": "app_store",
       "rating": 4,
@@ -8388,19 +8397,21 @@
         "ai_autonomy",
         "crashes_freezes"
       ]
-    },
-    {
-      "review_id": "135f6d5c-08ec-42ed-8ca9-779da071e7a0",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-10-28T02:47:44+00:00",
-      "text": "A half-finished app packed with political messaging and patronising 'coaching'.",
-      "subcategory_tags": [
-        "ai_autonomy"
-      ]
     }
   ],
   "ai_reliability_bugs": [
+    {
+      "review_id": "14957065667",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-25T07:02:18-07:00",
+      "text": "The analysis and feedback changes from day to day and makes assumptions that it then corrects in chat but doesn’t change any data. \nAnalysis not based on your personal progress but more how your progress fits into the norms and norms feel skewed towards men. \nI’ve already committed to the year but won’t renew",
+      "subcategory_tags": [
+        "ai_reliability_bugs",
+        "personalization_use_case_fit",
+        "price_value_perception"
+      ]
+    },
     {
       "review_id": "14941545073",
       "source": "app_store",
@@ -8734,16 +8745,6 @@
       "subcategory_tags": [
         "ai_reliability_bugs",
         "crashes_freezes"
-      ]
-    },
-    {
-      "review_id": "f34769f5-4bf6-4d90-beee-86db5db90ea9",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-09-07T15:41:19+00:00",
-      "text": "AI stopped working this morning. not sure what the problem is. I've restarted the app and my phone and the app and firmware are up to date. Anyone else experiencing issues?",
-      "subcategory_tags": [
-        "ai_reliability_bugs"
       ]
     }
   ],
@@ -15671,6 +15672,18 @@
       ]
     },
     {
+      "review_id": "14957065667",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-25T07:02:18-07:00",
+      "text": "The analysis and feedback changes from day to day and makes assumptions that it then corrects in chat but doesn’t change any data. \nAnalysis not based on your personal progress but more how your progress fits into the norms and norms feel skewed towards men. \nI’ve already committed to the year but won’t renew",
+      "subcategory_tags": [
+        "ai_reliability_bugs",
+        "personalization_use_case_fit",
+        "price_value_perception"
+      ]
+    },
+    {
       "review_id": "5fa849c2-5493-4266-93ea-d2c2d9a8dd2a",
       "source": "google_play",
       "rating": 4,
@@ -15977,17 +15990,6 @@
       "subcategory_tags": [
         "ai_positive_reception",
         "missing_metrics"
-      ]
-    },
-    {
-      "review_id": "14775823770",
-      "source": "app_store",
-      "rating": 2,
-      "date": "2026-11-10T18:49:11-07:00",
-      "text": "Thought this was going to be a good biometric monitor and health coaching option. The AI algorithm continually lectures me on not enough strain when I have repeatedly reported strain levels that wipe me for hours afterwards. It’s not learning or listening and I am tired of being shamed by an Ai bot.",
-      "subcategory_tags": [
-        "personalization_use_case_fit",
-        "ai_reliability_bugs"
       ]
     }
   ],
@@ -16675,6 +16677,18 @@
       ]
     },
     {
+      "review_id": "14957065667",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-25T07:02:18-07:00",
+      "text": "The analysis and feedback changes from day to day and makes assumptions that it then corrects in chat but doesn’t change any data. \nAnalysis not based on your personal progress but more how your progress fits into the norms and norms feel skewed towards men. \nI’ve already committed to the year but won’t renew",
+      "subcategory_tags": [
+        "ai_reliability_bugs",
+        "personalization_use_case_fit",
+        "price_value_perception"
+      ]
+    },
+    {
       "review_id": "14911562474",
       "source": "app_store",
       "rating": 4,
@@ -16991,17 +17005,6 @@
       "subcategory_tags": [
         "personalization_use_case_fit",
         "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "14563984011",
-      "source": "app_store",
-      "rating": 5,
-      "date": "2026-09-18T04:59:30-07:00",
-      "text": "Whoop is so great in so many ways. From telling me that my body needs more rest, to telling me my body is fighting off a sickness because my recovery is low and I have had adequate and not overstrained myself, but to sleep and to take it easy. \n\nIt lows my regular menstrual cycles and will start telling me up to five days ahead that it is coming and usually in day two before it arrives, it tells me that my body’s symptoms and they are usually perfectly on point. \n\nI love that it tells me what I my strain should be and if I surpass what the goal was for the day, it tells me keep pushing to hit a certain number to give it an all out day.",
-      "subcategory_tags": [
-        "sleep_satisfaction",
-        "personalization_use_case_fit"
       ]
     }
   ],
