@@ -1,15 +1,15 @@
 # WHOOP review dataset
 
-Generated 2026-12-26T17:57:11.892558
+Generated 2026-12-27T18:23:26.730021
 
 Every row below came from a live Google Play or Apple App Store response — nothing in this dataset is model-generated, inferred, or backfilled. Counts reflect exactly what each source returned.
 
 ## Since last pull
 
-- New reviews: **5**
+- New reviews: **3**
 - Edited since last seen: 0
-- Returned again, unchanged: 3487
-- Carried over from a prior pull (not returned this time, e.g. aged out of Apple's ~500-review RSS window): 478
+- Returned again, unchanged: 3489
+- Carried over from a prior pull (not returned this time, e.g. aged out of Apple's ~500-review RSS window): 481
 
 ## By source
 
@@ -22,16 +22,16 @@ Every row below came from a live Google Play or Apple App Store response — not
 
 ### app_store
 
-- Total reviews: **904**
-- Date range: 2025-11-17T19:06:49 to 2026-12-24T15:19:21
-- Rating distribution: 1★: 260 | 2★: 82 | 3★: 89 | 4★: 83 | 5★: 390
+- Total reviews: **907**
+- Date range: 2025-11-17T19:06:49 to 2026-12-25T15:30:47
+- Rating distribution: 1★: 262 | 2★: 82 | 3★: 89 | 4★: 83 | 5★: 391
 - Average review length: 52.1 words
 
 ## Combined
 
-- Total reviews: **3970**
+- Total reviews: **3973**
 - Date range: 2017-08-25T20:34:31 to 2026-12-25T16:02:55
-- Rating distribution: 1★: 1406 | 2★: 465 | 3★: 438 | 4★: 372 | 5★: 1289
+- Rating distribution: 1★: 1408 | 2★: 465 | 3★: 438 | 4★: 372 | 5★: 1290
 - Average review length: 40.9 words
 
 ## Filtering applied
