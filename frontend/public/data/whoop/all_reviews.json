@@ -1,5 +1,84 @@
 [
   {
+    "review_id": "e71dffbc-4aa5-4c9f-b032-5a41b539e19e",
+    "source": "google_play",
+    "rating": 1,
+    "date": "2026-12-27T19:43:39+00:00",
+    "text": "I used whoop for over 5 years and now it's an overpriced joke. The app is for shopping. Every page has something for sale: bands, blood tests, a glucose monitor, Natural Cycles. Extend your membership! Refer a friend! The AI coach is terrible. The device resembles an ankle monitor more than a fitness tracker. The Healthspan features are flawed. The step counting is atrocious. Sleep tracking is inaccurate. I used to really love it and now it's laughable and keeps getting costlier.",
+    "parent_category_tags": [
+      "pricing_billing",
+      "pricing_billing",
+      "ai_coach",
+      "data_accuracy",
+      "sleep_tracking",
+      "hardware_wearability"
+    ],
+    "subcategory_tags": [
+      "price_value_perception",
+      "upsell_pressure",
+      "ai_reliability_bugs",
+      "metric_accuracy",
+      "sleep_accuracy",
+      "build_quality_perception"
+    ]
+  },
+  {
+    "review_id": "745284e2-2eb1-430a-9eae-3643624b9288",
+    "source": "google_play",
+    "rating": 1,
+    "date": "2026-12-27T01:12:01+00:00",
+    "text": "Bad experience for me. Tried to use it to track my recovery status and it never seemed accurate. Realized it wasn't for me and tried to cancel. That button isn't available on the app, had to use the desktop website to get it done. Would've been understandable if it just didn't work for me but hiding the cancelation is just terrible and shady.",
+    "parent_category_tags": [
+      "data_accuracy",
+      "pricing_billing"
+    ],
+    "subcategory_tags": [
+      "metric_accuracy",
+      "billing_disputes"
+    ]
+  },
+  {
+    "review_id": "14962581095",
+    "source": "app_store",
+    "rating": 1,
+    "date": "2026-12-26T15:04:24-07:00",
+    "text": "There is nothing special about whoop or the data. It’s not necessarily bad or worse than other apps but it’s exceptionally expensive and why is it $229 a year??? Once you buy a watch like this you should own the watch. It’s absolutely ridiculous for it to be a subscription and then if you do want to cancel they make it insanely hard to find and you have to time it perfectly bc if you cancel early they won’t give you the months you already paid for which is wild.",
+    "parent_category_tags": [
+      "pricing_billing",
+      "pricing_billing"
+    ],
+    "subcategory_tags": [
+      "price_value_perception",
+      "billing_disputes"
+    ]
+  },
+  {
+    "review_id": "14962220025",
+    "source": "app_store",
+    "rating": 3,
+    "date": "2026-12-26T13:00:22-07:00",
+    "text": "Anyone under 18 can’t have their birthday even if it’s a 14 years old as a 18 year old",
+    "parent_category_tags": [
+      "feature_requests"
+    ],
+    "subcategory_tags": [
+      "personalization_use_case_fit"
+    ]
+  },
+  {
+    "review_id": "14960622251",
+    "source": "app_store",
+    "rating": 5,
+    "date": "2026-12-26T05:07:24-07:00",
+    "text": "677 consecutive days of wearing my Whoop!  I love my whoop.  I consistently use the data to drive decisions and help shape life style choices that affect my health.",
+    "parent_category_tags": [
+      "nan"
+    ],
+    "subcategory_tags": [
+      "nan"
+    ]
+  },
+  {
     "review_id": "14958563703",
     "source": "app_store",
     "rating": 1,

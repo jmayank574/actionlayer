@@ -1,6 +1,43 @@
 {
   "pricing_billing": [
     {
+      "review_id": "e71dffbc-4aa5-4c9f-b032-5a41b539e19e",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-27T19:43:39+00:00",
+      "text": "I used whoop for over 5 years and now it's an overpriced joke. The app is for shopping. Every page has something for sale: bands, blood tests, a glucose monitor, Natural Cycles. Extend your membership! Refer a friend! The AI coach is terrible. The device resembles an ankle monitor more than a fitness tracker. The Healthspan features are flawed. The step counting is atrocious. Sleep tracking is inaccurate. I used to really love it and now it's laughable and keeps getting costlier.",
+      "subcategory_tags": [
+        "price_value_perception",
+        "upsell_pressure",
+        "ai_reliability_bugs",
+        "metric_accuracy",
+        "sleep_accuracy",
+        "build_quality_perception"
+      ]
+    },
+    {
+      "review_id": "745284e2-2eb1-430a-9eae-3643624b9288",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-27T01:12:01+00:00",
+      "text": "Bad experience for me. Tried to use it to track my recovery status and it never seemed accurate. Realized it wasn't for me and tried to cancel. That button isn't available on the app, had to use the desktop website to get it done. Would've been understandable if it just didn't work for me but hiding the cancelation is just terrible and shady.",
+      "subcategory_tags": [
+        "metric_accuracy",
+        "billing_disputes"
+      ]
+    },
+    {
+      "review_id": "14962581095",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-26T15:04:24-07:00",
+      "text": "There is nothing special about whoop or the data. It’s not necessarily bad or worse than other apps but it’s exceptionally expensive and why is it $229 a year??? Once you buy a watch like this you should own the watch. It’s absolutely ridiculous for it to be a subscription and then if you do want to cancel they make it insanely hard to find and you have to time it perfectly bc if you cancel early they won’t give you the months you already paid for which is wild.",
+      "subcategory_tags": [
+        "price_value_perception",
+        "billing_disputes"
+      ]
+    },
+    {
       "review_id": "14958563703",
       "source": "app_store",
       "rating": 1,
@@ -304,43 +341,35 @@
       "subcategory_tags": [
         "price_value_perception"
       ]
-    },
-    {
-      "review_id": "14846422777",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-11-28T11:16:48-07:00",
-      "text": "Expensive. And not even updated for duo.",
-      "subcategory_tags": [
-        "price_value_perception",
-        "android_feature_gaps"
-      ]
-    },
-    {
-      "review_id": "14836807182",
-      "source": "app_store",
-      "rating": 5,
-      "date": "2026-11-26T05:37:50-07:00",
-      "text": "Make it cheaper. God I love whoop",
-      "subcategory_tags": [
-        "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "38b21424-9b67-474e-803b-39c8c5433e70",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2026-11-26T09:07:48+00:00",
-      "text": "Not worth it. The sensor is unreliable, the band is stuck on a sensor and will never come off it again. Easily verifiable data, s.a. sleep tracking, was unreliable, so it made it impossible to trust more sophisticated data and analysis. They sent me a replacement tracker, and I also ordered an additional band from them too. The band got stuck on a new sensor and will never come off again. It's hard to get more disappointed with the quality of hardware and accessories. Unjustifiably expensive.",
-      "subcategory_tags": [
-        "sleep_accuracy",
-        "strap_clasp_durability",
-        "build_quality_perception",
-        "price_value_perception"
-      ]
     }
   ],
   "price_value_perception": [
+    {
+      "review_id": "e71dffbc-4aa5-4c9f-b032-5a41b539e19e",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-27T19:43:39+00:00",
+      "text": "I used whoop for over 5 years and now it's an overpriced joke. The app is for shopping. Every page has something for sale: bands, blood tests, a glucose monitor, Natural Cycles. Extend your membership! Refer a friend! The AI coach is terrible. The device resembles an ankle monitor more than a fitness tracker. The Healthspan features are flawed. The step counting is atrocious. Sleep tracking is inaccurate. I used to really love it and now it's laughable and keeps getting costlier.",
+      "subcategory_tags": [
+        "price_value_perception",
+        "upsell_pressure",
+        "ai_reliability_bugs",
+        "metric_accuracy",
+        "sleep_accuracy",
+        "build_quality_perception"
+      ]
+    },
+    {
+      "review_id": "14962581095",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-26T15:04:24-07:00",
+      "text": "There is nothing special about whoop or the data. It’s not necessarily bad or worse than other apps but it’s exceptionally expensive and why is it $229 a year??? Once you buy a watch like this you should own the watch. It’s absolutely ridiculous for it to be a subscription and then if you do want to cancel they make it insanely hard to find and you have to time it perfectly bc if you cancel early they won’t give you the months you already paid for which is wild.",
+      "subcategory_tags": [
+        "price_value_perception",
+        "billing_disputes"
+      ]
+    },
     {
       "review_id": "14957065667",
       "source": "app_store",
@@ -662,34 +691,31 @@
         "price_value_perception",
         "device_rendering_bugs"
       ]
-    },
-    {
-      "review_id": "04d1e850-10b3-4f83-89ac-9ba9b73efa5d",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2026-11-16T03:38:39+00:00",
-      "text": "While it's helpful to see how you slept for the night, I'm not convinced this is a good application at this time. I've received alerts that I had a nice bike ride after I'd been sitting at the computer for an hour. After falling asleep for thirty minutes, I've received notifications waking me up to let me know I should get to bed on time. And there have been numerous times where my heart rate reading is inaccurate. my first year is almost up and I won't be renewing.",
-      "subcategory_tags": [
-        "activity_detection",
-        "sleep_accuracy",
-        "metric_accuracy",
-        "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "14793653713",
-      "source": "app_store",
-      "rating": 3,
-      "date": "2026-11-15T05:38:34-07:00",
-      "text": "I’m really disappointed with this device. I have the Whoop with the MG sensor, and it consistently misses my in-bed and wake-up times. The app is also sluggish, and it takes far too long to read my on-demand heart rate. Overall, my Google Fitbit Air does a much better job",
-      "subcategory_tags": [
-        "sleep_accuracy",
-        "metric_accuracy",
-        "price_value_perception"
-      ]
     }
   ],
   "billing_disputes": [
+    {
+      "review_id": "745284e2-2eb1-430a-9eae-3643624b9288",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-27T01:12:01+00:00",
+      "text": "Bad experience for me. Tried to use it to track my recovery status and it never seemed accurate. Realized it wasn't for me and tried to cancel. That button isn't available on the app, had to use the desktop website to get it done. Would've been understandable if it just didn't work for me but hiding the cancelation is just terrible and shady.",
+      "subcategory_tags": [
+        "metric_accuracy",
+        "billing_disputes"
+      ]
+    },
+    {
+      "review_id": "14962581095",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-26T15:04:24-07:00",
+      "text": "There is nothing special about whoop or the data. It’s not necessarily bad or worse than other apps but it’s exceptionally expensive and why is it $229 a year??? Once you buy a watch like this you should own the watch. It’s absolutely ridiculous for it to be a subscription and then if you do want to cancel they make it insanely hard to find and you have to time it perfectly bc if you cancel early they won’t give you the months you already paid for which is wild.",
+      "subcategory_tags": [
+        "price_value_perception",
+        "billing_disputes"
+      ]
+    },
     {
       "review_id": "14958563703",
       "source": "app_store",
@@ -1010,30 +1036,6 @@
       "text": "I have only negative experience with it. Doesn't even let you finish registration without a credit card. why is it mandatory for a fitness tracker?",
       "subcategory_tags": [
         "billing_disputes"
-      ]
-    },
-    {
-      "review_id": "b8a345fa-adab-4442-b03e-0f88fe0f844f",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-09-13T12:17:36+00:00",
-      "text": "ridiculously bad app. the ai will constantly hallucinate, it cannot actually build upon itself and it often reads the metrics you have in incorrectly giving false advice. it also constantly sends notifications with almost no ability to tweak them without fully shutting them off. pretty much a waste, should definitely go with garmin. wish i could get my $250 refunded, cause this program is pretty bad.",
-      "subcategory_tags": [
-        "ai_reliability_bugs",
-        "notification_community_issues",
-        "price_value_perception",
-        "billing_disputes"
-      ]
-    },
-    {
-      "review_id": "516d891d-f053-4a7d-81d8-fd67bbe135fd",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-09-12T10:49:23+00:00",
-      "text": "Bought with a year's subscription included — but there's a dark pattern here. To use the device, you have to hand over card details so they can auto-charge you £350 in a year's time unless you remember to cancel. That's backwards: the burden should be on them to earn my renewal, not on me to remember to stop the charge. Also — no PayPal option, card only, which makes the auto-charge feel even more deliberate.",
-      "subcategory_tags": [
-        "billing_disputes",
-        "price_value_perception"
       ]
     }
   ],
@@ -1385,6 +1387,21 @@
   ],
   "upsell_pressure": [
     {
+      "review_id": "e71dffbc-4aa5-4c9f-b032-5a41b539e19e",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-27T19:43:39+00:00",
+      "text": "I used whoop for over 5 years and now it's an overpriced joke. The app is for shopping. Every page has something for sale: bands, blood tests, a glucose monitor, Natural Cycles. Extend your membership! Refer a friend! The AI coach is terrible. The device resembles an ankle monitor more than a fitness tracker. The Healthspan features are flawed. The step counting is atrocious. Sleep tracking is inaccurate. I used to really love it and now it's laughable and keeps getting costlier.",
+      "subcategory_tags": [
+        "price_value_perception",
+        "upsell_pressure",
+        "ai_reliability_bugs",
+        "metric_accuracy",
+        "sleep_accuracy",
+        "build_quality_perception"
+      ]
+    },
+    {
       "review_id": "14929888894",
       "source": "app_store",
       "rating": 1,
@@ -1718,20 +1735,24 @@
         "price_value_perception",
         "upsell_pressure"
       ]
-    },
-    {
-      "review_id": "c8f874f4-badf-464a-8f43-16f745385ec0",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-05-10T07:38:02",
-      "text": "for $350 you will constantly be asked to make sales for them. this is the Herbalife of fitness tracking.",
-      "subcategory_tags": [
-        "price_value_perception",
-        "upsell_pressure"
-      ]
     }
   ],
   "sleep_tracking": [
+    {
+      "review_id": "e71dffbc-4aa5-4c9f-b032-5a41b539e19e",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-27T19:43:39+00:00",
+      "text": "I used whoop for over 5 years and now it's an overpriced joke. The app is for shopping. Every page has something for sale: bands, blood tests, a glucose monitor, Natural Cycles. Extend your membership! Refer a friend! The AI coach is terrible. The device resembles an ankle monitor more than a fitness tracker. The Healthspan features are flawed. The step counting is atrocious. Sleep tracking is inaccurate. I used to really love it and now it's laughable and keeps getting costlier.",
+      "subcategory_tags": [
+        "price_value_perception",
+        "upsell_pressure",
+        "ai_reliability_bugs",
+        "metric_accuracy",
+        "sleep_accuracy",
+        "build_quality_perception"
+      ]
+    },
     {
       "review_id": "14952983606",
       "source": "app_store",
@@ -2057,21 +2078,24 @@
       "subcategory_tags": [
         "sleep_satisfaction"
       ]
-    },
-    {
-      "review_id": "14739600253",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-11-01T15:08:30-07:00",
-      "text": "Software engineer here. Love whoop (or did) I’ve been using it for over a year now. Bugs happen and are unavoidable but over the past ~3 months there has been a noticeable decrease in the quality of updates with a significant number of bugs. For example: I had a late night and was trying to adjust my alarm on the whoop app (normally set to 5:30) but the alarm option had completely disappeared for a day :/. On top of this they’ve added an AI assistant and it seems there is no way to disable it.",
-      "subcategory_tags": [
-        "sleep_alarm_ui",
-        "ai_autonomy",
-        "crashes_freezes"
-      ]
     }
   ],
   "sleep_accuracy": [
+    {
+      "review_id": "e71dffbc-4aa5-4c9f-b032-5a41b539e19e",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-27T19:43:39+00:00",
+      "text": "I used whoop for over 5 years and now it's an overpriced joke. The app is for shopping. Every page has something for sale: bands, blood tests, a glucose monitor, Natural Cycles. Extend your membership! Refer a friend! The AI coach is terrible. The device resembles an ankle monitor more than a fitness tracker. The Healthspan features are flawed. The step counting is atrocious. Sleep tracking is inaccurate. I used to really love it and now it's laughable and keeps getting costlier.",
+      "subcategory_tags": [
+        "price_value_perception",
+        "upsell_pressure",
+        "ai_reliability_bugs",
+        "metric_accuracy",
+        "sleep_accuracy",
+        "build_quality_perception"
+      ]
+    },
     {
       "review_id": "14930673631",
       "source": "app_store",
@@ -2413,17 +2437,6 @@
         "activity_detection",
         "sleep_accuracy",
         "data_sync_delays"
-      ]
-    },
-    {
-      "review_id": "05dbc152-92c0-4389-9e67-1a0218825825",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2026-09-12T13:32:50+00:00",
-      "text": "used to work really well but now stops tracking randomly while im still wearing it, especially in my sleep",
-      "subcategory_tags": [
-        "data_sync_delays",
-        "sleep_accuracy"
       ]
     }
   ],
@@ -3095,6 +3108,21 @@
   ],
   "hardware_wearability": [
     {
+      "review_id": "e71dffbc-4aa5-4c9f-b032-5a41b539e19e",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-27T19:43:39+00:00",
+      "text": "I used whoop for over 5 years and now it's an overpriced joke. The app is for shopping. Every page has something for sale: bands, blood tests, a glucose monitor, Natural Cycles. Extend your membership! Refer a friend! The AI coach is terrible. The device resembles an ankle monitor more than a fitness tracker. The Healthspan features are flawed. The step counting is atrocious. Sleep tracking is inaccurate. I used to really love it and now it's laughable and keeps getting costlier.",
+      "subcategory_tags": [
+        "price_value_perception",
+        "upsell_pressure",
+        "ai_reliability_bugs",
+        "metric_accuracy",
+        "sleep_accuracy",
+        "build_quality_perception"
+      ]
+    },
+    {
       "review_id": "14939980952",
       "source": "app_store",
       "rating": 4,
@@ -3435,19 +3463,6 @@
         "comfort_fit",
         "billing_disputes",
         "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "14493545320",
-      "source": "app_store",
-      "rating": 2,
-      "date": "2026-08-31T04:45:37-07:00",
-      "text": "As title says, great product and I love it besides the lack of gps. The customer service is terrible. When I had a 4.0, there was a time where it wouldn’t connect to my phone for a few days so I contacted support and they just said to wait and let it run out of battery and try again. So I waited over 2 weeks for this thing to run out and thankfully it connected again. Now with my 5.0, I was at the beach and it fell off while swimming in flat water. I eventually found it with goggles but the clasp was gone (broke off) so I contacted support and they said it’s not covered by warranty so order a new one. Just used $50 to replace with the cheapest band I could. What’s the point of a warranty if it doesn’t cover the band breaking.",
-      "subcategory_tags": [
-        "strap_clasp_durability",
-        "support_resolution_quality",
-        "ongoing_disconnects",
-        "missing_metrics"
       ]
     }
   ],
@@ -4508,6 +4523,21 @@
   ],
   "build_quality_perception": [
     {
+      "review_id": "e71dffbc-4aa5-4c9f-b032-5a41b539e19e",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-27T19:43:39+00:00",
+      "text": "I used whoop for over 5 years and now it's an overpriced joke. The app is for shopping. Every page has something for sale: bands, blood tests, a glucose monitor, Natural Cycles. Extend your membership! Refer a friend! The AI coach is terrible. The device resembles an ankle monitor more than a fitness tracker. The Healthspan features are flawed. The step counting is atrocious. Sleep tracking is inaccurate. I used to really love it and now it's laughable and keeps getting costlier.",
+      "subcategory_tags": [
+        "price_value_perception",
+        "upsell_pressure",
+        "ai_reliability_bugs",
+        "metric_accuracy",
+        "sleep_accuracy",
+        "build_quality_perception"
+      ]
+    },
+    {
       "review_id": "14909293840",
       "source": "app_store",
       "rating": 1,
@@ -4855,17 +4885,6 @@
         "build_quality_perception",
         "ai_only_support_channel",
         "billing_disputes"
-      ]
-    },
-    {
-      "review_id": "0f9cb1c0-d5dd-461c-80a9-4e525017a383",
-      "source": "google_play",
-      "rating": 4,
-      "date": "2025-11-25T03:33:48",
-      "text": "In comparison to the market a good product. In comparison to what is possible in 2025, okay. Company is driven by greed sadly: when they introduced the 5.0 model, they changed the size slightly such that you'd have to buy new bands, which are overprized. They also removed monthly reviews, so rolled back an existing, decent feature (Pretty sure you can tie that either to greed too). Leaves a slightly sour feeling. 3.5 stars.",
-      "subcategory_tags": [
-        "price_value_perception",
-        "build_quality_perception"
       ]
     }
   ],
@@ -6243,6 +6262,32 @@
   ],
   "data_accuracy": [
     {
+      "review_id": "e71dffbc-4aa5-4c9f-b032-5a41b539e19e",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-27T19:43:39+00:00",
+      "text": "I used whoop for over 5 years and now it's an overpriced joke. The app is for shopping. Every page has something for sale: bands, blood tests, a glucose monitor, Natural Cycles. Extend your membership! Refer a friend! The AI coach is terrible. The device resembles an ankle monitor more than a fitness tracker. The Healthspan features are flawed. The step counting is atrocious. Sleep tracking is inaccurate. I used to really love it and now it's laughable and keeps getting costlier.",
+      "subcategory_tags": [
+        "price_value_perception",
+        "upsell_pressure",
+        "ai_reliability_bugs",
+        "metric_accuracy",
+        "sleep_accuracy",
+        "build_quality_perception"
+      ]
+    },
+    {
+      "review_id": "745284e2-2eb1-430a-9eae-3643624b9288",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-27T01:12:01+00:00",
+      "text": "Bad experience for me. Tried to use it to track my recovery status and it never seemed accurate. Realized it wasn't for me and tried to cancel. That button isn't available on the app, had to use the desktop website to get it done. Would've been understandable if it just didn't work for me but hiding the cancelation is just terrible and shady.",
+      "subcategory_tags": [
+        "metric_accuracy",
+        "billing_disputes"
+      ]
+    },
+    {
       "review_id": "14945365919",
       "source": "app_store",
       "rating": 1,
@@ -6570,32 +6615,35 @@
         "metric_accuracy",
         "support_resolution_quality"
       ]
-    },
-    {
-      "review_id": "14762901161",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-11-07T11:52:01-07:00",
-      "text": "The data used to be solid, but then they changed the algorithm in July and it flattened the data so much that my heart rate that on other devices shows 175 on my whoop no longer gets above 150 even on extreme work outs. It’s practically useless since July.",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "update_failures"
-      ]
-    },
-    {
-      "review_id": "14761815056",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-11-07T06:31:34-07:00",
-      "text": "The data it collects is interesting but I’m not convinced it’s totally accurate. Customer service is atrocious and the AI is practically useless. It often gives you contradictory advice. In fairness I’ve been using the whoop for over 5 years, it wasn’t until the AI came that I started to question the data",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "ai_reliability_bugs",
-        "support_resolution_quality"
-      ]
     }
   ],
   "metric_accuracy": [
+    {
+      "review_id": "e71dffbc-4aa5-4c9f-b032-5a41b539e19e",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-27T19:43:39+00:00",
+      "text": "I used whoop for over 5 years and now it's an overpriced joke. The app is for shopping. Every page has something for sale: bands, blood tests, a glucose monitor, Natural Cycles. Extend your membership! Refer a friend! The AI coach is terrible. The device resembles an ankle monitor more than a fitness tracker. The Healthspan features are flawed. The step counting is atrocious. Sleep tracking is inaccurate. I used to really love it and now it's laughable and keeps getting costlier.",
+      "subcategory_tags": [
+        "price_value_perception",
+        "upsell_pressure",
+        "ai_reliability_bugs",
+        "metric_accuracy",
+        "sleep_accuracy",
+        "build_quality_perception"
+      ]
+    },
+    {
+      "review_id": "745284e2-2eb1-430a-9eae-3643624b9288",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-27T01:12:01+00:00",
+      "text": "Bad experience for me. Tried to use it to track my recovery status and it never seemed accurate. Realized it wasn't for me and tried to cancel. That button isn't available on the app, had to use the desktop website to get it done. Would've been understandable if it just didn't work for me but hiding the cancelation is just terrible and shady.",
+      "subcategory_tags": [
+        "metric_accuracy",
+        "billing_disputes"
+      ]
+    },
     {
       "review_id": "14945365919",
       "source": "app_store",
@@ -6918,30 +6966,6 @@
       "subcategory_tags": [
         "metric_accuracy",
         "sleep_satisfaction",
-        "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "14733473666",
-      "source": "app_store",
-      "rating": 4,
-      "date": "2026-10-31T05:27:33-07:00",
-      "text": "Whoop provides meaningful and actionable insights. Nonetheless also suggests very well structured plans in how to improve your heath metrics. The hardware still is not at its best. Not so comfortable and during runs it dislocate and provide wrong information.",
-      "subcategory_tags": [
-        "comfort_fit",
-        "metric_accuracy",
-        "build_quality_perception"
-      ]
-    },
-    {
-      "review_id": "14732202299",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-10-30T21:01:52-07:00",
-      "text": "Just be aware that many Whoop’s don’t actually work. They give you wrong data or no data which calls in to question all their data. Then when you try to replace the faulty product you get a long list of ridiculous actions to perform.  Don’t waste your money. And there is no real guarantee.",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "support_resolution_quality",
         "price_value_perception"
       ]
     }
@@ -8055,6 +8079,21 @@
   ],
   "ai_coach": [
     {
+      "review_id": "e71dffbc-4aa5-4c9f-b032-5a41b539e19e",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-27T19:43:39+00:00",
+      "text": "I used whoop for over 5 years and now it's an overpriced joke. The app is for shopping. Every page has something for sale: bands, blood tests, a glucose monitor, Natural Cycles. Extend your membership! Refer a friend! The AI coach is terrible. The device resembles an ankle monitor more than a fitness tracker. The Healthspan features are flawed. The step counting is atrocious. Sleep tracking is inaccurate. I used to really love it and now it's laughable and keeps getting costlier.",
+      "subcategory_tags": [
+        "price_value_perception",
+        "upsell_pressure",
+        "ai_reliability_bugs",
+        "metric_accuracy",
+        "sleep_accuracy",
+        "build_quality_perception"
+      ]
+    },
+    {
       "review_id": "14957065667",
       "source": "app_store",
       "rating": 1,
@@ -8385,21 +8424,24 @@
         "ai_reliability_bugs",
         "support_resolution_quality"
       ]
-    },
-    {
-      "review_id": "14739600253",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-11-01T15:08:30-07:00",
-      "text": "Software engineer here. Love whoop (or did) I’ve been using it for over a year now. Bugs happen and are unavoidable but over the past ~3 months there has been a noticeable decrease in the quality of updates with a significant number of bugs. For example: I had a late night and was trying to adjust my alarm on the whoop app (normally set to 5:30) but the alarm option had completely disappeared for a day :/. On top of this they’ve added an AI assistant and it seems there is no way to disable it.",
-      "subcategory_tags": [
-        "sleep_alarm_ui",
-        "ai_autonomy",
-        "crashes_freezes"
-      ]
     }
   ],
   "ai_reliability_bugs": [
+    {
+      "review_id": "e71dffbc-4aa5-4c9f-b032-5a41b539e19e",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-27T19:43:39+00:00",
+      "text": "I used whoop for over 5 years and now it's an overpriced joke. The app is for shopping. Every page has something for sale: bands, blood tests, a glucose monitor, Natural Cycles. Extend your membership! Refer a friend! The AI coach is terrible. The device resembles an ankle monitor more than a fitness tracker. The Healthspan features are flawed. The step counting is atrocious. Sleep tracking is inaccurate. I used to really love it and now it's laughable and keeps getting costlier.",
+      "subcategory_tags": [
+        "price_value_perception",
+        "upsell_pressure",
+        "ai_reliability_bugs",
+        "metric_accuracy",
+        "sleep_accuracy",
+        "build_quality_perception"
+      ]
+    },
     {
       "review_id": "14957065667",
       "source": "app_store",
@@ -8734,17 +8776,6 @@
         "notification_community_issues",
         "price_value_perception",
         "billing_disputes"
-      ]
-    },
-    {
-      "review_id": "195be08d-984e-4686-8311-6ffe519fe847",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2026-09-07T16:21:48+00:00",
-      "text": "loved this thing then the ai talking stopped working and the app is crashing. ive already Uninstaller and installed it multiple times",
-      "subcategory_tags": [
-        "ai_reliability_bugs",
-        "crashes_freezes"
       ]
     }
   ],
@@ -15661,6 +15692,16 @@
   ],
   "feature_requests": [
     {
+      "review_id": "14962220025",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-26T13:00:22-07:00",
+      "text": "Anyone under 18 can’t have their birthday even if it’s a 14 years old as a 18 year old",
+      "subcategory_tags": [
+        "personalization_use_case_fit"
+      ]
+    },
+    {
       "review_id": "1954f762-c5df-42e7-a390-e10f765dd583",
       "source": "google_play",
       "rating": 1,
@@ -15979,17 +16020,6 @@
         "support_resolution_quality",
         "price_value_perception",
         "personalization_use_case_fit"
-      ]
-    },
-    {
-      "review_id": "14777298332",
-      "source": "app_store",
-      "rating": 5,
-      "date": "2026-11-11T04:52:11-07:00",
-      "text": "I’ve been an Apple Watch user for 7 years, and Whoop knocks it out of the park when it comes to fitness and longevity tracking.\n\nI picked the Life plan specifically for the Healthspan and Pace of Aging tracking. After 21 days of recovery data, Whoop starts showing you your physiological “age” and Pace of Aging based on your sleep, activity, fitness, and other health metrics. Over time, you can actually see how your habits are impacting your long-term health.\n\nThe optional lab testing takes it even further. It’s not that expensive, and they make sure you’re testing the right biomarkers. Whoop brings your results directly into the app and gives you a comprehensive analysis, including recommendations on what to discuss with your primary care provider. Have questions about any of it? There’s an AI agent throughout the app ready to answer them.\n\nThe agent within the app actually listens. You can tell it how you want to be coached, and it adapts to you. Want to be left alone to do your own thing? Go for it. Want it to hold you accountable and help build workout plans for you to follow? It’ll do that too.\n\nThe only area where Whoop falls short is the lack of built-in GPS. If you want to track your running routes, pace, and splits, you’ll need to bring your phone.\n\nAfter 7 years with Apple Watch, I’m genuinely impressed with how much more Whoop offers when it comes to understanding and improving my health.",
-      "subcategory_tags": [
-        "ai_positive_reception",
-        "missing_metrics"
       ]
     }
   ],
@@ -16666,6 +16696,16 @@
   ],
   "personalization_use_case_fit": [
     {
+      "review_id": "14962220025",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-26T13:00:22-07:00",
+      "text": "Anyone under 18 can’t have their birthday even if it’s a 14 years old as a 18 year old",
+      "subcategory_tags": [
+        "personalization_use_case_fit"
+      ]
+    },
+    {
       "review_id": "1954f762-c5df-42e7-a390-e10f765dd583",
       "source": "google_play",
       "rating": 1,
@@ -16994,17 +17034,6 @@
         "redesign_regression",
         "notification_community_issues",
         "personalization_use_case_fit"
-      ]
-    },
-    {
-      "review_id": "14576374822",
-      "source": "app_store",
-      "rating": 2,
-      "date": "2026-09-21T07:16:24-07:00",
-      "text": "For something that you cannot dial in for your specific lifestyle it’s awfully expensive. I work nights, my workouts are not always the at the same time (sometimes it’s mornings and some sometimes it’s afternoons) it depends on he’s that I work vs sleep. I had an otlrigin whoop years ago and I loved it so I thought I’d buy the new updated version. I wish I had waited for the new Apple Ultra 3 to come out.",
-      "subcategory_tags": [
-        "personalization_use_case_fit",
-        "price_value_perception"
       ]
     }
   ],
