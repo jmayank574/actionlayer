@@ -1,5 +1,82 @@
 [
   {
+    "review_id": "f78ae55e-b7ae-4711-bb19-d2ba6e4dd5e6",
+    "source": "google_play",
+    "rating": 1,
+    "date": "2026-12-28T17:41:31+00:00",
+    "text": "Don't do it. Nothing adds up, it gives you conflicting info and expects you to beast mode everyday. It spams notifications and after the 30 day period you can't cancel without paying each month or in total for the rest of the months left. It doesn't praise it just constantly says do more and the amount of strain doesn't add up to complete your strain score. Avoid this unless you are an athlete that beasts everyday",
+    "parent_category_tags": [
+      "feature_requests",
+      "pricing_billing",
+      "pricing_billing",
+      "pricing_billing"
+    ],
+    "subcategory_tags": [
+      "personalization_use_case_fit",
+      "upsell_pressure",
+      "billing_disputes",
+      "plan_trial_structure"
+    ]
+  },
+  {
+    "review_id": "14969574460",
+    "source": "app_store",
+    "rating": 5,
+    "date": "2026-12-28T07:37:57-07:00",
+    "text": "It is a great one for keeping up health related data for monitoring workouts",
+    "parent_category_tags": [
+      "nan"
+    ],
+    "subcategory_tags": [
+      "nan"
+    ]
+  },
+  {
+    "review_id": "14969523572",
+    "source": "app_store",
+    "rating": 2,
+    "date": "2026-12-28T07:24:11-07:00",
+    "text": "Stop asking me if I want to participate or sign up for things when I’m in the middle of an activity, clicking through that just now, I lost all progress and had to estimate start time",
+    "parent_category_tags": [
+      "pricing_billing",
+      "ui_ux"
+    ],
+    "subcategory_tags": [
+      "upsell_pressure",
+      "feature_ui_friction"
+    ]
+  },
+  {
+    "review_id": "14969116055",
+    "source": "app_store",
+    "rating": 2,
+    "date": "2026-12-28T05:32:13-07:00",
+    "text": "Demora muito para emparelhar com celular, pelo valor poderia ser melhor em varios aspectos ter mais dados a disposição",
+    "parent_category_tags": [
+      "sync_connectivity",
+      "pricing_billing",
+      "feature_requests"
+    ],
+    "subcategory_tags": [
+      "onboarding_pairing",
+      "price_value_perception",
+      "missing_metrics"
+    ]
+  },
+  {
+    "review_id": "14968826824",
+    "source": "app_store",
+    "rating": 5,
+    "date": "2026-12-28T04:04:13-07:00",
+    "text": "I’ve been using whoop data for 8 years and I’m better for it.",
+    "parent_category_tags": [
+      "nan"
+    ],
+    "subcategory_tags": [
+      "nan"
+    ]
+  },
+  {
     "review_id": "e71dffbc-4aa5-4c9f-b032-5a41b539e19e",
     "source": "google_play",
     "rating": 1,

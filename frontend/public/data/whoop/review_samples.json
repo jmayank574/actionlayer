@@ -1,6 +1,42 @@
 {
   "pricing_billing": [
     {
+      "review_id": "f78ae55e-b7ae-4711-bb19-d2ba6e4dd5e6",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-28T17:41:31+00:00",
+      "text": "Don't do it. Nothing adds up, it gives you conflicting info and expects you to beast mode everyday. It spams notifications and after the 30 day period you can't cancel without paying each month or in total for the rest of the months left. It doesn't praise it just constantly says do more and the amount of strain doesn't add up to complete your strain score. Avoid this unless you are an athlete that beasts everyday",
+      "subcategory_tags": [
+        "personalization_use_case_fit",
+        "upsell_pressure",
+        "billing_disputes",
+        "plan_trial_structure"
+      ]
+    },
+    {
+      "review_id": "14969523572",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-28T07:24:11-07:00",
+      "text": "Stop asking me if I want to participate or sign up for things when I’m in the middle of an activity, clicking through that just now, I lost all progress and had to estimate start time",
+      "subcategory_tags": [
+        "upsell_pressure",
+        "feature_ui_friction"
+      ]
+    },
+    {
+      "review_id": "14969116055",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-28T05:32:13-07:00",
+      "text": "Demora muito para emparelhar com celular, pelo valor poderia ser melhor em varios aspectos ter mais dados a disposição",
+      "subcategory_tags": [
+        "onboarding_pairing",
+        "price_value_perception",
+        "missing_metrics"
+      ]
+    },
+    {
       "review_id": "e71dffbc-4aa5-4c9f-b032-5a41b539e19e",
       "source": "google_play",
       "rating": 1,
@@ -310,40 +346,21 @@
         "price_value_perception",
         "third_party_integration"
       ]
-    },
-    {
-      "review_id": "14853782031",
-      "source": "app_store",
-      "rating": 2,
-      "date": "2026-11-30T06:14:42-07:00",
-      "text": "It doesn’t take long to adapt your app to support the duo. Come on and get it done.",
-      "subcategory_tags": [
-        "plan_trial_structure"
-      ]
-    },
-    {
-      "review_id": "14851942722",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-11-29T18:39:05-07:00",
-      "text": "They’ll send you a band for “free” but beware if you don’t activate it within a certain timeframe, they will charge you $110.",
-      "subcategory_tags": [
-        "billing_disputes",
-        "plan_trial_structure"
-      ]
-    },
-    {
-      "review_id": "14851482220",
-      "source": "app_store",
-      "rating": 3,
-      "date": "2026-11-29T15:53:12-07:00",
-      "text": "You have to pay three hundred and something to use this app. That’s what I paid for the whoop itself. I just returned it as fast as I got it.",
-      "subcategory_tags": [
-        "price_value_perception"
-      ]
     }
   ],
   "price_value_perception": [
+    {
+      "review_id": "14969116055",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-28T05:32:13-07:00",
+      "text": "Demora muito para emparelhar com celular, pelo valor poderia ser melhor em varios aspectos ter mais dados a disposição",
+      "subcategory_tags": [
+        "onboarding_pairing",
+        "price_value_perception",
+        "missing_metrics"
+      ]
+    },
     {
       "review_id": "e71dffbc-4aa5-4c9f-b032-5a41b539e19e",
       "source": "google_play",
@@ -680,20 +697,22 @@
         "activity_detection",
         "price_value_perception"
       ]
-    },
-    {
-      "review_id": "14799379615",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-11-16T15:07:27-07:00",
-      "text": "Crazy bad prices and not even formatted for iPhone Duo. Open the display and you’ll get some weird view of your stress. That’s it. No thx.",
-      "subcategory_tags": [
-        "price_value_perception",
-        "device_rendering_bugs"
-      ]
     }
   ],
   "billing_disputes": [
+    {
+      "review_id": "f78ae55e-b7ae-4711-bb19-d2ba6e4dd5e6",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-28T17:41:31+00:00",
+      "text": "Don't do it. Nothing adds up, it gives you conflicting info and expects you to beast mode everyday. It spams notifications and after the 30 day period you can't cancel without paying each month or in total for the rest of the months left. It doesn't praise it just constantly says do more and the amount of strain doesn't add up to complete your strain score. Avoid this unless you are an athlete that beasts everyday",
+      "subcategory_tags": [
+        "personalization_use_case_fit",
+        "upsell_pressure",
+        "billing_disputes",
+        "plan_trial_structure"
+      ]
+    },
     {
       "review_id": "745284e2-2eb1-430a-9eae-3643624b9288",
       "source": "google_play",
@@ -1027,19 +1046,22 @@
         "billing_disputes",
         "price_value_perception"
       ]
-    },
-    {
-      "review_id": "bcd344e6-95ae-4d8f-bbe2-ea0c066b38e7",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-09-14T16:08:25+00:00",
-      "text": "I have only negative experience with it. Doesn't even let you finish registration without a credit card. why is it mandatory for a fitness tracker?",
-      "subcategory_tags": [
-        "billing_disputes"
-      ]
     }
   ],
   "plan_trial_structure": [
+    {
+      "review_id": "f78ae55e-b7ae-4711-bb19-d2ba6e4dd5e6",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-28T17:41:31+00:00",
+      "text": "Don't do it. Nothing adds up, it gives you conflicting info and expects you to beast mode everyday. It spams notifications and after the 30 day period you can't cancel without paying each month or in total for the rest of the months left. It doesn't praise it just constantly says do more and the amount of strain doesn't add up to complete your strain score. Avoid this unless you are an athlete that beasts everyday",
+      "subcategory_tags": [
+        "personalization_use_case_fit",
+        "upsell_pressure",
+        "billing_disputes",
+        "plan_trial_structure"
+      ]
+    },
     {
       "review_id": "14909293840",
       "source": "app_store",
@@ -1371,21 +1393,33 @@
       "subcategory_tags": [
         "plan_trial_structure"
       ]
-    },
-    {
-      "review_id": "b48797ea-0480-41d1-b4bf-6448efd21d6d",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-01-12T11:55:10",
-      "text": "Canceling your subscription is completely hidden - nowhere in the app nor on the normal website. You have to answer a survey of like 10 questions before you get to cancel. I signed up for a free trial and never agreed to an auto-renew, yet it was set to buy me a full year after the trial. \"Always wear your whoop\" notification whenever you take it off and it's impossible to disable in my app, even though I've seen screenshots of the option existing.",
-      "subcategory_tags": [
-        "billing_disputes",
-        "plan_trial_structure",
-        "ai_autonomy"
-      ]
     }
   ],
   "upsell_pressure": [
+    {
+      "review_id": "f78ae55e-b7ae-4711-bb19-d2ba6e4dd5e6",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-28T17:41:31+00:00",
+      "text": "Don't do it. Nothing adds up, it gives you conflicting info and expects you to beast mode everyday. It spams notifications and after the 30 day period you can't cancel without paying each month or in total for the rest of the months left. It doesn't praise it just constantly says do more and the amount of strain doesn't add up to complete your strain score. Avoid this unless you are an athlete that beasts everyday",
+      "subcategory_tags": [
+        "personalization_use_case_fit",
+        "upsell_pressure",
+        "billing_disputes",
+        "plan_trial_structure"
+      ]
+    },
+    {
+      "review_id": "14969523572",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-28T07:24:11-07:00",
+      "text": "Stop asking me if I want to participate or sign up for things when I’m in the middle of an activity, clicking through that just now, I lost all progress and had to estimate start time",
+      "subcategory_tags": [
+        "upsell_pressure",
+        "feature_ui_friction"
+      ]
+    },
     {
       "review_id": "e71dffbc-4aa5-4c9f-b032-5a41b539e19e",
       "source": "google_play",
@@ -1710,30 +1744,6 @@
         "plan_trial_structure",
         "upsell_pressure",
         "billing_disputes"
-      ]
-    },
-    {
-      "review_id": "14104521286",
-      "source": "app_store",
-      "rating": 4,
-      "date": "2026-05-25T07:17:23-07:00",
-      "text": "WHOOP is easily the best hardware in the market. It just sits on your wrist and silently collects data for about a week without a charge – perfect. \n\nBUT it’s designed for one audience - pro athletes.  They don’t offer different workflows for wellness or health tracking, and that’s incredibly limiting.\n\nThe dashboard delivers a daily verdict that can feel harsh if you’re managing a chronic health issue (if you’re on heart medication that impacts HRV for example). \n\nIf you can look past the dashboards, the underlying data is incredible. On a personal level, it’s been transformative but it’s difficult to access. WHOOP only syncs a narrow set of fields to Apple health, so it’s difficult to share data with my provider or with AI tools like Claude for deeper insights. \n\nI understand the goal is to keep the user within the WHOOP ecosystem, but the embedded AI tool isn’t useful. It can’t connect to external resources or support uploaded documents for ongoing reference – it can only surface basic responses to the dashboard.  I’m also not interested in paying for health tests and bloodwork when they’re covered under my health insurance policy through my provider, I can’t imagine most people are….",
-      "subcategory_tags": [
-        "personalization_use_case_fit",
-        "third_party_integration",
-        "ai_reliability_bugs",
-        "upsell_pressure"
-      ]
-    },
-    {
-      "review_id": "14089634774",
-      "source": "app_store",
-      "rating": 3,
-      "date": "2026-05-21T08:12:47-07:00",
-      "text": "I like having the whoop and 80% of the features however some of it is over hyped and requires you pay more and purchase additional equipment to use some of the features. I won’t pay for their too service again. I feel duped.",
-      "subcategory_tags": [
-        "price_value_perception",
-        "upsell_pressure"
       ]
     }
   ],
@@ -4890,6 +4900,18 @@
   ],
   "sync_connectivity": [
     {
+      "review_id": "14969116055",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-28T05:32:13-07:00",
+      "text": "Demora muito para emparelhar com celular, pelo valor poderia ser melhor em varios aspectos ter mais dados a disposição",
+      "subcategory_tags": [
+        "onboarding_pairing",
+        "price_value_perception",
+        "missing_metrics"
+      ]
+    },
+    {
       "review_id": "315d0398-b6e6-445a-98c4-7f8225fff3bd",
       "source": "google_play",
       "rating": 1,
@@ -5225,19 +5247,21 @@
         "ongoing_disconnects",
         "missing_metrics"
       ]
-    },
-    {
-      "review_id": "14488905581",
-      "source": "app_store",
-      "rating": 5,
-      "date": "2026-08-30T00:11:11-07:00",
-      "text": "Always disconnect when phone is flight mood off",
-      "subcategory_tags": [
-        "ongoing_disconnects"
-      ]
     }
   ],
   "onboarding_pairing": [
+    {
+      "review_id": "14969116055",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-28T05:32:13-07:00",
+      "text": "Demora muito para emparelhar com celular, pelo valor poderia ser melhor em varios aspectos ter mais dados a disposição",
+      "subcategory_tags": [
+        "onboarding_pairing",
+        "price_value_perception",
+        "missing_metrics"
+      ]
+    },
     {
       "review_id": "14837468605",
       "source": "app_store",
@@ -5554,17 +5578,6 @@
         "data_sync_delays",
         "sleep_alarm_ui",
         "onboarding_pairing"
-      ]
-    },
-    {
-      "review_id": "b37740f5-dbea-46f7-97a6-76a6d87b0152",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2024-12-18T11:53:45",
-      "text": "I cant login and resetting my password doesnt work. Laughably bad first time user experience. Will be returning my whoop too.",
-      "subcategory_tags": [
-        "onboarding_pairing",
-        "crashes_freezes"
       ]
     }
   ],
@@ -12267,6 +12280,17 @@
   ],
   "ui_ux": [
     {
+      "review_id": "14969523572",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-28T07:24:11-07:00",
+      "text": "Stop asking me if I want to participate or sign up for things when I’m in the middle of an activity, clicking through that just now, I lost all progress and had to estimate start time",
+      "subcategory_tags": [
+        "upsell_pressure",
+        "feature_ui_friction"
+      ]
+    },
+    {
       "review_id": "1954f762-c5df-42e7-a390-e10f765dd583",
       "source": "google_play",
       "rating": 1,
@@ -12589,16 +12613,6 @@
         "device_rendering_bugs",
         "metric_accuracy",
         "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "9c81af93-65be-49c0-afad-8caaa8104dc6",
-      "source": "google_play",
-      "rating": 4,
-      "date": "2026-11-05T12:42:55+00:00",
-      "text": "pls fix your app everytime I open it lands on streak page, just open the homepage on launch of app. If this is intentional 👎, sorry not a good UX",
-      "subcategory_tags": [
-        "redesign_regression"
       ]
     }
   ],
@@ -13266,6 +13280,17 @@
   ],
   "feature_ui_friction": [
     {
+      "review_id": "14969523572",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-28T07:24:11-07:00",
+      "text": "Stop asking me if I want to participate or sign up for things when I’m in the middle of an activity, clicking through that just now, I lost all progress and had to estimate start time",
+      "subcategory_tags": [
+        "upsell_pressure",
+        "feature_ui_friction"
+      ]
+    },
+    {
       "review_id": "ed7a786e-7f4e-4508-9b07-ee88f53cf6ab",
       "source": "google_play",
       "rating": 3,
@@ -13593,19 +13618,6 @@
         "redesign_regression",
         "feature_ui_friction",
         "missing_metrics"
-      ]
-    },
-    {
-      "review_id": "1a6e0142-c7da-49b4-8b80-2ef748251ed7",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-07-29T03:45:00",
-      "text": "relax practice not work without network connection, whoop simultaneously disconnected from app, activity auto-detection worx bad, stupid time input interface when filling out the journal — it's impossible to get to the right time (previous review magically deleted from store)",
-      "subcategory_tags": [
-        "data_sync_delays",
-        "ongoing_disconnects",
-        "activity_detection",
-        "feature_ui_friction"
       ]
     }
   ],
@@ -15692,6 +15704,31 @@
   ],
   "feature_requests": [
     {
+      "review_id": "f78ae55e-b7ae-4711-bb19-d2ba6e4dd5e6",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-28T17:41:31+00:00",
+      "text": "Don't do it. Nothing adds up, it gives you conflicting info and expects you to beast mode everyday. It spams notifications and after the 30 day period you can't cancel without paying each month or in total for the rest of the months left. It doesn't praise it just constantly says do more and the amount of strain doesn't add up to complete your strain score. Avoid this unless you are an athlete that beasts everyday",
+      "subcategory_tags": [
+        "personalization_use_case_fit",
+        "upsell_pressure",
+        "billing_disputes",
+        "plan_trial_structure"
+      ]
+    },
+    {
+      "review_id": "14969116055",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-28T05:32:13-07:00",
+      "text": "Demora muito para emparelhar com celular, pelo valor poderia ser melhor em varios aspectos ter mais dados a disposição",
+      "subcategory_tags": [
+        "onboarding_pairing",
+        "price_value_perception",
+        "missing_metrics"
+      ]
+    },
+    {
       "review_id": "14962220025",
       "source": "app_store",
       "rating": 3,
@@ -15996,29 +16033,6 @@
       "date": "2026-11-16T10:00:06-07:00",
       "text": "Why are you making my data searchable to everyone by default? When did I give you permission for that?",
       "subcategory_tags": [
-        "personalization_use_case_fit"
-      ]
-    },
-    {
-      "review_id": "14798498274",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-11-16T09:54:42-07:00",
-      "text": "I thought you guys knew better. You had a full length explanation about how you value privacy and the you make all my data visible to the world and searchable by default? So you auto opt us in?",
-      "subcategory_tags": [
-        "personalization_use_case_fit"
-      ]
-    },
-    {
-      "review_id": "14785561870",
-      "source": "app_store",
-      "rating": 2,
-      "date": "2026-11-13T06:24:47-07:00",
-      "text": "As a professional pianist, I spend hours seated playing music, yet WHOOP repeatedly counts thousands of steps from my hand movements.\n\nI reported this issue several times and warned that replacing the tracker wouldn’t fix an algorithm problem. WHOOP sent a replacement anyway, and the problem continues.\n\nIronically, WHOOP just awarded me a “Steady Stepper” achievement for supposedly exceeding 10,000 steps on 25 days!\n\nMy concern goes beyond steps. How can I trust personalized health recommendations based on questionable activity data?\n\nWHOOP offered two months of membership credit, but the underlying issue remains unresolved.\n\nUnlike my Apple Watch, WHOOP requires an expensive annual subscription. I expected better accuracy and technical support.\n\nPremium subscription prices should come with premium reliability—not misleading statistics and congratulatory badges.",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "support_resolution_quality",
-        "price_value_perception",
         "personalization_use_case_fit"
       ]
     }
@@ -16362,6 +16376,18 @@
   ],
   "missing_metrics": [
     {
+      "review_id": "14969116055",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-28T05:32:13-07:00",
+      "text": "Demora muito para emparelhar com celular, pelo valor poderia ser melhor em varios aspectos ter mais dados a disposição",
+      "subcategory_tags": [
+        "onboarding_pairing",
+        "price_value_perception",
+        "missing_metrics"
+      ]
+    },
+    {
       "review_id": "5fa849c2-5493-4266-93ea-d2c2d9a8dd2a",
       "source": "google_play",
       "rating": 4,
@@ -16681,20 +16707,22 @@
         "ai_positive_reception",
         "personalization_use_case_fit"
       ]
-    },
-    {
-      "review_id": "14401858760",
-      "source": "app_store",
-      "rating": 5,
-      "date": "2026-08-08T00:15:39-07:00",
-      "text": "Love the whoop gives the steps but not mileage\nAlso some inputs as what to do to loose weight with what is already being done.\nExcellent",
-      "subcategory_tags": [
-        "missing_metrics",
-        "personalization_use_case_fit"
-      ]
     }
   ],
   "personalization_use_case_fit": [
+    {
+      "review_id": "f78ae55e-b7ae-4711-bb19-d2ba6e4dd5e6",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-28T17:41:31+00:00",
+      "text": "Don't do it. Nothing adds up, it gives you conflicting info and expects you to beast mode everyday. It spams notifications and after the 30 day period you can't cancel without paying each month or in total for the rest of the months left. It doesn't praise it just constantly says do more and the amount of strain doesn't add up to complete your strain score. Avoid this unless you are an athlete that beasts everyday",
+      "subcategory_tags": [
+        "personalization_use_case_fit",
+        "upsell_pressure",
+        "billing_disputes",
+        "plan_trial_structure"
+      ]
+    },
     {
       "review_id": "14962220025",
       "source": "app_store",
@@ -17021,18 +17049,6 @@
       "text": "I’ve used WHOOP for multiple nights, and unfortunately, I’m finding the sleep data to be very inaccurate—especially when I actually have a very poor night of sleep.\n\nOn several occasions, WHOOP has reported that I slept great or had a good-quality night, while I personally experienced the opposite. One night in particular was terrible, yet the data didn’t reflect that at all. I’ve now had multiple days where the sleep metrics simply don’t match my actual experience.\n\nFor someone who has significant sleep problems, this is a major issue. If the device is consistently telling me that I slept well when I know I didn’t, it makes the sleep scores difficult to trust or use meaningfully.\n\nIt may work well for people with relatively normal sleep patterns, but based on my experience, I wouldn’t rely on WHOOP for accurately tracking poor or disrupted sleep.",
       "subcategory_tags": [
         "sleep_accuracy",
-        "personalization_use_case_fit"
-      ]
-    },
-    {
-      "review_id": "ed88b181-e688-4a2b-a23c-e1f2868267f1",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2026-09-22T21:34:25+00:00",
-      "text": "very cluttered app. I get multiple notifications that are difficult to find with so many different \"badges\" or cards. I just don't find the app very intuitive. still trying to make sense of how it's going to help me personally.",
-      "subcategory_tags": [
-        "redesign_regression",
-        "notification_community_issues",
         "personalization_use_case_fit"
       ]
     }
