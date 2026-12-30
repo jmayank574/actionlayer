@@ -1,6 +1,52 @@
 {
   "pricing_billing": [
     {
+      "review_id": "14973198060",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-29T04:05:16-07:00",
+      "text": "Very hard to navigate, multiple screens for no reason, hard to find your stats and advertisements galore interrupting the experience",
+      "subcategory_tags": [
+        "redesign_regression",
+        "upsell_pressure"
+      ]
+    },
+    {
+      "review_id": "14972531297",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-28T23:53:31-07:00",
+      "text": "Two brand new whoop bands neither display data on the app. Customer service can’t figure it out and still waiting to hear back. $350 wasted . I’d give a zero star as of now if I couple.",
+      "subcategory_tags": [
+        "onboarding_pairing",
+        "support_responsiveness",
+        "price_value_perception"
+      ]
+    },
+    {
+      "review_id": "11e11825-2b15-4d31-ae35-f17f57bd1a5a",
+      "source": "google_play",
+      "rating": 2,
+      "date": "2026-12-29T00:31:58+00:00",
+      "text": "the app is like 90% up sells. I can't believe they charge $230 a year for this. I've seen free apps with less upsells.",
+      "subcategory_tags": [
+        "upsell_pressure",
+        "price_value_perception"
+      ]
+    },
+    {
+      "review_id": "14971324347",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-28T16:24:53-07:00",
+      "text": "The whoop band is the comfiest workout tracker, but the app needs serious work. There are so many little bugs and there are outright ads in it all over the place too",
+      "subcategory_tags": [
+        "crashes_freezes",
+        "upsell_pressure",
+        "comfort_fit"
+      ]
+    },
+    {
       "review_id": "f78ae55e-b7ae-4711-bb19-d2ba6e4dd5e6",
       "source": "google_play",
       "rating": 1,
@@ -297,58 +343,32 @@
         "upsell_pressure",
         "price_value_perception"
       ]
-    },
-    {
-      "review_id": "14872871505",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-12-04T17:19:04-07:00",
-      "text": "This has to be the most obnoxious, tacky app I have ever used.\n\nConstant popups from a worthless AI Coach like you're on a low-budget website, that can't be disabled or hidden in any way and covers up the actual health data you're trying to read.\n\nPages and pages of upsell ads, which are also duplicated in multiple areas.  I'm telling you, there are literally like 5 times as many ad tiles in this app than there are health metrics.  And that's with a $240 a year paid subscription.  It's kind of insane.  You can painstakingly go through and hide some of them, but most just stay there forever, including on your health tabs.\n\nGet ready also for an obnoxious urgent notification to pop up and yell at you any time you close the app.  No way to disable it without blocking all notifications from your phone settings.\n\nAnd oh yea, get ready to wait a FULL 15 seconds after switching to the live heart rate monitor before actually seeing your heart rate.  Tab away within the same app, even for an instant, and you have to wait 15 seconds again.\n\nThis app literally made the product effectively dead on arrival for me.  I can't imagine using this on a daily basis.  It is bad enough that I immediately wanted to return the product and cancel my membership, no matter how good the sensor or algorithms are.",
-      "subcategory_tags": [
-        "ai_autonomy",
-        "upsell_pressure",
-        "notification_community_issues",
-        "metric_accuracy",
-        "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "14872733075",
-      "source": "app_store",
-      "rating": 5,
-      "date": "2026-12-04T16:30:54-07:00",
-      "text": "Dec26 I was ready to drop it to try something else. But then there is nothing there doing this type of detection for my workouts. Sometimes I forget to record activities and whoop saves me time by doing automatically. After renewing the great and sad news came. The good: now they have bought Motra to be even more precise in detecting strength workouts. The sad: the entire granular option for Apple Watch is dead. The only way for whoop to fix is to make an app for watch but I don’t hold my breath. \n\nAnyway I appreciate the dedication whoop has to stay in front of the pack. \n\nThere are other apps that deal with this aspect more elegantly. Here you have to pause the membership or just not wear the device. Yes but there is nothing in the app to detect the new status. You still get notifications about data being not synced. So now I need to disable notifications.",
-      "subcategory_tags": [
-        "activity_detection",
-        "third_party_integration",
-        "notification_community_issues",
-        "plan_trial_structure"
-      ]
-    },
-    {
-      "review_id": "ffccb2aa-1d97-4a54-8177-43fb655a8bb8",
-      "source": "google_play",
-      "rating": 3,
-      "date": "2026-12-04T06:15:32+00:00",
-      "text": "I love the detail and depth of insight offered by the tended tracking. Having said that its very expensive. 🤑🤑🤑",
-      "subcategory_tags": [
-        "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "14858501216",
-      "source": "app_store",
-      "rating": 3,
-      "date": "2026-12-01T08:15:21-07:00",
-      "text": "I use FitBod for my weekly exercise routine and when the exercise is done, Whoop literally doesn’t understand 1/4 of the uploaded exercises. I’m having to fill in too much to get it conveyed and the total lift lbs is never in line with my exercise app. These are basic decline crunches, Romanian dead lifts, dumbbell skull crush to name a few and Whoop doesn’t even know what they are. \nI’m not renewing $250 a year for membership just to see if I slept good or not. That’s basically the only benefit I’m getting from this vs Apple Watch. Wayyyy to expensive. Unless something changes soon, I’m dropping whoop when my annual subscription comes up for renewal in April 2027. I love the device and app but seriously, you need to do better at a fair price point. Could’ve renewed my annual fee w Black Friday deal for $200 but at the moment I wouldn’t renew for $100.   Pretty sure I would’ve lost four months doing that the way the confirmation screen was reading. Do better Whoop…",
-      "subcategory_tags": [
-        "missing_activity_types",
-        "price_value_perception",
-        "third_party_integration"
-      ]
     }
   ],
   "price_value_perception": [
+    {
+      "review_id": "14972531297",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-28T23:53:31-07:00",
+      "text": "Two brand new whoop bands neither display data on the app. Customer service can’t figure it out and still waiting to hear back. $350 wasted . I’d give a zero star as of now if I couple.",
+      "subcategory_tags": [
+        "onboarding_pairing",
+        "support_responsiveness",
+        "price_value_perception"
+      ]
+    },
+    {
+      "review_id": "11e11825-2b15-4d31-ae35-f17f57bd1a5a",
+      "source": "google_play",
+      "rating": 2,
+      "date": "2026-12-29T00:31:58+00:00",
+      "text": "the app is like 90% up sells. I can't believe they charge $230 a year for this. I've seen free apps with less upsells.",
+      "subcategory_tags": [
+        "upsell_pressure",
+        "price_value_perception"
+      ]
+    },
     {
       "review_id": "14969116055",
       "source": "app_store",
@@ -670,31 +690,6 @@
       "text": "this is very useful but only worth it for real athletes who are consistent and dedicated, if your not consistent, then you'll be wasting your money. but it works",
       "subcategory_tags": [
         "personalization_use_case_fit",
-        "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "58d2947d-8e9b-49c3-a160-5fa63bae50ea",
-      "source": "google_play",
-      "rating": 3,
-      "date": "2026-11-19T13:25:44+00:00",
-      "text": "the app is decent. the bands are about the same. I don't trust it all. doesn't record naps for me. I reached out to company and explained my concerns and they sent me out a different band even though that doesn't really seem like the next logical fix for my problem of recording sleep and naps. I love the analytics but the price is ridiculous for what you get. the AI is advanced. it has its pros and cons. I wish they would have replaced my whoop equipment or upgraded it given all the problems.",
-      "subcategory_tags": [
-        "sleep_accuracy",
-        "support_resolution_quality",
-        "price_value_perception",
-        "ai_positive_reception"
-      ]
-    },
-    {
-      "review_id": "e5b7783b-4b0e-482c-93ea-85ade5640497",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-11-17T05:54:18+00:00",
-      "text": "god forbid you pay for this forsaken piece of garbage. 400 dollars and it counts my metro and car trips like walking high intensity. yes whoop, i walked 'briskly' for 45 minutes at a speed of 60 miles per hour. true true.",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "activity_detection",
         "price_value_perception"
       ]
     }
@@ -1397,6 +1392,40 @@
   ],
   "upsell_pressure": [
     {
+      "review_id": "14973198060",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-29T04:05:16-07:00",
+      "text": "Very hard to navigate, multiple screens for no reason, hard to find your stats and advertisements galore interrupting the experience",
+      "subcategory_tags": [
+        "redesign_regression",
+        "upsell_pressure"
+      ]
+    },
+    {
+      "review_id": "11e11825-2b15-4d31-ae35-f17f57bd1a5a",
+      "source": "google_play",
+      "rating": 2,
+      "date": "2026-12-29T00:31:58+00:00",
+      "text": "the app is like 90% up sells. I can't believe they charge $230 a year for this. I've seen free apps with less upsells.",
+      "subcategory_tags": [
+        "upsell_pressure",
+        "price_value_perception"
+      ]
+    },
+    {
+      "review_id": "14971324347",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-28T16:24:53-07:00",
+      "text": "The whoop band is the comfiest workout tracker, but the app needs serious work. There are so many little bugs and there are outright ads in it all over the place too",
+      "subcategory_tags": [
+        "crashes_freezes",
+        "upsell_pressure",
+        "comfort_fit"
+      ]
+    },
+    {
       "review_id": "f78ae55e-b7ae-4711-bb19-d2ba6e4dd5e6",
       "source": "google_play",
       "rating": 1,
@@ -1710,40 +1739,6 @@
         "upsell_pressure",
         "third_party_integration",
         "personalization_use_case_fit"
-      ]
-    },
-    {
-      "review_id": "d1a930b5-6db7-44c5-b52f-55eb32e06032",
-      "source": "google_play",
-      "rating": 4,
-      "date": "2026-06-18T06:39:14",
-      "text": "Over-reliant on HRV which is, to a large extent, genetic. I also found the app a little pushy, moving the stress needle in the wrong direction.",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "upsell_pressure"
-      ]
-    },
-    {
-      "review_id": "14177951311",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-06-13T06:58:31-07:00",
-      "text": "Don’t assume you’re getting anything special because of the premium price tag. The same blood tests are widely available elsewhere for much less money. Whoop charges a significant premium, but the service quality doesn’t match the cost.\n\nCalling this a “premium experience” is misleading. You’re essentially paying extra for branding while receiving a service that could be obtained elsewhere at a much lower price. I would not use this service again and would encourage others to shop around before paying Whoop’s prices.",
-      "subcategory_tags": [
-        "price_value_perception",
-        "upsell_pressure"
-      ]
-    },
-    {
-      "review_id": "c3f4ce81-d258-4d22-9007-0687363f22b6",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-06-03T16:48:10",
-      "text": "Gives you a \"free\" trial that converts I to a subscription without telling the price upfront. The only visible price is \"0€\". Also the \"explore the app\" option doesn't let you explore the app but tries to funnel you into an annual subscription without telling the user the price.",
-      "subcategory_tags": [
-        "plan_trial_structure",
-        "upsell_pressure",
-        "billing_disputes"
       ]
     }
   ],
@@ -3118,6 +3113,18 @@
   ],
   "hardware_wearability": [
     {
+      "review_id": "14971324347",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-28T16:24:53-07:00",
+      "text": "The whoop band is the comfiest workout tracker, but the app needs serious work. There are so many little bugs and there are outright ads in it all over the place too",
+      "subcategory_tags": [
+        "crashes_freezes",
+        "upsell_pressure",
+        "comfort_fit"
+      ]
+    },
+    {
       "review_id": "e71dffbc-4aa5-4c9f-b032-5a41b539e19e",
       "source": "google_play",
       "rating": 1,
@@ -3458,21 +3465,6 @@
       "subcategory_tags": [
         "price_value_perception",
         "build_quality_perception"
-      ]
-    },
-    {
-      "review_id": "14509772320",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-09-04T07:21:18-07:00",
-      "text": "Got this band plus 1 year membership with Chase Sapphire Reserve perk. Not even worth the tax I had to pay on this benefit. The most basic feature, counting steps, is wildly inaccurate. So how can I trust anything else coming from this device. The narrative content provided in app is just AI slop and worthless. Battery life is good and recharging while wearing device is cool. These features allow you to wear band almost 24/7 which is nice but the band starts to stink after wearing in the shower a few times (which defeats purpose of having strong battery and charging features). I canceled after giving this 5 months into a 1 year membership. Much happier with cheaper, more accurate fitness band with no subscription fees.",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "ai_reliability_bugs",
-        "battery_life",
-        "comfort_fit",
-        "billing_disputes",
-        "price_value_perception"
       ]
     }
   ],
@@ -3835,6 +3827,18 @@
   ],
   "comfort_fit": [
     {
+      "review_id": "14971324347",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-28T16:24:53-07:00",
+      "text": "The whoop band is the comfiest workout tracker, but the app needs serious work. There are so many little bugs and there are outright ads in it all over the place too",
+      "subcategory_tags": [
+        "crashes_freezes",
+        "upsell_pressure",
+        "comfort_fit"
+      ]
+    },
+    {
       "review_id": "14857317111",
       "source": "app_store",
       "rating": 4,
@@ -4166,16 +4170,6 @@
         "comfort_fit",
         "build_quality_perception",
         "metric_accuracy"
-      ]
-    },
-    {
-      "review_id": "31634683-3bf3-422c-b9b0-8e3c92e5a563",
-      "source": "google_play",
-      "rating": 5,
-      "date": "2026-02-10T13:27:42",
-      "text": "Does not get any better learning about yourself than using one of these I have the mid-tier subscription with a 4.0 and completely satisfied with it. I've had it for about 4 years, I use a bicep band cuz I hate things around my wrists and definitely can't sleep with one on. If you're going to go bicep band my recommendation after years is get a second band so once a week when you charge the whoop swap bands and arms. Keeps smelling nice and manages your whoop tan line. 🤣",
-      "subcategory_tags": [
-        "comfort_fit"
       ]
     }
   ],
@@ -4900,6 +4894,18 @@
   ],
   "sync_connectivity": [
     {
+      "review_id": "14972531297",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-28T23:53:31-07:00",
+      "text": "Two brand new whoop bands neither display data on the app. Customer service can’t figure it out and still waiting to hear back. $350 wasted . I’d give a zero star as of now if I couple.",
+      "subcategory_tags": [
+        "onboarding_pairing",
+        "support_responsiveness",
+        "price_value_perception"
+      ]
+    },
+    {
       "review_id": "14969116055",
       "source": "app_store",
       "rating": 2,
@@ -5234,22 +5240,21 @@
         "sleep_accuracy",
         "data_sync_delays"
       ]
-    },
-    {
-      "review_id": "14493545320",
-      "source": "app_store",
-      "rating": 2,
-      "date": "2026-08-31T04:45:37-07:00",
-      "text": "As title says, great product and I love it besides the lack of gps. The customer service is terrible. When I had a 4.0, there was a time where it wouldn’t connect to my phone for a few days so I contacted support and they just said to wait and let it run out of battery and try again. So I waited over 2 weeks for this thing to run out and thankfully it connected again. Now with my 5.0, I was at the beach and it fell off while swimming in flat water. I eventually found it with goggles but the clasp was gone (broke off) so I contacted support and they said it’s not covered by warranty so order a new one. Just used $50 to replace with the cheapest band I could. What’s the point of a warranty if it doesn’t cover the band breaking.",
-      "subcategory_tags": [
-        "strap_clasp_durability",
-        "support_resolution_quality",
-        "ongoing_disconnects",
-        "missing_metrics"
-      ]
     }
   ],
   "onboarding_pairing": [
+    {
+      "review_id": "14972531297",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-28T23:53:31-07:00",
+      "text": "Two brand new whoop bands neither display data on the app. Customer service can’t figure it out and still waiting to hear back. $350 wasted . I’d give a zero star as of now if I couple.",
+      "subcategory_tags": [
+        "onboarding_pairing",
+        "support_responsiveness",
+        "price_value_perception"
+      ]
+    },
     {
       "review_id": "14969116055",
       "source": "app_store",
@@ -5566,18 +5571,6 @@
         "onboarding_pairing",
         "ongoing_disconnects",
         "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "a96e71a7-e7e6-4605-9562-de4e80cbc0ca",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2024-12-23T03:24:39",
-      "text": "I have been wearing the device for 3 days now. It is connected and paired, but I cannot, for the life of me, get any data to appear in the app. It is frustrating! I am glad I am in the trial month and as of right now I am definitely not going to subscribe. I can't even access a simple thing like the peak sleep wake up function. Not sure what the app was like in the past, but this particular version of it is total rubbish!",
-      "subcategory_tags": [
-        "data_sync_delays",
-        "sleep_alarm_ui",
-        "onboarding_pairing"
       ]
     }
   ],
@@ -6275,6 +6268,28 @@
   ],
   "data_accuracy": [
     {
+      "review_id": "b25dec80-6afd-4fcd-874b-57248359677b",
+      "source": "google_play",
+      "rating": 2,
+      "date": "2026-12-29T06:26:46+00:00",
+      "text": "the recent update screwed up. sure, the band is screenless, but the time users need to track their heart rate during a work out is the only time they need to check a screen and the last version didnt let the screen sleep to make sure live and real time data was available. now, the update screwed that up. screen sleeps, so during runs, you have to open your phone just to get information that should be basic in the first place.",
+      "subcategory_tags": [
+        "update_failures",
+        "metric_accuracy"
+      ]
+    },
+    {
+      "review_id": "14972009448",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-28T20:16:48-07:00",
+      "text": "I get my cardio from Peloton biking and walking uphill on a treadmill. I compared the Whoop's heart rate readings to my chest strap monitor, which is the gold standard. The Whoop was wildly inaccurate.\n\nI contacted Whoop and they gave me a bicep band. That improved the heart rate readings, but it introduced a new problem. The pedometer is wildly inaccurate when I wear the Whoop on my bicep.\n\nSo I have to decide whether I want accurate steps or accurate heart rate. I can't have both. If I wear it on my wrist to get the steps right, the heart rate data is so far off that it messes up my max heart.",
+      "subcategory_tags": [
+        "metric_accuracy",
+        "personalization_use_case_fit"
+      ]
+    },
+    {
       "review_id": "e71dffbc-4aa5-4c9f-b032-5a41b539e19e",
       "source": "google_play",
       "rating": 1,
@@ -6605,32 +6620,31 @@
         "ecg_bp_feature_reliability",
         "metric_accuracy"
       ]
-    },
-    {
-      "review_id": "14774927517",
-      "source": "app_store",
-      "rating": 3,
-      "date": "2026-11-10T13:09:29-07:00",
-      "text": "After three years as a WHOOP member and an impressive, 1200 day streak I finally decided to cancel my subscription\n\nFor a long time, I was a huge advocate of WHOOP. I genuinely believed in the product and the value it offered, however, over the past year, I’ve increasingly questioned whether it’s keeping pace with the competition, particularly when it comes to accuracy, consistency, and innovation. I recently switched to the Apple Watch Ultra 4 and the difference in both the readings and the depth of data available have been significant. It’s made me question just how much value I was getting from WHOOP.\n\nAt $52 a month it’s becoming increasingly difficult to justify the expense, especially for a device without a screen when competitors are offering considerably more functionality without the same ongoing subscript costs\n\nWhat disappoints me is the apparent shift in priorities WHOOP seems increasingly focused on celebrity, partnerships, endorsements, and marketing rather than delivering meaningful product from my perspective, the pace of improvement has slowed considerably while the cost of membership has continued to rise\n\nIt’s a real shame because I spent three years champion the brand building WHOOP into my daily routine walking away after 1200 consecutive days of tracking isn’t something I expected to do\n\nBut ultimately Brown loyalty only goes so far when the competition improves and the value proposition becomes harder to defend something has to give\n\nFor me, WHOOP has lost the competitive edge that made it so compelling in the first place",
-      "subcategory_tags": [
-        "price_value_perception",
-        "metric_accuracy",
-        "build_quality_perception"
-      ]
-    },
-    {
-      "review_id": "14766424914",
-      "source": "app_store",
-      "rating": 2,
-      "date": "2026-11-08T09:02:25-07:00",
-      "text": "The step count has been messed up since the update, I tried contacting customer service but they were unable to help",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "support_resolution_quality"
-      ]
     }
   ],
   "metric_accuracy": [
+    {
+      "review_id": "b25dec80-6afd-4fcd-874b-57248359677b",
+      "source": "google_play",
+      "rating": 2,
+      "date": "2026-12-29T06:26:46+00:00",
+      "text": "the recent update screwed up. sure, the band is screenless, but the time users need to track their heart rate during a work out is the only time they need to check a screen and the last version didnt let the screen sleep to make sure live and real time data was available. now, the update screwed that up. screen sleeps, so during runs, you have to open your phone just to get information that should be basic in the first place.",
+      "subcategory_tags": [
+        "update_failures",
+        "metric_accuracy"
+      ]
+    },
+    {
+      "review_id": "14972009448",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-28T20:16:48-07:00",
+      "text": "I get my cardio from Peloton biking and walking uphill on a treadmill. I compared the Whoop's heart rate readings to my chest strap monitor, which is the gold standard. The Whoop was wildly inaccurate.\n\nI contacted Whoop and they gave me a bicep band. That improved the heart rate readings, but it introduced a new problem. The pedometer is wildly inaccurate when I wear the Whoop on my bicep.\n\nSo I have to decide whether I want accurate steps or accurate heart rate. I can't have both. If I wear it on my wrist to get the steps right, the heart rate data is so far off that it messes up my max heart.",
+      "subcategory_tags": [
+        "metric_accuracy",
+        "personalization_use_case_fit"
+      ]
+    },
     {
       "review_id": "e71dffbc-4aa5-4c9f-b032-5a41b539e19e",
       "source": "google_play",
@@ -6956,29 +6970,6 @@
       "subcategory_tags": [
         "device_rendering_bugs",
         "metric_accuracy",
-        "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "14749820230",
-      "source": "app_store",
-      "rating": 3,
-      "date": "2026-11-04T05:52:11-07:00",
-      "text": "I absolutely love it when it works. It’s very inconsistent with tracking heart rate during workouts. I can do a set of kettlebell swings and my heart rate will read in the 120s or 130s. I can increase the weight and perform the same amount of reps and it will read that my heart rate is in the 90s. The band is positioned in the exact same place so makes no sense. The sleep tracker seems to be consistent.",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "sleep_satisfaction"
-      ]
-    },
-    {
-      "review_id": "14733709530",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-10-31T06:34:08-07:00",
-      "text": "If you want a tracker for calorie counting, steps and overall activity, this is not the device for you. I have used a health tracker for years and this is the worst. The information is inaccurate on a regular basis. The only thing I find it is useful for is tracking sleep but the device is very expensive to be so inaccurate on everything else.",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "sleep_satisfaction",
         "price_value_perception"
       ]
     }
@@ -9463,6 +9454,18 @@
   ],
   "customer_support": [
     {
+      "review_id": "14972531297",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-28T23:53:31-07:00",
+      "text": "Two brand new whoop bands neither display data on the app. Customer service can’t figure it out and still waiting to hear back. $350 wasted . I’d give a zero star as of now if I couple.",
+      "subcategory_tags": [
+        "onboarding_pairing",
+        "support_responsiveness",
+        "price_value_perception"
+      ]
+    },
+    {
       "review_id": "14953617394",
       "source": "app_store",
       "rating": 2,
@@ -9807,21 +9810,21 @@
         "metric_accuracy",
         "support_responsiveness"
       ]
-    },
-    {
-      "review_id": "14639418333",
-      "source": "app_store",
-      "rating": 2,
-      "date": "2026-10-07T12:54:46-07:00",
-      "text": "The core sensor and data tracking itself are fine. However, the hardware ecosystem completely fails over time, the superknit bands degrade within 2 months, if you’re active and sweat on them, and customer support offers not much flexibility or accountability for subscribers. If you're paying a premium membership price, you expect bands that last more than a few months and a support team that cares when they fail.",
-      "subcategory_tags": [
-        "strap_clasp_durability",
-        "support_resolution_quality",
-        "price_value_perception"
-      ]
     }
   ],
   "support_responsiveness": [
+    {
+      "review_id": "14972531297",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-28T23:53:31-07:00",
+      "text": "Two brand new whoop bands neither display data on the app. Customer service can’t figure it out and still waiting to hear back. $350 wasted . I’d give a zero star as of now if I couple.",
+      "subcategory_tags": [
+        "onboarding_pairing",
+        "support_responsiveness",
+        "price_value_perception"
+      ]
+    },
     {
       "review_id": "14949890214",
       "source": "app_store",
@@ -10164,18 +10167,6 @@
         "price_value_perception",
         "comfort_fit",
         "support_responsiveness"
-      ]
-    },
-    {
-      "review_id": "47bd6b0e-f217-4429-8d9d-10d5a5ce64c2",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-07-09T20:13:22",
-      "text": "terrible customer service. the device \"rejected\" my phone and trying to rectify that has been terrible. even finding a way to log on on the app is ridiculous. After digging around several hours for help, I did what the app suggested and used the email address the APP GAVE and still working on it with \"Albert\" and had to provide my receipt (understandable) and after providing had to respond in email with all of the information I just provided in the damn receipt. on week 2 with no resolution",
-      "subcategory_tags": [
-        "support_responsiveness",
-        "support_resolution_quality",
-        "ongoing_disconnects"
       ]
     }
   ],
@@ -11251,6 +11242,29 @@
   ],
   "app_stability": [
     {
+      "review_id": "b25dec80-6afd-4fcd-874b-57248359677b",
+      "source": "google_play",
+      "rating": 2,
+      "date": "2026-12-29T06:26:46+00:00",
+      "text": "the recent update screwed up. sure, the band is screenless, but the time users need to track their heart rate during a work out is the only time they need to check a screen and the last version didnt let the screen sleep to make sure live and real time data was available. now, the update screwed that up. screen sleeps, so during runs, you have to open your phone just to get information that should be basic in the first place.",
+      "subcategory_tags": [
+        "update_failures",
+        "metric_accuracy"
+      ]
+    },
+    {
+      "review_id": "14971324347",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-28T16:24:53-07:00",
+      "text": "The whoop band is the comfiest workout tracker, but the app needs serious work. There are so many little bugs and there are outright ads in it all over the place too",
+      "subcategory_tags": [
+        "crashes_freezes",
+        "upsell_pressure",
+        "comfort_fit"
+      ]
+    },
+    {
       "review_id": "14954778391",
       "source": "app_store",
       "rating": 1,
@@ -11569,33 +11583,21 @@
         "ai_reliability_bugs",
         "personalization_use_case_fit"
       ]
-    },
-    {
-      "review_id": "14491552808",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-08-30T15:03:36-07:00",
-      "text": "It’s been 3 days and the app won’t let me login. Tried changing password, reinstalling app, nothing works. Customer service is not very helpful nor can they fix the problem. Extremely frustrating.",
-      "subcategory_tags": [
-        "crashes_freezes",
-        "support_resolution_quality"
-      ]
-    },
-    {
-      "review_id": "14473197727",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-08-25T23:51:59-07:00",
-      "text": "I was very satisfied except for the very frequent crashes when you try to move exercises around on a workout plan. After about 4 months, my whoop band stopped working after a short swim (it’s supposed to be waterproof). I asked for help and got AI help, when I told the AI agent what I had attempted to do, followed the new recommendations only to get another AI email giving more recommendations that clearly do not address the fact that its stopped working after going into the water.",
-      "subcategory_tags": [
-        "crashes_freezes",
-        "strap_clasp_durability",
-        "ai_only_support_channel",
-        "support_resolution_quality"
-      ]
     }
   ],
   "crashes_freezes": [
+    {
+      "review_id": "14971324347",
+      "source": "app_store",
+      "rating": 2,
+      "date": "2026-12-28T16:24:53-07:00",
+      "text": "The whoop band is the comfiest workout tracker, but the app needs serious work. There are so many little bugs and there are outright ads in it all over the place too",
+      "subcategory_tags": [
+        "crashes_freezes",
+        "upsell_pressure",
+        "comfort_fit"
+      ]
+    },
     {
       "review_id": "14954778391",
       "source": "app_store",
@@ -11919,20 +11921,20 @@
         "support_resolution_quality",
         "crashes_freezes"
       ]
-    },
-    {
-      "review_id": "14398517221",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-08-07T04:10:32-07:00",
-      "text": "Since uploading and installing the most recent update, my “sleep” activities have been screwing up in the app. I start the sleep activity like I have for years, but in the morning when I wake and go to end the activity, the blue screen is gone and I am back to the main app and I have to hit “end sleep” 3-4 more times and then shut the app down  in order for it to properly turn off sleep mode.",
-      "subcategory_tags": [
-        "update_failures",
-        "crashes_freezes"
-      ]
     }
   ],
   "update_failures": [
+    {
+      "review_id": "b25dec80-6afd-4fcd-874b-57248359677b",
+      "source": "google_play",
+      "rating": 2,
+      "date": "2026-12-29T06:26:46+00:00",
+      "text": "the recent update screwed up. sure, the band is screenless, but the time users need to track their heart rate during a work out is the only time they need to check a screen and the last version didnt let the screen sleep to make sure live and real time data was available. now, the update screwed that up. screen sleeps, so during runs, you have to open your phone just to get information that should be basic in the first place.",
+      "subcategory_tags": [
+        "update_failures",
+        "metric_accuracy"
+      ]
+    },
     {
       "review_id": "14945365919",
       "source": "app_store",
@@ -12263,22 +12265,30 @@
       "subcategory_tags": [
         "update_failures"
       ]
-    },
-    {
-      "review_id": "05b69ca4-cf83-4c69-99b8-5215805d5fbe",
-      "source": "google_play",
-      "rating": 3,
-      "date": "2026-03-09T11:30:32",
-      "text": "- No notifications at all for some reason since upgrade to 5.0 - no reminders to log the previous day - no notification on detecting activity - Activity tracking toggle switches off on its own - app crashes when you go to the community tab",
-      "subcategory_tags": [
-        "notification_community_issues",
-        "activity_detection",
-        "crashes_freezes",
-        "update_failures"
-      ]
     }
   ],
   "ui_ux": [
+    {
+      "review_id": "14973198060",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-29T04:05:16-07:00",
+      "text": "Very hard to navigate, multiple screens for no reason, hard to find your stats and advertisements galore interrupting the experience",
+      "subcategory_tags": [
+        "redesign_regression",
+        "upsell_pressure"
+      ]
+    },
+    {
+      "review_id": "14971678153",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-28T18:21:15-07:00",
+      "text": "Overall I mostly like the whoop. But  today I found that the app, like lots of others, was changed uselessly. Previously when working out it had a curve (linear) track of heart rate. Now, it has a bar chart with the zones. IF I HAD WANTED A BAR CHART I WOULD HAVE ASKED FOR ONE OR CHANGED IT. BUT ONCE AGAIN SOME MARKETING IDIOT THINKS IT HAS TO Be “New and improved” so some low IQ will like the new “bright shiny object”. \n\nNothing but useless. Leave it alone!",
+      "subcategory_tags": [
+        "redesign_regression"
+      ]
+    },
     {
       "review_id": "14969523572",
       "source": "app_store",
@@ -12592,31 +12602,30 @@
         "ai_reliability_bugs",
         "ai_autonomy"
       ]
-    },
-    {
-      "review_id": "14765492466",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-11-08T04:30:57-07:00",
-      "text": "Not great interface on duo.",
-      "subcategory_tags": [
-        "device_rendering_bugs"
-      ]
-    },
-    {
-      "review_id": "6f1c869c-2017-4c25-b05c-cd4b00b3bc28",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2026-11-07T10:14:00+00:00",
-      "text": "Several display issues and highly inaccurate estimates. This is marketed as a high-end product, but it falls well short of expectations. Not worth the price.",
-      "subcategory_tags": [
-        "device_rendering_bugs",
-        "metric_accuracy",
-        "price_value_perception"
-      ]
     }
   ],
   "redesign_regression": [
+    {
+      "review_id": "14973198060",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-29T04:05:16-07:00",
+      "text": "Very hard to navigate, multiple screens for no reason, hard to find your stats and advertisements galore interrupting the experience",
+      "subcategory_tags": [
+        "redesign_regression",
+        "upsell_pressure"
+      ]
+    },
+    {
+      "review_id": "14971678153",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-28T18:21:15-07:00",
+      "text": "Overall I mostly like the whoop. But  today I found that the app, like lots of others, was changed uselessly. Previously when working out it had a curve (linear) track of heart rate. Now, it has a bar chart with the zones. IF I HAD WANTED A BAR CHART I WOULD HAVE ASKED FOR ONE OR CHANGED IT. BUT ONCE AGAIN SOME MARKETING IDIOT THINKS IT HAS TO Be “New and improved” so some low IQ will like the new “bright shiny object”. \n\nNothing but useless. Leave it alone!",
+      "subcategory_tags": [
+        "redesign_regression"
+      ]
+    },
     {
       "review_id": "1954f762-c5df-42e7-a390-e10f765dd583",
       "source": "google_play",
@@ -12934,31 +12943,6 @@
         "upsell_pressure",
         "price_value_perception",
         "redesign_regression"
-      ]
-    },
-    {
-      "review_id": "2de32e67-826f-4834-a180-b8c3e9ae43ba",
-      "source": "google_play",
-      "rating": 1,
-      "date": "2026-06-30T12:07:44",
-      "text": "I had been wanting a whoop band for a while and finally got one since they were on sale for the life one which is the one I wanted. I used mine for only a few hours and returned it to Amazon. the app is absolutely terrible. no heart rate on the main screen and it was so concerned with my bedtime I thought I was 6 years old again and there is no way to remove the sleep tile from the home screen. The app has zero customization. It just showed a bunch of stuff I didn't care about.",
-      "subcategory_tags": [
-        "redesign_regression",
-        "personalization_use_case_fit",
-        "feature_ui_friction"
-      ]
-    },
-    {
-      "review_id": "14242807436",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-06-29T16:20:27-07:00",
-      "text": "I love the in-depth data and logging, but whoops seriously fumbled with this app. \n\nI am a professional UI & UX consultant who has worked with over 700 companies.\n\nWhoop’s app is not intuitive or user friendly, and its implementation of its AI features are occasionally useful but the W ai logo covers the spot where the “+” SHOUKD be to add workouts. \n\nAlso the color scheme is difficult to read and feels like a melted pool of dark similar colors. \n\nAccessing data is difficult and not intuitive or user friendly, and the lack of a “swipe back” from the left edge of the screen shows that whatever software intern was in charge of this app really forgot some basics unfortunately. \n\nThe app also lacks a clear social interaction. It’s downright difficult to find and add friends. \n\nWeekly strain champions doesn’t even show the date when they win, just a generic timestamp with a 12-hr time and no date. \n\nThe sleep tracker on average misses 2-3 days of sleep by at least 2 hours. \n\nI will gladly update my one star rating when the app is fixed but given the fact that 3-4 screenless fitness trackers are about to debut this year with significantly better UI/UX, I could easily see Whoop going under due to such a poorly laid out app interface.",
-      "subcategory_tags": [
-        "redesign_regression",
-        "feature_ui_friction",
-        "sleep_accuracy",
-        "notification_community_issues"
       ]
     }
   ],
@@ -15704,6 +15688,27 @@
   ],
   "feature_requests": [
     {
+      "review_id": "14972009448",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-28T20:16:48-07:00",
+      "text": "I get my cardio from Peloton biking and walking uphill on a treadmill. I compared the Whoop's heart rate readings to my chest strap monitor, which is the gold standard. The Whoop was wildly inaccurate.\n\nI contacted Whoop and they gave me a bicep band. That improved the heart rate readings, but it introduced a new problem. The pedometer is wildly inaccurate when I wear the Whoop on my bicep.\n\nSo I have to decide whether I want accurate steps or accurate heart rate. I can't have both. If I wear it on my wrist to get the steps right, the heart rate data is so far off that it messes up my max heart.",
+      "subcategory_tags": [
+        "metric_accuracy",
+        "personalization_use_case_fit"
+      ]
+    },
+    {
+      "review_id": "14970645864",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-28T12:41:58-07:00",
+      "text": "Why is there no pause button when doing an activity? Please add",
+      "subcategory_tags": [
+        "missing_activity_types"
+      ]
+    },
+    {
       "review_id": "f78ae55e-b7ae-4711-bb19-d2ba6e4dd5e6",
       "source": "google_play",
       "rating": 1,
@@ -16015,29 +16020,19 @@
       "subcategory_tags": [
         "missing_metrics"
       ]
-    },
-    {
-      "review_id": "14802402754",
-      "source": "app_store",
-      "rating": 2,
-      "date": "2026-11-17T13:18:20-07:00",
-      "text": "Please update who work with iPhone Duo.",
-      "subcategory_tags": [
-        "missing_metrics"
-      ]
-    },
-    {
-      "review_id": "14798514994",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-11-16T10:00:06-07:00",
-      "text": "Why are you making my data searchable to everyone by default? When did I give you permission for that?",
-      "subcategory_tags": [
-        "personalization_use_case_fit"
-      ]
     }
   ],
   "missing_activity_types": [
+    {
+      "review_id": "14970645864",
+      "source": "app_store",
+      "rating": 3,
+      "date": "2026-12-28T12:41:58-07:00",
+      "text": "Why is there no pause button when doing an activity? Please add",
+      "subcategory_tags": [
+        "missing_activity_types"
+      ]
+    },
     {
       "review_id": "3e99162a-e303-4703-b48d-8984a7db59d2",
       "source": "google_play",
@@ -16360,17 +16355,6 @@
       "text": "You should add hacky sack as an activity because it’s super popular and a fun good workout!",
       "subcategory_tags": [
         "missing_activity_types"
-      ]
-    },
-    {
-      "review_id": "266d57fd-551a-4d70-b9ec-19cfbd94494d",
-      "source": "google_play",
-      "rating": 2,
-      "date": "2026-04-22T09:45:54",
-      "text": "Missing some basic features that would be nice. Please add a timer/multiple alarm system so that rests between working out can be tracked",
-      "subcategory_tags": [
-        "missing_activity_types",
-        "missing_metrics"
       ]
     }
   ],
@@ -16711,6 +16695,17 @@
   ],
   "personalization_use_case_fit": [
     {
+      "review_id": "14972009448",
+      "source": "app_store",
+      "rating": 1,
+      "date": "2026-12-28T20:16:48-07:00",
+      "text": "I get my cardio from Peloton biking and walking uphill on a treadmill. I compared the Whoop's heart rate readings to my chest strap monitor, which is the gold standard. The Whoop was wildly inaccurate.\n\nI contacted Whoop and they gave me a bicep band. That improved the heart rate readings, but it introduced a new problem. The pedometer is wildly inaccurate when I wear the Whoop on my bicep.\n\nSo I have to decide whether I want accurate steps or accurate heart rate. I can't have both. If I wear it on my wrist to get the steps right, the heart rate data is so far off that it messes up my max heart.",
+      "subcategory_tags": [
+        "metric_accuracy",
+        "personalization_use_case_fit"
+      ]
+    },
+    {
       "review_id": "f78ae55e-b7ae-4711-bb19-d2ba6e4dd5e6",
       "source": "google_play",
       "rating": 1,
@@ -17038,17 +17033,6 @@
       "date": "2026-10-02T08:10:47-07:00",
       "text": "The quantity of data is very helpful even for everyday living and aging.  I am fairly active and in my late 50’s.  Not the athlete I once was, for sure. Whoop has helped me find my sources of fatigue and realize how stressful my work is.  It’s providing the information to reshape my life so that I feel better and am more aware of how events and choices  impact me. I truly had no idea how much strain just a day at work is — or meetings with my boss.",
       "subcategory_tags": [
-        "personalization_use_case_fit"
-      ]
-    },
-    {
-      "review_id": "14604102201",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-09-28T10:06:50-07:00",
-      "text": "I’ve used WHOOP for multiple nights, and unfortunately, I’m finding the sleep data to be very inaccurate—especially when I actually have a very poor night of sleep.\n\nOn several occasions, WHOOP has reported that I slept great or had a good-quality night, while I personally experienced the opposite. One night in particular was terrible, yet the data didn’t reflect that at all. I’ve now had multiple days where the sleep metrics simply don’t match my actual experience.\n\nFor someone who has significant sleep problems, this is a major issue. If the device is consistently telling me that I slept well when I know I didn’t, it makes the sleep scores difficult to trust or use meaningfully.\n\nIt may work well for people with relatively normal sleep patterns, but based on my experience, I wouldn’t rely on WHOOP for accurately tracking poor or disrupted sleep.",
-      "subcategory_tags": [
-        "sleep_accuracy",
         "personalization_use_case_fit"
       ]
     }
