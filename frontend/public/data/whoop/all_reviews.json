@@ -1,5 +1,37 @@
 [
   {
+    "review_id": "14974654547",
+    "source": "app_store",
+    "rating": 2,
+    "date": "2026-12-29T10:53:13-07:00",
+    "text": "They took away ability to see max heart rate when performing weightlifting and running. It takes 3 menu picks to end an activity now (pause, end, save and end). Year end review is through November vs December. They advertise to you within the app, no settings can prevent it. More expensive with less and less functionality. I’m switching to the oura.",
+    "parent_category_tags": [
+      "ui_ux",
+      "pricing_billing",
+      "pricing_billing",
+      "feature_requests"
+    ],
+    "subcategory_tags": [
+      "redesign_regression",
+      "upsell_pressure",
+      "price_value_perception",
+      "missing_metrics"
+    ]
+  },
+  {
+    "review_id": "14974307962",
+    "source": "app_store",
+    "rating": 1,
+    "date": "2026-12-29T09:14:44-07:00",
+    "text": "Horrible app. Placed on wrist , rebooted, still undercounts steps.",
+    "parent_category_tags": [
+      "data_accuracy"
+    ],
+    "subcategory_tags": [
+      "metric_accuracy"
+    ]
+  },
+  {
     "review_id": "14973198060",
     "source": "app_store",
     "rating": 1,

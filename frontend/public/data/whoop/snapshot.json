@@ -1,45 +1,45 @@
 {
   "product_id": "whoop",
-  "total_reviews": 3991,
+  "total_reviews": 3993,
   "other_ungrouped": {
     "count": 824,
-    "rate_pct": 20.646
+    "rate_pct": 20.636
   },
   "parents": [
     {
       "id": "pricing_billing",
       "name": "Pricing & Billing",
-      "count": 1256,
-      "rate_pct": 31.471,
+      "count": 1258,
+      "rate_pct": 31.505,
       "watch_category": false,
       "watch_reason": null,
       "subcategories": [
         {
           "id": "price_value_perception",
           "name": "Price / Value Perception",
-          "count": 700,
-          "rate_pct": 17.539,
+          "count": 701,
+          "rate_pct": 17.556,
           "watch_category": false
         },
         {
           "id": "billing_disputes",
           "name": "Billing Disputes, Cancellation & Refund Friction",
           "count": 366,
-          "rate_pct": 9.171,
+          "rate_pct": 9.166,
           "watch_category": false
         },
         {
           "id": "plan_trial_structure",
           "name": "Plan & Trial Structure",
           "count": 115,
-          "rate_pct": 2.881,
+          "rate_pct": 2.88,
           "watch_category": false
         },
         {
           "id": "upsell_pressure",
           "name": "In-App Upsell & Promotional Pressure",
-          "count": 75,
-          "rate_pct": 1.879,
+          "count": 76,
+          "rate_pct": 1.903,
           "watch_category": false
         }
       ]
@@ -48,7 +48,7 @@
       "id": "sleep_tracking",
       "name": "Sleep Tracking",
       "count": 538,
-      "rate_pct": 13.48,
+      "rate_pct": 13.474,
       "watch_category": false,
       "watch_reason": null,
       "subcategories": [
@@ -56,14 +56,14 @@
           "id": "sleep_accuracy",
           "name": "Sleep Accuracy & Consistency",
           "count": 256,
-          "rate_pct": 6.414,
+          "rate_pct": 6.411,
           "watch_category": false
         },
         {
           "id": "sleep_satisfaction",
           "name": "Sleep Tracking Satisfaction",
           "count": 239,
-          "rate_pct": 5.988,
+          "rate_pct": 5.985,
           "watch_category": false
         },
         {
@@ -79,7 +79,7 @@
       "id": "hardware_wearability",
       "name": "Hardware & Wearability",
       "count": 315,
-      "rate_pct": 7.893,
+      "rate_pct": 7.889,
       "watch_category": false,
       "watch_reason": null,
       "subcategories": [
@@ -87,28 +87,28 @@
           "id": "strap_clasp_durability",
           "name": "Strap / Clasp Durability",
           "count": 45,
-          "rate_pct": 1.128,
+          "rate_pct": 1.127,
           "watch_category": false
         },
         {
           "id": "comfort_fit",
           "name": "Comfort & Fit",
           "count": 71,
-          "rate_pct": 1.779,
+          "rate_pct": 1.778,
           "watch_category": false
         },
         {
           "id": "battery_life",
           "name": "Battery Life",
           "count": 94,
-          "rate_pct": 2.355,
+          "rate_pct": 2.354,
           "watch_category": false
         },
         {
           "id": "build_quality_perception",
           "name": "Build Quality Perception",
           "count": 105,
-          "rate_pct": 2.631,
+          "rate_pct": 2.63,
           "watch_category": false
         }
       ]
@@ -117,7 +117,7 @@
       "id": "sync_connectivity",
       "name": "Device Connectivity & Data Sync",
       "count": 855,
-      "rate_pct": 21.423,
+      "rate_pct": 21.412,
       "watch_category": false,
       "watch_reason": null,
       "subcategories": [
@@ -125,21 +125,21 @@
           "id": "onboarding_pairing",
           "name": "Onboarding & Initial Pairing",
           "count": 179,
-          "rate_pct": 4.485,
+          "rate_pct": 4.483,
           "watch_category": false
         },
         {
           "id": "ongoing_disconnects",
           "name": "Ongoing Disconnects / Re-pairing",
           "count": 390,
-          "rate_pct": 9.772,
+          "rate_pct": 9.767,
           "watch_category": false
         },
         {
           "id": "data_sync_delays",
           "name": "Data Sync Delays & Failures",
           "count": 286,
-          "rate_pct": 7.166,
+          "rate_pct": 7.163,
           "watch_category": false
         }
       ]
@@ -147,23 +147,23 @@
     {
       "id": "data_accuracy",
       "name": "Data Accuracy & Trust",
-      "count": 473,
-      "rate_pct": 11.852,
+      "count": 474,
+      "rate_pct": 11.871,
       "watch_category": false,
       "watch_reason": null,
       "subcategories": [
         {
           "id": "metric_accuracy",
           "name": "Sensor / Metric Accuracy (HR, Strain, Steps, Distance)",
-          "count": 357,
-          "rate_pct": 8.945,
+          "count": 358,
+          "rate_pct": 8.966,
           "watch_category": false
         },
         {
           "id": "activity_detection",
           "name": "Automatic Activity Detection & Recognition",
           "count": 116,
-          "rate_pct": 2.907,
+          "rate_pct": 2.905,
           "watch_category": false
         }
       ]
@@ -196,7 +196,7 @@
       "id": "ai_coach",
       "name": "AI Coach & Automated Guidance",
       "count": 219,
-      "rate_pct": 5.487,
+      "rate_pct": 5.485,
       "watch_category": true,
       "watch_reason": "~5.6% of sample volume for the parent overall, but ai_autonomy specifically \u2014 the sharpest complaint shape (\"I can't turn this off\") \u2014 is extremely thin: a full-dataset keyword check (see taxonomy_changelog.md, v2 Fix 1) found exactly one review in all 3,295 describing a user disabling the AI Coach and having it silently re-enable itself. It's kept as its own subcategory anyway, per the brief's instruction not to bury low-volume/ high-stakes signal, but \"watch\" here means \"watch for more examples,\" not \"confirmed at scale.\"",
       "subcategories": [
@@ -204,7 +204,7 @@
           "id": "ai_reliability_bugs",
           "name": "AI Coach Reliability & Bugs",
           "count": 106,
-          "rate_pct": 2.656,
+          "rate_pct": 2.655,
           "watch_category": true
         },
         {
@@ -218,7 +218,7 @@
           "id": "ai_positive_reception",
           "name": "AI Coach Positive Reception",
           "count": 78,
-          "rate_pct": 1.954,
+          "rate_pct": 1.953,
           "watch_category": true
         }
       ]
@@ -227,7 +227,7 @@
       "id": "customer_support",
       "name": "Customer Support Quality & Access",
       "count": 584,
-      "rate_pct": 14.633,
+      "rate_pct": 14.626,
       "watch_category": false,
       "watch_reason": null,
       "subcategories": [
@@ -235,21 +235,21 @@
           "id": "support_responsiveness",
           "name": "Support Responsiveness",
           "count": 220,
-          "rate_pct": 5.512,
+          "rate_pct": 5.51,
           "watch_category": false
         },
         {
           "id": "support_resolution_quality",
           "name": "Support Resolution Quality",
           "count": 231,
-          "rate_pct": 5.788,
+          "rate_pct": 5.785,
           "watch_category": false
         },
         {
           "id": "ai_only_support_channel",
           "name": "AI-Only Support Channel (No Human Path)",
           "count": 72,
-          "rate_pct": 1.804,
+          "rate_pct": 1.803,
           "watch_category": false
         },
         {
@@ -265,7 +265,7 @@
       "id": "app_stability",
       "name": "App Stability & Performance",
       "count": 551,
-      "rate_pct": 13.806,
+      "rate_pct": 13.799,
       "watch_category": false,
       "watch_reason": null,
       "subcategories": [
@@ -273,14 +273,14 @@
           "id": "crashes_freezes",
           "name": "Crashes, Freezes & Unresponsive App",
           "count": 347,
-          "rate_pct": 8.695,
+          "rate_pct": 8.69,
           "watch_category": false
         },
         {
           "id": "update_failures",
           "name": "Update Failures & Friction",
           "count": 204,
-          "rate_pct": 5.112,
+          "rate_pct": 5.109,
           "watch_category": false
         }
       ]
@@ -288,37 +288,37 @@
     {
       "id": "ui_ux",
       "name": "UI/UX & Navigation",
-      "count": 486,
-      "rate_pct": 12.177,
+      "count": 487,
+      "rate_pct": 12.196,
       "watch_category": false,
       "watch_reason": null,
       "subcategories": [
         {
           "id": "redesign_regression",
           "name": "Redesign Regression & Navigation Complexity",
-          "count": 187,
-          "rate_pct": 4.686,
+          "count": 188,
+          "rate_pct": 4.708,
           "watch_category": false
         },
         {
           "id": "device_rendering_bugs",
           "name": "Device-Specific Rendering & Accessibility Bugs",
           "count": 56,
-          "rate_pct": 1.403,
+          "rate_pct": 1.402,
           "watch_category": false
         },
         {
           "id": "feature_ui_friction",
           "name": "Feature-Specific UI Friction",
           "count": 145,
-          "rate_pct": 3.633,
+          "rate_pct": 3.631,
           "watch_category": false
         },
         {
           "id": "notification_community_issues",
           "name": "Notification & Community Feature Issues",
           "count": 98,
-          "rate_pct": 2.456,
+          "rate_pct": 2.454,
           "watch_category": false
         }
       ]
@@ -327,7 +327,7 @@
       "id": "platform_parity",
       "name": "Platform Parity (Android vs iOS)",
       "count": 334,
-      "rate_pct": 8.369,
+      "rate_pct": 8.365,
       "watch_category": false,
       "watch_reason": null,
       "subcategories": [
@@ -335,14 +335,14 @@
           "id": "android_feature_gaps",
           "name": "Feature Gaps on Android",
           "count": 141,
-          "rate_pct": 3.533,
+          "rate_pct": 3.531,
           "watch_category": false
         },
         {
           "id": "android_specific_bugs",
           "name": "Android-Specific Bugs / UX",
           "count": 193,
-          "rate_pct": 4.836,
+          "rate_pct": 4.833,
           "watch_category": false
         }
       ]
@@ -359,14 +359,14 @@
           "id": "missing_language_support",
           "name": "Missing Language / Translation Support",
           "count": 49,
-          "rate_pct": 1.228,
+          "rate_pct": 1.227,
           "watch_category": false
         },
         {
           "id": "english_jargon_complexity",
           "name": "English-Jargon / Terminology Complexity",
           "count": 9,
-          "rate_pct": 0.226,
+          "rate_pct": 0.225,
           "watch_category": false
         }
       ]
@@ -374,8 +374,8 @@
     {
       "id": "feature_requests",
       "name": "Feature Requests & Product Gaps",
-      "count": 496,
-      "rate_pct": 12.428,
+      "count": 497,
+      "rate_pct": 12.447,
       "watch_category": false,
       "watch_reason": null,
       "subcategories": [
@@ -383,28 +383,28 @@
           "id": "missing_activity_types",
           "name": "Missing Activity Types / Logging Granularity",
           "count": 72,
-          "rate_pct": 1.804,
+          "rate_pct": 1.803,
           "watch_category": false
         },
         {
           "id": "missing_metrics",
           "name": "Missing Metrics / Data Points",
-          "count": 183,
-          "rate_pct": 4.585,
+          "count": 184,
+          "rate_pct": 4.608,
           "watch_category": false
         },
         {
           "id": "personalization_use_case_fit",
           "name": "Personalization, Coaching Relevance & Use-Case Fit",
           "count": 152,
-          "rate_pct": 3.809,
+          "rate_pct": 3.807,
           "watch_category": false
         },
         {
           "id": "third_party_integration",
           "name": "Third-Party Integration Gaps & Errors",
           "count": 89,
-          "rate_pct": 2.23,
+          "rate_pct": 2.229,
           "watch_category": false
         }
       ]
