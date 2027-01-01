@@ -1,6 +1,17 @@
 {
   "pricing_billing": [
     {
+      "review_id": "1b48a1ed-c078-4528-9abd-909638ccd766",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-31T14:13:52+00:00",
+      "text": "Issue with the wireless battery's percentage aren't showing at all, it's only when it's low in charge you could see it, and that's if you're lucky to see it l. honestly it looks cool and all, but you're better off with the Google Fitbit air rather than this slop.",
+      "subcategory_tags": [
+        "metric_accuracy",
+        "price_value_perception"
+      ]
+    },
+    {
       "review_id": "14974654547",
       "source": "app_store",
       "rating": 2,
@@ -333,19 +344,20 @@
         "billing_disputes",
         "upsell_pressure"
       ]
-    },
-    {
-      "review_id": "14876286687",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-12-05T12:21:30-07:00",
-      "text": "Cancel one week late, pay for a full year no refund.",
-      "subcategory_tags": [
-        "billing_disputes"
-      ]
     }
   ],
   "price_value_perception": [
+    {
+      "review_id": "1b48a1ed-c078-4528-9abd-909638ccd766",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-31T14:13:52+00:00",
+      "text": "Issue with the wireless battery's percentage aren't showing at all, it's only when it's low in charge you could see it, and that's if you're lucky to see it l. honestly it looks cool and all, but you're better off with the Google Fitbit air rather than this slop.",
+      "subcategory_tags": [
+        "metric_accuracy",
+        "price_value_perception"
+      ]
+    },
     {
       "review_id": "14974654547",
       "source": "app_store",
@@ -681,16 +693,6 @@
       "rating": 1,
       "date": "2026-11-22T07:00:04-07:00",
       "text": "Whoop is all HRV…if it’s high you’re in the green…low, yellow or red. I’ve had Whoop for over 4 years. Switching to Hume band!",
-      "subcategory_tags": [
-        "price_value_perception"
-      ]
-    },
-    {
-      "review_id": "14820468704",
-      "source": "app_store",
-      "rating": 4,
-      "date": "2026-11-22T04:50:08-07:00",
-      "text": "Love my whoop. It has helped me better understand my body. \n\nWhat I am struggling to understand is why it costs me $200 every year….seems expensive",
       "subcategory_tags": [
         "price_value_perception"
       ]
@@ -1746,6 +1748,16 @@
   ],
   "sleep_tracking": [
     {
+      "review_id": "14977496173",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-12-30T04:01:39-07:00",
+      "text": "Im learning many things. I like the breathing techniques. I’m learning about different types of sleep. I’m doing better at keeping a consistent bedtime.",
+      "subcategory_tags": [
+        "sleep_satisfaction"
+      ]
+    },
+    {
       "review_id": "e71dffbc-4aa5-4c9f-b032-5a41b539e19e",
       "source": "google_play",
       "rating": 1,
@@ -2074,16 +2086,6 @@
       "subcategory_tags": [
         "sleep_accuracy",
         "personalization_use_case_fit"
-      ]
-    },
-    {
-      "review_id": "14743092014",
-      "source": "app_store",
-      "rating": 5,
-      "date": "2026-11-02T12:24:45-07:00",
-      "text": "This strap has been apart of my life for four years now I’ve upgraded through out usage, it’s very helpful with judging how my workouts or sleep have effected my day or the days to come highly recommend",
-      "subcategory_tags": [
-        "sleep_satisfaction"
       ]
     }
   ],
@@ -2449,6 +2451,16 @@
   ],
   "sleep_satisfaction": [
     {
+      "review_id": "14977496173",
+      "source": "app_store",
+      "rating": 5,
+      "date": "2026-12-30T04:01:39-07:00",
+      "text": "Im learning many things. I like the breathing techniques. I’m learning about different types of sleep. I’m doing better at keeping a consistent bedtime.",
+      "subcategory_tags": [
+        "sleep_satisfaction"
+      ]
+    },
+    {
       "review_id": "14952983606",
       "source": "app_store",
       "rating": 5,
@@ -2752,16 +2764,6 @@
       "subcategory_tags": [
         "sleep_satisfaction",
         "personalization_use_case_fit"
-      ]
-    },
-    {
-      "review_id": "14556553302",
-      "source": "app_store",
-      "rating": 5,
-      "date": "2026-09-16T06:34:32-07:00",
-      "text": "I love this for tracking my sleep! My sleep score went from 2-3 hours of restorative rest to 4-6hours after adding an air scrubber to my bedroom. Love being able to track my sleep and recovery using my whoop!",
-      "subcategory_tags": [
-        "sleep_satisfaction"
       ]
     }
   ],
@@ -6270,6 +6272,17 @@
   ],
   "data_accuracy": [
     {
+      "review_id": "1b48a1ed-c078-4528-9abd-909638ccd766",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-31T14:13:52+00:00",
+      "text": "Issue with the wireless battery's percentage aren't showing at all, it's only when it's low in charge you could see it, and that's if you're lucky to see it l. honestly it looks cool and all, but you're better off with the Google Fitbit air rather than this slop.",
+      "subcategory_tags": [
+        "metric_accuracy",
+        "price_value_perception"
+      ]
+    },
+    {
       "review_id": "14974307962",
       "source": "app_store",
       "rating": 1,
@@ -6607,22 +6620,20 @@
         "metric_accuracy",
         "price_value_perception"
       ]
-    },
-    {
-      "review_id": "14785561870",
-      "source": "app_store",
-      "rating": 2,
-      "date": "2026-11-13T06:24:47-07:00",
-      "text": "As a professional pianist, I spend hours seated playing music, yet WHOOP repeatedly counts thousands of steps from my hand movements.\n\nI reported this issue several times and warned that replacing the tracker wouldn’t fix an algorithm problem. WHOOP sent a replacement anyway, and the problem continues.\n\nIronically, WHOOP just awarded me a “Steady Stepper” achievement for supposedly exceeding 10,000 steps on 25 days!\n\nMy concern goes beyond steps. How can I trust personalized health recommendations based on questionable activity data?\n\nWHOOP offered two months of membership credit, but the underlying issue remains unresolved.\n\nUnlike my Apple Watch, WHOOP requires an expensive annual subscription. I expected better accuracy and technical support.\n\nPremium subscription prices should come with premium reliability—not misleading statistics and congratulatory badges.",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "support_resolution_quality",
-        "price_value_perception",
-        "personalization_use_case_fit"
-      ]
     }
   ],
   "metric_accuracy": [
+    {
+      "review_id": "1b48a1ed-c078-4528-9abd-909638ccd766",
+      "source": "google_play",
+      "rating": 1,
+      "date": "2026-12-31T14:13:52+00:00",
+      "text": "Issue with the wireless battery's percentage aren't showing at all, it's only when it's low in charge you could see it, and that's if you're lucky to see it l. honestly it looks cool and all, but you're better off with the Google Fitbit air rather than this slop.",
+      "subcategory_tags": [
+        "metric_accuracy",
+        "price_value_perception"
+      ]
+    },
     {
       "review_id": "14974307962",
       "source": "app_store",
@@ -6957,18 +6968,6 @@
       "subcategory_tags": [
         "metric_accuracy",
         "update_failures"
-      ]
-    },
-    {
-      "review_id": "14761815056",
-      "source": "app_store",
-      "rating": 1,
-      "date": "2026-11-07T06:31:34-07:00",
-      "text": "The data it collects is interesting but I’m not convinced it’s totally accurate. Customer service is atrocious and the AI is practically useless. It often gives you contradictory advice. In fairness I’ve been using the whoop for over 5 years, it wasn’t until the AI came that I started to question the data",
-      "subcategory_tags": [
-        "metric_accuracy",
-        "ai_reliability_bugs",
-        "support_resolution_quality"
       ]
     }
   ],
